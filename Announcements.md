@@ -20,6 +20,9 @@ Especially if you are mixing `call` or `callonce` with `header` or `configure he
 ### [#103](https://github.com/intuit/karate/issues/103) - Apache client was skipping cookies on `.com` domains
 Fixed.
 
+### [#110](https://github.com/intuit/karate/issues/110) - File-upload now supports setting the `filename`
+A new [`multipart file`](https://github.com/intuit/karate/tree/6ccf6efe4742bfaa02c7ac31c3faa6a21b6d9b78#multipart-file) syntax was introduced. The old behavior where a file-stream passed to `multipart field` would 'short-cut' into a file-upload will still be supported (to reduce pain for those upgrading) - but we will deprecate this at a later date.
+
 ## Enhancements
 ### `call` and `callonce` can update 'global' shared variables and config
 This is a little subtle, but can dramatically reduce the 'noise' in your top-level script that does the main 'business' flow. You can move all the setup 'clutter' into called scripts. Refer to the [documentation for more](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#shared-scope).
