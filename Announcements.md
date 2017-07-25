@@ -1,5 +1,7 @@
 # Upgrading from 0.4.3 to 0.5.0
 
+> There is a version 0.4.3.3 available in Maven Central which you should treat as a 'release candidate' for 0.5.0.
+
 ## Breaking Changes
 There are a couple of breaking changes. Please read this section carefully so that your upgrade goes smoothly.
 
