@@ -1,1 +1,1 @@
-To get an invite to the slack channel, please send an e-mail to: ptrthomas@gmail.com
+To get an invite to the slack channel, please send an e-mail to: ptrthomas AT gmail DOT com
