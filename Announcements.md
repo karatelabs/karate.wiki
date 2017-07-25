@@ -8,7 +8,7 @@ There are a couple of breaking changes. Please read this section carefully so th
 ### `responseCookies` instead of `cookies`
 Hopefully most users would not be referring to cookies, but if you are - the 'built-in variable' name has been changed to be consistent with the others such as `responseHeaders`, `responseStatus` and the like and to avoid confusion with the `cookie` and `cookies` keywords for setting up the request.
 
-A simple find-and-replace (where necessary) is all you need to do.
+A simple find-and-replace (where necessary) is all you need to do. Here is the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#responsecookies).
 
 ### `table` - strings need to be enclosed in quotes
 Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#table) - this makes sense, because Karate is all about dynamic data. If you need the traditional Cucumber table experience, just use the `Scenario Outline` and [`Examples`](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#the-cucumber-way) like normal.
@@ -24,11 +24,14 @@ Fixed.
 ### `call` and `callonce` can update 'global' shared variables and config
 This is a little subtle, but can dramatically reduce the 'noise' in your top-level script that does the main 'business' flow. You can move all the setup 'clutter' into called scripts. Refer to the [documentation for more](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#shared-scope).
 
+### `configure cookies` introduced
+Not something you would use often since `responseCookies` are auto-added to all subsequent requests. Unless response cookies were encountered in a 'called' script in which case the item above may be part of the answer. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#configure).
+
 ### `replace` keyword added
 This is very useful if you have to perform a lot of text-replace. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#replace)
 
 ### `remove` keyword added
-Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#remove). 
+For deleting JSON keys or entire XML nodes from a payload. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#remove).
 
 ### HTTP Mock Servlet
 A big one ! Test any Java servlet based controller (e.g. Spring MVC, Jersey JAX-RS) without booting a container. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1/karate-mock-servlet).
