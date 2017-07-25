@@ -1,0 +1,46 @@
+# Upgrading from 0.4.3 to 0.5.0
+
+## Breaking Changes
+There are a couple of breaking changes. Please read this section carefully so that your upgrade goes smoothly.
+
+### `responseCookies` instead of `cookies`
+Hopefully most users would not be referring to cookies, but if you are - the 'built-in variable' name has been changed to be consistent with the others such as `responseHeaders`, `responseStatus` and the like and to avoid confusion with the `cookie` and `cookies` keywords for setting up the request.
+
+A simple find-and-replace (where necessary) is all you need to do.
+
+### `table` - strings need to be enclosed in quotes
+Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#table) - this makes sense, because Karate is all about dynamic data. If you need the traditional Cucumber table experience, just use the `Scenario Outline` and [`Examples`](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#the-cucumber-way) like normal.
+
+## Notable Fixes
+### Headers (and cookies) set in the `Background` worked only for the first `Scenario`
+### #103 - Apache client was skipping cookies on `.com` domains
+
+
+## Enhancements
+### `replace` keyword added
+This is very useful if you have to perform a lot of text-replace. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#replace)
+
+### `remove` keyword added
+Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#remove). 
+
+### HTTP Mock Servlet
+A big one ! Test any Java servlet based controller (e.g. Spring MVC, Jersey JAX-RS) without booting a container. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1/karate-mock-servlet).
+
+This also introduced an option to `configure` a custom HTTP Client implementation, details which are in the above link.
+
+### Type Conversion supports Java Beans (or POJO-s)
+Yes you can convert any Java Bean into JSON or XML. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#the-karate-object)
+
+And if you need to go the other way, look at `karate.toBean()` in the next section.
+
+### `karate` built-in JS object
+Has a few more operations available on it:
+* `karate.remove(name, path)`
+* `karate.jsonPath(json, expression)`
+* `karate.read(filename)`
+* `karate.pretty(value)`
+* `karate.prettyXml(value)`
+* `karate.toBean(json, className)`
+
+
+Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#the-karate-object)
