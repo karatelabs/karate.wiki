@@ -20,7 +20,7 @@ Fixed.
 
 ## Enhancements
 ### `call` and `callonce` can update 'global' shared variables and config
-This is a little subtle, but can dramatically reduce the 'noise' in your top-levell script that does the main 'business' flow. You can move all the setup 'clutter' into called scripts. Refer to the [documentation for more](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#shared-scope).
+This is a little subtle, but can dramatically reduce the 'noise' in your top-level script that does the main 'business' flow. You can move all the setup 'clutter' into called scripts. Refer to the [documentation for more](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#shared-scope).
 
 ### `replace` keyword added
 This is very useful if you have to perform a lot of text-replace. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#replace)
