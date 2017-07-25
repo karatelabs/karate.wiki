@@ -1,0 +1,1 @@
+To get an invite to the slack channel, please send an e-mail to: /Users/pthomas3/Desktop/ptrthomas-gmail.png
