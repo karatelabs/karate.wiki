@@ -13,10 +13,15 @@ Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a
 
 ## Notable Fixes
 ### Headers (and cookies) set in the `Background` worked only for the first `Scenario`
-### #103 - Apache client was skipping cookies on `.com` domains
+Especially if you are mixing `call` or `callonce` with `header` or `configure headers`.
 
+### [#103](https://github.com/intuit/karate/issues/103) - Apache client was skipping cookies on `.com` domains
+Fixed.
 
 ## Enhancements
+### `call` and `callonce` can update 'global' shared variables and config
+This is a little subtle, but can dramatically reduce the 'noise' in your top-levell script that does the main 'business' flow. You can move all the setup 'clutter' into called scripts. Refer to the [documentation for more](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#shared-scope).
+
 ### `replace` keyword added
 This is very useful if you have to perform a lot of text-replace. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#replace)
 
@@ -42,5 +47,16 @@ Has a few more operations available on it:
 * `karate.prettyXml(value)`
 * `karate.toBean(json, className)`
 
-
 Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#the-karate-object)
+
+### XML manipulation improvements
+Especially for projects dealing with SOAP and namespaces. This file should be a handy reference: [`xml.feature`](https://github.com/intuit/karate/blob/020b976685c8a84d0cbb621548bd2176c26a93c1/karate-junit4/src/test/java/com/intuit/karate/junit4/xml/xml.feature).
+
+### `contains` macro shortcut
+A missing piece in the JSON schema-like validation short-cuts. Refer to the last paragraph in this section of the documentation - [Schema Validation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#ignore-or-validate).
+
+### Remove If Null
+A common need, which is to fully remove a JSON key or XML node (or attribute) from a given baseline payload - that now has an elegant solution. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#remove-if-null).
+
+### Karate UI
+This is another big one ! Details [here](https://twitter.com/ptrthomas/status/889356965461217281).
