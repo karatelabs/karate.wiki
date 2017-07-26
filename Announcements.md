@@ -67,4 +67,4 @@ A missing piece in the JSON schema-like validation short-cuts. Refer to the last
 A common need, which is to fully remove a JSON key or XML node (or attribute) from a given baseline payload - that now has an elegant solution. Refer to the [documentation](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#remove-if-null).
 
 ### Karate UI
-This is another big one ! Details [here](https://twitter.com/ptrthomas/status/889356965461217281).
+This is another big one ! Details [here](https://github.com/intuit/karate/wiki/Karate-UI).
