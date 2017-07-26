@@ -28,7 +28,7 @@ You can also do this to just bring up the UI after which you can use the File-->
 App.main(new String[]{});
 ```
 
-The advantage of doing this from within your project is that in case you are using Java interop or depending on any JAR-s in the maven classpath (dependencies) - Karate would work correctly even within the UI process.
+The advantage of doing this from within your project is that in case you are using Java interop or depending on any JAR-s in the maven classpath (dependencies) - Karate would work correctly even while running in "UI" mode.
 
 ## Postman Import
 This is experimental, but can load most Postman collections. Use the Import-->Open menu for this.
