@@ -5,3 +5,4 @@
 * [Testing a Java Spring Boot REST API with Karate](https://semaphoreci.com/community/tutorials/testing-a-java-spring-boot-rest-api-with-karate) - a detailed tutorial by [Micha Kops](https://twitter.com/hascode) - featured on the [Semaphore CI](https://twitter.com/semaphoreci) site
 * [Kurzeinführung in das Testen von Web-Services mit Karate und JUnit](https://blog.seibert-media.net/blog/2017/06/29/kurzeinfuehrung-in-das-testen-von-web-services-mit-karate-und-junit/) - article in German by [Micha Kops](https://twitter.com/hascode)
 * [New automation framework released to test APIs: Introducing Karate](http://www.tjmaher.com/2017/03/new-automation-framework-released-to.html) by [TJ Maher](https://twitter.com/tjmaher1)
+* [14 Open Source API Testing Tools For REST & SOAP Services](https://www.joecolantonio.com/2017/05/16/12-open-source-api-testing-tools-rest-soap-services/) by [Joe Colantonio](https://twitter.com/jcolantonio)
