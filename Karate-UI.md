@@ -1,9 +1,9 @@
 # Introduction
 Karate includes a UI in the 'karate-core' JAR itself from version 0.5.0 onwards. While experimental right now, it should mature rapidly with feedback (and hopefully code pull-requests) so that it becomes an integral part of the test dev experience.
 
-## Java API
 Here is a preview of what it can do: [Video](https://twitter.com/ptrthomas/status/889356965461217281)
 
+## Java API
 While you can choose a file from the 'File' menu, things are designed so that you can 'script' it to open the feature file you are working on, and save significant time - not needing to fiddle with browsing around and selecting files via the UI.
 
 ```java
