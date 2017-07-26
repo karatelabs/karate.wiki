@@ -1,6 +1,6 @@
 # Upgrading from 0.4.3 to 0.5.0
 
-> There is a version 0.4.3.3 available in Maven Central which you should treat as a beta or 'release candidate' for 0.5.0. Apologies for the misleading version number approach - but this is designed to make it easier for organizations who have issues downloading `SNAPSHOT` artifacts and the like. Do try it out and provide feedback (even if it is all good and nothing broke) so that 0.5.0 final can be released sooner !
+> There is a version 0.4.3.4 available in Maven Central which you should treat as a beta or 'release candidate' for 0.5.0. Apologies for the misleading version number approach - but this is designed to make it easier for organizations who have issues downloading `SNAPSHOT` artifacts and the like. Do try it out and provide feedback (even if it is all good and nothing broke) so that 0.5.0 final can be released sooner !
 
 ## Breaking Changes
 There are a couple of breaking changes. Please read this section carefully so that your upgrade goes smoothly.
