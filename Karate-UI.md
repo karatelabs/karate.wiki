@@ -31,6 +31,22 @@ App.main(new String[]{});
 The advantage of doing this from within your project is that in case you are using Java interop or depending on any JAR-s in the maven classpath (dependencies) - Karate would work correctly even while running in "UI" mode.
 
 ## Postman Import
-This is experimental, but can load most Postman collections. Use the Import-->Open menu for this.
+This is experimental, but can load most Postman collections. Use the Import-->Open menu for this. This has also been integrated into the karate-web UI.
 
 In the current 0.5.0 version the Karate *.feature file is also created on the file system next to the original Postman collection file. You can also view the "raw" form of the script from the UI and cut and paste it.
+
+#### Notes
+
+Since the Postman Import functionality is experimental,there are some 
+limitations. For example:
+ 
+* If in a POST request the body is just raw text (Content-Type = 'text/plain') the generated
+feature file will fail on execution.
+
+* If the Postman request has query-string parameters instead of form-fields, the URL inside the
+postman_collection file is not a string but a JSON object, which is not handled by the converter.
+
+* Postman tests are not converted and they are completely ignored. Since the postman tests are
+written in javascript with a some special variables and objects like "postman" object, "responseBody", etc.,
+they can be used as it is in the feature files. The only difficuly lies in configuring the Postman
+object properly. 
