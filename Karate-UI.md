@@ -1,5 +1,5 @@
 # Introduction
-Karate includes a UI in the 'karate-core' JAR itself from version [0.5.0](https://github.com/intuit/karate/wiki/Announcements) onwards. While experimental right now, it should mature rapidly with feedback (and hopefully code pull-requests) so that it becomes an integral part of the test dev experience.
+Karate includes a UI in the 'karate-core' JAR itself from version [0.5.0](https://github.com/intuit/karate/releases/tag/0.5.0) onwards. While experimental right now, it should mature rapidly with feedback (and hopefully code pull-requests) so that it becomes an integral part of the test dev experience.
 
 Here is a preview of what it can do: [Video](https://twitter.com/ptrthomas/status/889356965461217281)
 
