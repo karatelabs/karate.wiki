@@ -24,6 +24,9 @@ Fixed.
 A new [`multipart file`](https://github.com/intuit/karate/tree/6ccf6efe4742bfaa02c7ac31c3faa6a21b6d9b78#multipart-file) syntax was introduced. The old behavior where a file-stream passed to `multipart field` would 'short-cut' into a file-upload will still be supported (to reduce pain for those upgrading) - but we will deprecate this at a later date.
 
 ## Enhancements
+### Failures in called scripts now log the called script name
+Yes, this should have been done sooner.
+
 ### `call` and `callonce` can update 'global' shared variables and config
 This is a little subtle, but can dramatically reduce the 'noise' in your top-level script that does the main 'business' flow. You can move all the setup 'clutter' into called scripts. Refer to the [documentation for more](https://github.com/intuit/karate/tree/020b976685c8a84d0cbb621548bd2176c26a93c1#shared-scope).
 
@@ -68,3 +71,8 @@ A common need, which is to fully remove a JSON key or XML node (or attribute) fr
 
 ### Karate UI and Postman Import
 This is another big one ! Details [here](https://github.com/intuit/karate/wiki/Karate-UI).
+
+### Draft Spring REST Docs Support
+If you are interested refer to [this thread](https://github.com/intuit/karate/issues/25#issuecomment-318038190).
+
+Thanks to @rishabhbitsg for the [pull requests](https://github.com/intuit/karate/pulls?q=is%3Apr+author%3Arishabhbitsg) !
