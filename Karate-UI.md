@@ -33,4 +33,4 @@ The advantage of doing this from within your project is that in case you are usi
 ## Postman Import
 This is experimental, but can load most Postman collections. Use the Import-->Open menu for this.
 
-Once converted to a Karate script, you can view the "Raw" form and cut and paste. Saving to the file-system is not yet implemented.
+In the current 0.5.0 version the Karate *.feature file is also created on the file system next to the original Postman collection file. You can also view the "raw" form of the script from the UI and cut and paste it.
