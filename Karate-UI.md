@@ -31,7 +31,7 @@ App.main(new String[]{});
 The advantage of doing this from within your project is that in case you are using Java interop or depending on any JAR-s in the maven classpath (dependencies) - Karate would work correctly even while running in "UI" mode.
 
 ## Postman Import
-This is experimental, but can load most Postman collections. Use the Import-->Open menu for this. This has also been integrated into the karate-web UI.
+This is experimental, but can load most Postman collections. Use the Import-->Open menu for this. This has also been integrated into the [karate-web](https://github.com/intuit/karate/tree/master/karate-web) UI.
 
 In the current 0.5.0 version the Karate *.feature file is also created on the file system next to the original Postman collection file. You can also view the "raw" form of the script from the UI and cut and paste it.
 
