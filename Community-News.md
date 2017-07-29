@@ -1,3 +1,4 @@
+* [Karate: Web-Services Testing Made Simple](https://medium.com/blueprint-by-intuit/karate-web-services-testing-made-simple-366e8eb5adc0) a blog post introducing Karate by [Peter Thomas](https://twitter.com/ptrthomas)
 * [Karate a REST Test Tool – Basic API Testing](https://www.joecolantonio.com/2017/03/23/rest-test-tool-karate-api-testing/) - blog post and video tutorial by [Joe Colantonio](https://twitter.com/jcolantonio)
 * [Writing BDD-Style Webservice Tests with Karate and Java](http://www.hascode.com/2017/04/behavior-driven-development-writing-webservice-tests-with-java-and-karate/) - blog post and step-by-step tutorial by [Micha Kops](https://twitter.com/hascode)
 * [10 API testing tools to try in 2017](https://assertible.com/blog/10-api-testing-tools-to-try-in-2017) - blog post by [Christopher Reichert](https://twitter.com/creichert07) of [Assertible](https://twitter.com/AssertibleApp)
@@ -7,3 +8,5 @@
 * [New automation framework released to test APIs: Introducing Karate](http://www.tjmaher.com/2017/03/new-automation-framework-released-to.html) by [TJ Maher](https://twitter.com/tjmaher1)
 * [14 Open Source API Testing Tools For REST & SOAP Services](https://www.joecolantonio.com/2017/05/16/12-open-source-api-testing-tools-rest-soap-services/) by [Joe Colantonio](https://twitter.com/jcolantonio)
 * [Workshop on Karate](https://joostvanwollingen.gitbooks.io/test-tooling/cucumber-karate.html) by [Joost Van Wollingen](https://twitter.com/Jpjwolli)
+* [Yes, Karate is not *true* BDD](https://hackernoon.com/yes-karate-is-not-true-bdd-698bf4a9be39) blog post by [Peter Thomas](https://twitter.com/ptrthomas)
+* [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
