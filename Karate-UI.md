@@ -30,6 +30,9 @@ App.main(new String[]{});
 
 The advantage of doing this from within your project is that in case you are using Java interop or depending on any JAR-s in the maven classpath (dependencies) - Karate would work correctly even while running in "UI" mode.
 
+### Troubleshooting
+You may face problems on Ubuntu - since JavaFX may not be installed. Refer to [this comment](https://github.com/intuit/karate/issues/124#issuecomment-320212727) for how to solve this.
+
 ## Postman Import
 This is experimental, but can load most Postman collections. Use the Import-->Open menu for this. This has also been integrated into the [karate-web](https://github.com/intuit/karate/tree/master/karate-web) UI.
 
