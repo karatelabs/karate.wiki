@@ -13,6 +13,7 @@ Date | Info
 2017-06-29 | [Kurzeinführung in das Testen von Web-Services mit Karate und JUnit](https://blog.seibert-media.net/blog/2017/06/29/kurzeinfuehrung-in-das-testen-von-web-services-mit-karate-und-junit/) - article in German by [Micha Kops](https://twitter.com/hascode)
 2017-07-26 | [Testing a Java Spring Boot REST API with Karate](https://semaphoreci.com/community/tutorials/testing-a-java-spring-boot-rest-api-with-karate) - a detailed tutorial by [Micha Kops](https://twitter.com/hascode) - featured on the [Semaphore CI](https://twitter.com/semaphoreci) site
 2017-08-01 | [Karate: RESTful Testing](https://www.youtube.com/watch?v=LJJmSXJJTaY) YouTube video by SreeCharan Shroff
+2017-08-10 | [5 top open-source API testing tools: How to choose](https://techbeacon.com/5-top-open-source-api-testing-tools-how-choose) - [TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
