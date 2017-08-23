@@ -16,7 +16,7 @@ Date | Info
 2017-08-07 | [An Introduction to Testing Web Services with Karate and JUnit](https://blog.seibert-media.com/2017/08/07/introduction-to-testing-web-services-with-karate-and-junit/) - [Seibert Media Weblog](https://blog.seibert-media.com) post by [Micha Kops](https://twitter.com/hascode)
 2017-08-10 | [5 top open-source API testing tools: How to choose](https://techbeacon.com/5-top-open-source-api-testing-tools-how-choose) - [TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
 2017-08-17 | [How to Choose an API Testing Tool: 5 Options](https://www.joecolantonio.com/2017/08/17/how-to-choose-api-testing-tool/) - by [Joe Colantonio](https://twitter.com/jcolantonio)
-2017-08-21 | [Nailing Down API Testing With Karate Framework](https://blog.testproject.io/2017/08/21/api-testing-karate-framework/) - a tutorial quick-start by [Neill Lima](https://twitter.com/neillfontes)
+2017-08-21 | [Nailing Down API Testing With Karate Framework](https://blog.testproject.io/2017/08/21/api-testing-karate-framework/) - a tutorial quick-start by [Neill Lima](https://twitter.com/neillfontes) featured at [TestProject.io](https://twitter.com/TestProject_io)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
