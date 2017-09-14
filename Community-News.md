@@ -17,7 +17,7 @@ Date | Info
 2017-08-10 | [5 top open-source API testing tools: How to choose](https://techbeacon.com/5-top-open-source-api-testing-tools-how-choose) - [TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
 2017-08-17 | [How to Choose an API Testing Tool: 5 Options](https://www.joecolantonio.com/2017/08/17/how-to-choose-api-testing-tool/) - by [Joe Colantonio](https://twitter.com/jcolantonio)
 2017-08-21 | [Nailing Down API Testing With Karate Framework](https://blog.testproject.io/2017/08/21/api-testing-karate-framework/) - a tutorial quick-start by [Neill Lima](https://twitter.com/neillfontes) featured at [TestProject.io](https://twitter.com/TestProject_io)
-2017-09-09 | [Karate - Web-Service API Testing Made Simple](https://www.slideshare.net/VodqaBLR/karate-webservice-api-testing-made-simple) - slide deck presented at [ThoughtWorks vodQA](https://thoughtworks-bangalore.github.io/vodQA/#agenda)
+2017-09-09 | [Karate - Web-Service API Testing Made Simple](https://www.slideshare.net/VodqaBLR/karate-webservice-api-testing-made-simple) - slide deck presented at [ThoughtWorks vodQA](https://thoughtworks-bangalore.github.io/vodQA/#agenda) by [Peter Thomas](https://twitter.com/ptrthomas)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
