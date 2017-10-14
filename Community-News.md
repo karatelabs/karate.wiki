@@ -2,7 +2,7 @@
 Date | Info
 ---- | ----
 2017-02-27 | [Karate: Web-Services Testing Made Simple](https://medium.com/blueprint-by-intuit/karate-web-services-testing-made-simple-366e8eb5adc0) <br/>a blog post introducing Karate by [Peter Thomas](https://twitter.com/ptrthomas)
-2017-03-22 | [Karate: DSL for writing web service API acceptance tests](https://www.techgig.com/expert-speak/Karate-DSL-for-writing-web-service-API-acceptance-tests-BDD-1042) <br/>[TechGig](https://www.techgig.com) webinar by [Peter Thomas](https://twitter.com/ptrthomas)
+2017-03-22 | [Karate: DSL for writing web service API acceptance tests](https://www.techgig.com/expert-speak/Karate-DSL-for-writing-web-service-API-acceptance-tests-BDD-1042) <br/>[TechGig](https://www.techgig.com) webinar (recording) by [Peter Thomas](https://twitter.com/ptrthomas)
 2017-03-23 | [Karate a REST Test Tool – Basic API Testing](https://www.joecolantonio.com/2017/03/23/rest-test-tool-karate-api-testing/) <br/>blog post and video tutorial by [Joe Colantonio](https://twitter.com/jcolantonio)
 2017-03-26 | [New automation framework released to test APIs: Introducing Karate](http://www.tjmaher.com/2017/03/new-automation-framework-released-to.html) <br/>by [TJ Maher](https://twitter.com/tjmaher1)
 2017-04-01 | [Yes, Karate is not *true* BDD](https://hackernoon.com/yes-karate-is-not-true-bdd-698bf4a9be39) <br/>blog post by [Peter Thomas](https://twitter.com/ptrthomas)
