@@ -21,6 +21,7 @@ Date | Info
 2017-09-09 | [Karate - Web-Service API Testing Made Simple](https://www.slideshare.net/VodqaBLR/karate-webservice-api-testing-made-simple) <br/>slide deck presented at [ThoughtWorks vodQA](https://thoughtworks-bangalore.github.io/vodQA/#agenda) by [Peter Thomas](https://twitter.com/ptrthomas)
 2017-10-02 | [Automated API Testing Made Easy With Karate](https://www.testingexcellence.com/automated-api-testing-made-easy-karate/) <br/>a blog post and tutorial by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
 2017-10-03 | [Introduction to API Testing](https://therightsw.com/api-testing/) <br/>article by [The Right Software](https://therightsw.com/)
+2017-10-18 | [Tour of 10 Test Automation Frameworks](https://www.joecolantonio.com/2017/10/18/tour-10-test-automation-frameworks/) <br/>video by [Joe Colantonio](https://twitter.com/jcolantonio) (skip to 12:20)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
