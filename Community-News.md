@@ -22,6 +22,7 @@ Date | Info
 2017-10-02 | [Automated API Testing Made Easy With Karate](https://www.testingexcellence.com/automated-api-testing-made-easy-karate/) <br/>a blog post and tutorial by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
 2017-10-03 | [Introduction to API Testing](https://therightsw.com/api-testing/) <br/>article by [The Right Software](https://therightsw.com/)
 2017-10-18 | [Tour of 10 Test Automation Frameworks](https://www.joecolantonio.com/2017/10/18/tour-10-test-automation-frameworks/) <br/>video by [Joe Colantonio](https://twitter.com/jcolantonio) (skip to 12:20)
+2017-10-25 | [Automate API Testing with Karate](https://amido.com/blog/automate-api-testing-with-karate/) <br/>blog post on [Amido.com](https://twitter.com/WeAreAmido/status/923212140097437697) by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/)
 2017-10-27 | [Test Automation of Micro services / Web services with Karate](https://www.linkedin.com/pulse/micro-servicesweb-services-testing-karate-kushan-amarasiri) <br/>LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/)
 
 # Communities
