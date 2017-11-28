@@ -27,6 +27,7 @@ Date | Info
 2017-10-27 | [Test Automation of Micro services / Web services with Karate](https://www.linkedin.com/pulse/micro-servicesweb-services-testing-karate-kushan-amarasiri) <br/>LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/)
 2017-11-16 | [REST API Testing with Karate](http://www.baeldung.com/karate-rest-api-testing) <br/>Tutorial on [Baeldung.com](http://www.baeldung.com/)
 2017-11-19 | [Karate を使ったWebサービス テスト その１](https://qiita.com/ihgs/items/90c9a093384375f9beca) <br/>Japanese blog post and tutorial by [Isao Higashi](https://qiita.com/ihgs)
+2017-11-28 | [Automated Testing of Emails](https://www.testingexcellence.com/automated-testing-emails/) <br/>a blog post and tutorial by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
