@@ -30,7 +30,7 @@ Date | Info
 2017-11-16 | [REST API Testing with Karate](http://www.baeldung.com/karate-rest-api-testing) <br/>Tutorial on [Baeldung.com](http://www.baeldung.com/)
 2017-11-19 | [Karate を使ったWebサービス テスト その１](https://qiita.com/ihgs/items/90c9a093384375f9beca) <br/>Japanese blog post and tutorial by [Isao Higashi](https://qiita.com/ihgs)
 2017-11-20 | [GraphQL on the Edge](https://quickbooks-engineering.intuit.com/graphql-on-the-edge-12b6d60064b0) <br/>blog post by [Mike Fix](https://twitter.com/fixitup2) that mentions how the <br>[Intuit](https://www.intuit.com) [QuickBooks](https://quickbooks.intuit.com/) team uses Karate for testing [GraphQL](http://graphql.org)
-2017-11-25 | [Top 10 Most Popular API Testing Tools](https://www.utest.com/articles/top-10-most-popular-api-testing-tools) <br/>blog post by [Capital Terefe](https://about.me/capital.terefe)
+2017-11-25 | [Top 10 Most Popular API Testing Tools](https://medium.com/@CapitalTerefe/top-10-most-popular-api-testing-tools-62c43eefb870) <br/>blog post by [Capital Terefe](https://about.me/capital.terefe)
 2017-11-28 | [Automated Testing of Emails](https://www.testingexcellence.com/automated-testing-emails/) (using Karate) <br/>a blog post and tutorial by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
 2017-12-04 | [Сделайте тестирование API проще с помощью Karate](http://qaat.ru/sdelajte-testirovanie-api-proshhe-s-pomoshhyu-karate/) <br/>Russian intro to Karate and tutorial at [QAAT.RU](http://qaat.ru/)
 2017-12-06 | [Karate入門：Karateを使ったREST APIテスト](https://qiita.com/shimashima35/items/b5daaba6bd9880d91434) <br/>Japanese blog post and tutorial by [Yoshikazu Shimane](https://twitter.com/shimashima35)
