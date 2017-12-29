@@ -35,6 +35,7 @@ Date | Info
 2017-11-28 | [Automated Testing of Emails](https://www.testingexcellence.com/automated-testing-emails/) (using Karate) <br/>a blog post and tutorial by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
 2017-12-04 | [Сделайте тестирование API проще с помощью Karate](http://qaat.ru/sdelajte-testirovanie-api-proshhe-s-pomoshhyu-karate/) <br/>Russian intro to Karate and tutorial at [QAAT.RU](http://qaat.ru/)
 2017-12-06 | [Karate入門：Karateを使ったREST APIテスト](https://qiita.com/shimashima35/items/b5daaba6bd9880d91434) <br/>Japanese blog post and tutorial by [Yoshikazu Shimane](https://twitter.com/shimashima35)
+2017-12-29 | [Karate Integration with Allure Reporting](https://www.linkedin.com/pulse/karate-integration-allure-reporting-kushan-shalindra-amarasiri-/) <br/>LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
