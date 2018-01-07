@@ -37,6 +37,7 @@ Date | Info
 2017-12-04 | [Сделайте тестирование API проще с помощью Karate](http://qaat.ru/sdelajte-testirovanie-api-proshhe-s-pomoshhyu-karate/) <br/>Russian intro to Karate and tutorial at [QAAT.RU](http://qaat.ru/)
 2017-12-06 | [Karate入門：Karateを使ったREST APIテスト](https://qiita.com/shimashima35/items/b5daaba6bd9880d91434) <br/>Japanese blog post and tutorial by [Yoshikazu Shimane](https://twitter.com/shimashima35)
 2017-12-29 | [Karate Integration with Allure Reporting](https://www.linkedin.com/pulse/karate-integration-allure-reporting-kushan-shalindra-amarasiri-/) <br/>LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/)
+2018-01-03 [14个适用于REST和SOAP服务的开源API测试工具](https://www.testwo.com/article/1161) <br/>Chinese (translation of [article](https://www.joecolantonio.com/2017/05/16/12-open-source-api-testing-tools-rest-soap-services/) by [Joe Colantonio](https://www.joecolantonio.com))
 2018-01-05 | [10 API Testing Tools to Try this Year](http://www.indiumsoft.com/Blog/10-api-testing-tools-to-try-this-year/) <br/>[Indium](http://www.indiumsoft.com/) blog post by [Jovie Sylvia](http://www.indiumsoft.com/Blog/author/jovie-sylvia/)
 
 # Communities
