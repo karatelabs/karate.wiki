@@ -61,7 +61,7 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 **Short Fix Description**: Either duplicate the `configure headers` line in the 'called' feature (easy fix), or switch to using `shared scope` (recommended).
 
 ## Notable Enhancements and Fixes
-- [#255](../../issues/255) custom version string should be supported in the `Content-Type` header
+- [#255](../issues/255) custom version string should be supported in the `Content-Type` header
 - [#256](../../issues/256) non-json non-string fuzzy match does not work (fixed)
 - [#257](../../issues/257) Karate now supports `afterScenario` and `afterFeature` 'hooks', and you can get access to the 'raw' request and 'actual' headers sent on the wire
 - [#259](../../issues/259) Malformed JSON response stops test with error (fixed)
