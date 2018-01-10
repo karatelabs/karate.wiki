@@ -67,7 +67,7 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 ## Notable Enhancements and Fixes
 - [#255](../issues/255) custom version string should be supported in the `Content-Type` header
 - [#256](../issues/256) non-json non-string fuzzy match does not work (fixed)
-- [#257](../issues/257) Karate now supports `afterScenario` and `afterFeature` 'hooks', and you can get access to the 'raw' request and 'actual' headers sent on the wire
+- [#257](../issues/257) Karate now supports `afterScenario` and `afterFeature` 'hooks', and you can get access to test metadata such as the feature file name and scenario name via [`karate.info`](https://github.com/intuit/karate#the-karate-object)
 - [#259](../issues/259) Malformed JSON response stops test with error (fixed)
 - [#260](../issues/260) XML with DTD still does not parse correctly (fixed)
 - ---- Introduced the [`copy`](https://github.com/intuit/karate#copy) keyword
