@@ -4,7 +4,7 @@ In the process, some significant additions have been made to Karate's syntax plu
 
 ## Breaking Changes
 ### Karate Expressions Default to JS
-Karate used to attempt to 'auto-detect' JsonPath on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
+Karate used to attempt to 'auto-detect' JsonPath (and XPath) on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
 
 ```cucumber
 * def foo = bar[*].id
@@ -16,7 +16,7 @@ This had some non-ideal consequences, for example if you wanted to get the lengt
 * def len = (bar.length)
 ```
 
-Now, Karate 'defaults' to *always* expecting JS on the R.H.S. This has multiple advantages, there is no more 'guesswork' and trial-and-error needed, and the parsing logic became simpler and runs faster. So the above two lines can be now written like this. Prefxing a variable with `$` tells Karate to use JsonPath instead of JS:
+Now, Karate 'defaults' to *always* expecting JS on the R.H.S. This has multiple advantages, there is no more 'guesswork' and trial-and-error needed, and the parsing logic became simpler and runs faster. So the above two lines can be now written like this. Prefxing a variable with `$` [tells Karate to use JsonPath](https://github.com/intuit/karate#jsonpath-short-cuts) instead of JS:
 
 ```cucumber
 * def foo = $bar[*].id
@@ -71,6 +71,5 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 - [#262](../issues/262) syntax failures and typos now will fail scenario
 - [#267](../issues/267) result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
 - [#273](../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
-
 
 
