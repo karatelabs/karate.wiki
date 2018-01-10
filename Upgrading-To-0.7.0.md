@@ -3,7 +3,7 @@ Karate has had a re-vamp of the JavaScript evaluation engine, which improves exe
 In the process, some significant additions have been made to Karate's syntax plus a couple of carefully considered changes. The good news is that we estimate 80% of existing users will *NOT* face any issues. If you do run into breaking changes - you can breathe easy, as the fixes are *very* simple and likely to be addition of a single character or at the most - a single line.
 
 ## Breaking Changes
-### Karate Expressions Default to JS
+### (1) Karate Expressions Default to JS
 Karate used to attempt to 'auto-detect' JsonPath (and XPath) on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
 
 ```cucumber
@@ -29,9 +29,9 @@ For consistency, even XPath requires you to use the `$varname` form (just like J
 * def documentId = $myXml/root/EntityId
 ```
 
-**Short Fix Description**: All you need to do is prefix a `$` where necessary.
+:white_check_mark: **Short Fix Description**: All you need to do is prefix a `$` where necessary.
 
-### `#null` is stricter, key must be present
+### (2) `#null` is stricter, key must be present
 Karate used to treat all the following as 'equal' when doing a [`match`](https://github.com/intuit/karate#match).
 
 * `{}`
@@ -47,9 +47,9 @@ Not any more. So if you were using `#null` and you want to match even when the k
 
 Note that `#present` and `#notpresent` have been newly introduced and take care of [all the possibilities](https://github.com/intuit/karate#null-and-notpresent).
 
-**Short Fix Description**: All you need to do is prefix a `#` where necessary.
+:white_check_mark: **Short Fix Description**: All you need to do is prefix a `#` where necessary.
 
-### `call` will not re-use variables
+### (3) `call` will not re-use variables
 There was a bug in the implementation of [`call`](https://github.com/intuit/karate#call) where variables could be over-written by the 'called' routine even when *not* using ['shared scope'](https://github.com/intuit/karate#shared-scope). The most likely situation where you may run into issues is when:
 * you are using [`configure headers`](https://github.com/intuit/karate#configure-headers) with a JS function in your 'main' feature
 * the JS function depends on the value of a context variable (typically using `karate.get()`)
@@ -58,7 +58,7 @@ There was a bug in the implementation of [`call`](https://github.com/intuit/kara
 
 If you had faithfully followed the 'sign-in' example in the main Karate documentation, you might have this issue and the documentation has been updated to make clear what the 'right thing to do' is. Just refer to the table at the end of the section on [shared scope](https://github.com/intuit/karate#shared-scope).
 
-**Short Fix Description**: Either duplicate the `configure headers` line in the 'called' feature (easy fix), or switch to using `shared scope` (recommended).
+:white_check_mark: **Short Fix Description**: Either duplicate the `configure headers` line in the 'called' feature (easy fix), or switch to using `shared scope` (recommended).
 
 ## Notable Enhancements and Fixes
 - [#255](../issues/255) custom version string should be supported in the `Content-Type` header
@@ -71,5 +71,4 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 - [#262](../issues/262) syntax failures and typos now will fail scenario
 - [#267](../issues/267) result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
 - [#273](../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
-
 
