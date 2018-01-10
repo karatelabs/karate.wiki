@@ -62,15 +62,15 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 
 ## Notable Enhancements and Fixes
 - [#255](../issues/255) custom version string should be supported in the `Content-Type` header
-- [#256](../../issues/256) non-json non-string fuzzy match does not work (fixed)
-- [#257](../../issues/257) Karate now supports `afterScenario` and `afterFeature` 'hooks', and you can get access to the 'raw' request and 'actual' headers sent on the wire
-- [#259](../../issues/259) Malformed JSON response stops test with error (fixed)
-- [#260](../../issues/260) XML with DTD still does not parse correctly (fixed)
+- [#256](../issues/256) non-json non-string fuzzy match does not work (fixed)
+- [#257](../issues/257) Karate now supports `afterScenario` and `afterFeature` 'hooks', and you can get access to the 'raw' request and 'actual' headers sent on the wire
+- [#259](../issues/259) Malformed JSON response stops test with error (fixed)
+- [#260](../issues/260) XML with DTD still does not parse correctly (fixed)
 - ---- Introduced the [`copy`](https://github.com/intuit/karate#copy) keyword
 - ---- Introduced the [`eval`](https://github.com/intuit/karate#eval) keyword
-- [#262](../../issues/262) syntax failures and typos now will fail scenario
-- [#267](../../issues/267) result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
-- [#273](../../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
+- [#262](../issues/262) syntax failures and typos now will fail scenario
+- [#267](../issues/267) result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
+- [#273](../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
 
 
 
