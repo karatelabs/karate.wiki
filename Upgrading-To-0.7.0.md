@@ -51,7 +51,7 @@ Not any more. So if you were using `#null` and you want to match even when the k
 
 Note that `#present` and `#notpresent` have been newly introduced and take care of [all the possibilities](https://github.com/intuit/karate#null-and-notpresent).
 
-:white_check_mark: **Short Fix Description**: All you need to do is prefix a `#` where necessary.
+:white_check_mark: **Short Fix Description**: All you need to do is prefix a `#` where necessary or use `'##null'` instead of an expected `null` or just use `#ignore`.
 
 ### (3) `call` will not re-use variables
 There was a bug in the implementation of [`call`](https://github.com/intuit/karate#call) where variables could be over-written by the 'called' routine even when *not* using ['shared scope'](https://github.com/intuit/karate#shared-scope). The most likely situation where you may run into issues is when:
