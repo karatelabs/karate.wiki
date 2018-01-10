@@ -1,1 +1,77 @@
-Temp
+Karate has had a re-vamp of the JavaScript evaluation engine, which improves execution performance by more than 50%. And Karate has expanded into the area of [API test-doubles](https://medium.com/@ptrthomas/api-consumer-contract-tests-and-test-doubles-with-karate-72c30ea25c18).
+
+In the process, some significant additions have been made to Karate's syntax plus a couple of carefully considered changes. The good news is that we estimate 80% of existing users will *NOT* face any issues. If you do run into breaking changes - you can breathe easy, as the fixes are *very* simple and likely to be addition of a single character or at the most - a single line.
+
+## Breaking Changes
+### Karate Expressions Default to JS
+Karate used to attempt to 'auto-detect' JsonPath on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
+
+```cucumber
+* def foo = bar[*].id
+```
+
+This had some non-ideal consequences, for example if you wanted to get the length of `bar`, you would have to 'force' JavaScript evaluation, by wrapping in parentheses:
+
+```cucumber
+* def len = (bar.length)
+```
+
+Now, Karate 'defaults' to *always* expecting JS on the R.H.S. This has multiple advantages, there is no more 'guesswork' and trial-and-error needed, and the parsing logic became simpler and runs faster. So the above two lines can be now written like this. Prefxing a variable with `$` tells Karate to use JsonPath instead of JS:
+
+```cucumber
+* def foo = $bar[*].id
+* def len = bar.length
+```
+
+For consistency, even XPath requires you to use the `$varname` form (just like JsonPath):
+
+```cucumber
+* def documentId = $myXml/root/EntityId
+```
+
+**Short Fix Description**: All you need to do is prefix a `$` where necessary.
+
+### `#null` is stricter, key must be present
+Karate used to treat all the following as 'equal' when doing a [`match`](https://github.com/intuit/karate#match).
+
+* `{}`
+* `{ foo: null }`
+* `{ foo: '#null' }`
+
+Not any more. So if you were using `#null` and you want to match even when the key is *not* present, just use the 'optional null' marker.
+
+```cucumber
+* def test = {}
+* match test == { foo: '##null' }
+```
+
+Note that `#present` and `#notpresent` have been newly introduced and take care of [all the possibilities](https://github.com/intuit/karate#null-and-notpresent).
+
+**Short Fix Description**: All you need to do is prefix a `#` where necessary.
+
+### `call` will not re-use variables
+There was a bug in the implementation of [`call`](https://github.com/intuit/karate#call) where variables could be over-written by the 'called' routine even when *not* using ['shared scope'](https://github.com/intuit/karate#shared-scope). The most likely situation where you may run into issues is when:
+* you are using [`configure headers`](https://github.com/intuit/karate#configure-headers) with a JS function in your 'main' feature
+* the JS function depends on the value of a context variable (typically using `karate.get()`)
+* you attempt to set the value of this variable in the 'called' feature - which will not be 'seen' by the JS function because it is executing in a *different* 'sandbox' (of the parent / caller)
+* you make an HTTP request in the 'called' feature that depends on the JS function working correctly, typically when you do more than one call as part of an authentication flow
+
+If you had faithfully followed the 'sign-in' example in the main Karate documentation, you might have this issue and the documentation has been updated to make clear what the 'right thing to do' is. Just refer to the table at the end of the section on [shared scope](https://github.com/intuit/karate#shared-scope).
+
+**Short Fix Description**: Either duplicate the `configure headers` line in the 'called' feature (easy fix), or switch to using `shared scope` (recommended).
+
+## Notable Enhancements and Fixes
+- #255 custom version string should be supported in the `Content-Type` header
+- #256 non-json non-string fuzzy match does not work (fixed)
+- #257 Karate now supports `afterScenario` and `afterFeature` 'hooks', and you can get access to the 'raw' request and 'actual' headers sent on the wire
+- #259 Malformed JSON response stops test with error (fixed)
+- #260 XML with DTD still does not parse correctly (fixed)
+- ---- Introduced the [`copy`](https://github.com/intuit/karate#copy) keyword
+- ---- Introduced the [`eval`](https://github.com/intuit/karate#eval) keyword
+- #262 syntax failures and typos now will fail scenario
+- #267 result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
+- #273 option to run a global one-time init routine especially for auth `karate.runSingle()`
+
+
+
+
