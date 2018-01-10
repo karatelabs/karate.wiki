@@ -1,6 +1,8 @@
 Karate has had a re-vamp of the JavaScript evaluation engine, which improves execution performance by more than 50%. And Karate has expanded into the area of [API test-doubles](https://medium.com/@ptrthomas/api-consumer-contract-tests-and-test-doubles-with-karate-72c30ea25c18).
 
-In the process, some significant additions have been made to Karate's syntax plus a couple of carefully considered changes. The good news is that we estimate 80% of existing users will *NOT* face any issues. Even if you do run into breaking changes - you can breathe easy, as the fixes are *very* simple and likely to be addition of a single character or at the most - a single line.
+In the process, some significant additions have been made to Karate's syntax plus a couple of carefully considered changes. The good news is that we estimate 80% of existing users will *NOT* face any issues. Even if you do run into breaking changes - you can breathe easy, as the fixes are *very* simple and likely to be addition of a single character, or at the most - a single line.
+
+Important: Please do provide feedback if you run into any other issues !
 
 ## Breaking Changes
 ### (1) Karate Expressions Default to JS
