@@ -31,6 +31,8 @@ For consistency, even XPath requires you to use the `$varname` form (just like J
 * def documentId = $myXml/root/EntityId
 ```
 
+Note that there is no change to the [`get`](https://github.com/intuit/karate#get) syntax. Just that `$varname[*].id` is now an alternative to `get varname[*].id`.
+
 :white_check_mark: **Short Fix Description**: All you need to do is prefix a `$` where necessary.
 
 ### (2) `#null` is stricter, key must be present
@@ -73,4 +75,3 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 - [#262](../issues/262) syntax failures and typos now will fail scenario
 - [#267](../issues/267) result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
 - [#273](../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
-
