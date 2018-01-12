@@ -5,7 +5,18 @@ In the process, some significant additions have been made to Karate's syntax plu
 Important: Please do provide feedback if you run into any other issues !
 
 ## Breaking Changes
-### (1) Karate Expressions Default to JS
+### (1) You need to be on a JRE version at least `1.8.0_112` or greater
+This should not be an issue for most teams and it is quite likely that you are already on a recent enough version. But do check, and the problem that you can run into will [look like this](https://github.com/intuit/karate/issues/282#issuecomment-357316160):
+
+```
+java.lang.RuntimeException: evaluation of karate-config.js failed:
+	at com.intuit.karate.ScriptContext.<init>(ScriptContext.java:150)
+        ...
+	at com.intellij.rt.execution.junit.JUnitStarter.main(JUnitStarter.java:70)
+Caused by: com.intuit.karate.exception.KarateException: javascript function call failed: ReferenceError: "karate" is not defined        
+```
+
+### (2) Karate Expressions Default to JS
 Karate used to attempt to 'auto-detect' JsonPath (and XPath) on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
 
 ```cucumber
@@ -35,7 +46,7 @@ Note that there is no change to the [`get`](https://github.com/intuit/karate#get
 
 :white_check_mark: **Short Fix Description**: All you need to do is prefix a `$` where necessary.
 
-### (2) `#null` is stricter, key must be present
+### (3) `#null` is stricter, key must be present
 Karate used to treat all the following as 'equal' when doing a [`match`](https://github.com/intuit/karate#match).
 
 * `{}`
@@ -53,7 +64,7 @@ Note that `#present` and `#notpresent` have been newly introduced and take care 
 
 :white_check_mark: **Short Fix Description**: All you need to do is prefix a `#` where necessary or use `'##null'` instead of an expected `null` or just use `#ignore`.
 
-### (3) `call` will not re-use variables
+### (4) `call` will not re-use variables
 There was a bug in the implementation of [`call`](https://github.com/intuit/karate#call) where variables could be over-written by the 'called' routine even when *not* using ['shared scope'](https://github.com/intuit/karate#shared-scope). The most likely situation where you may run into issues is when:
 * you are using [`configure headers`](https://github.com/intuit/karate#configure-headers) with a JS function in your 'main' feature
 * the JS function depends on the value of a context variable (typically using `karate.get()`)
