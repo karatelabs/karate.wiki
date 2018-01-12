@@ -64,7 +64,7 @@ Note that `#present` and `#notpresent` have been newly introduced and take care 
 
 :white_check_mark: **Short Fix Description**: All you need to do is prefix a `#` where necessary or use `'##null'` instead of an expected `null` or just use `#ignore`.
 
-### (4) `call` will not re-use variables
+### (4) `call` will not re-use or "share" variables
 There was a bug in the implementation of [`call`](https://github.com/intuit/karate#call) where variables could be over-written by the 'called' routine even when *not* using ['shared scope'](https://github.com/intuit/karate#shared-scope). The most likely situation where you may run into issues is when:
 * you are using [`configure headers`](https://github.com/intuit/karate#configure-headers) with a JS function in your 'main' feature
 * the JS function depends on the value of a context variable (typically using `karate.get()`)
