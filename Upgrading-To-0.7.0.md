@@ -75,3 +75,4 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 - [#262](../issues/262) syntax failures and typos now will fail scenario
 - [#267](../issues/267) result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
 - [#273](../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
+- [#282](../issues/282) NPE when first Scenario is Outline in 0.6.2
