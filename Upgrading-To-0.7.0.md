@@ -36,7 +36,7 @@ Now, Karate 'defaults' to *always* expecting JS on the R.H.S. This has multiple 
 * def len = bar.length
 ```
 
-For consistency, even XPath requires you to use the `$varname` form (just like JsonPath):
+For consistency, even XPath requires you to use the `$varname` form if *not* operating on the [`response`](https://github.com/intuit/karate#response) variable:
 
 ```cucumber
 * def documentId = $myXml/root/EntityId
