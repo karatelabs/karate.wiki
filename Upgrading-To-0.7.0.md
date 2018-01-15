@@ -19,7 +19,7 @@ Caused by: com.intuit.karate.exception.KarateException: javascript function call
 :white_check_mark: **Short Fix Description**: Upgrade to the latest version of the [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 JRE.
 
 ### (2) Karate Expressions Default to JS
-#### And JsonPath (and XPath) that references variables need to be pre-fixed with `$` on the RHS
+#### And JsonPath (or XPath) that refers to a variable other than `response` needs to be pre-fixed with `$` on the RHS
 Karate used to attempt to 'auto-detect' JsonPath (and XPath) on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
 
 ```cucumber
