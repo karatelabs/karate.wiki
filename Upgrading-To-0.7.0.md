@@ -17,6 +17,7 @@ Caused by: com.intuit.karate.exception.KarateException: javascript function call
 ```
 
 ### (2) Karate Expressions Default to JS
+#### And JsonPath (and XPath) referencing variables need to pre-fixed with `$` on the RHS
 Karate used to attempt to 'auto-detect' JsonPath (and XPath) on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
 
 ```cucumber
