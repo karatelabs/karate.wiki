@@ -16,6 +16,8 @@ java.lang.RuntimeException: evaluation of karate-config.js failed:
 Caused by: com.intuit.karate.exception.KarateException: javascript function call failed: ReferenceError: "karate" is not defined        
 ```
 
+:white_check_mark: **Short Fix Description**: Upgrade to the latest version of the [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 JRE.
+
 ### (2) Karate Expressions Default to JS
 #### And JsonPath (and XPath) referencing variables need to pre-fixed with `$` on the RHS
 Karate used to attempt to 'auto-detect' JsonPath (and XPath) on the Right-Hand-Side of [Karate Expressions](https://github.com/intuit/karate#karate-expressions). For example this used to work:
