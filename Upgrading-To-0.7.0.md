@@ -93,4 +93,4 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 - [#273](../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
 - [#281](../issues/281) you can now (optionally) use a specified certificate for HTTPS / mutual authentication
 - [#282](../issues/282) NPE when first Scenario is Outline in 0.6.2
-- ---- Parallel reporter log now summarizes error messages at the *end* of a test-run making it much easier to troubleshoot a large suite if you only have access to the console
+- ---- Parallel reporter now summarizes error messages at the *end* of a test-run making it much easier to troubleshoot a large suite if you only have access to the console log
