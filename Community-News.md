@@ -41,6 +41,7 @@ Date | Info
 2018-01-05 | [10 API Testing Tools to Try this Year](http://www.indiumsoft.com/Blog/10-api-testing-tools-to-try-this-year/) <br/>[Indium](http://www.indiumsoft.com/) blog post by [Jovie Sylvia](http://www.indiumsoft.com/Blog/author/jovie-sylvia/)
 2018-01-07 | [API Consumer-Contract Tests and Test-Doubles with Karate](https://hackernoon.com/api-consumer-contract-tests-and-test-doubles-with-karate-72c30ea25c18) <br/>blog post by [Peter Thomas](https://twitter.com/ptrthomas)
 2018-01-08 | [SiteScope REST APIs – Automate using Karate](https://community.softwaregrp.com/t5/All-About-the-Apps/SiteScope-REST-APIs-Automate-using-Karate/ba-p/1628241) <br/>[MicroFocus SiteScope](https://software.microfocus.com/en-us/software/sitescope) blog post by [Kanika](https://community.softwaregrp.com/t5/user/viewprofilepage/user-id/162737)
+2018-01-16 | [Karate Web Service Test Framework](https://www.swtestacademy.com/karate-web-service-test-framework/) <br/>blog post in Turkish by [SW Test Academy](https://twitter.com/swtestacademy)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
