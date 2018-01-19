@@ -90,7 +90,7 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 - ---- Introduced the [`eval`](https://github.com/intuit/karate#eval) keyword
 - [#262](../issues/262) syntax failures and typos now will fail scenario
 - [#267](../issues/267) result of `karate.read()` of JSON within a JS function would not 'cross over' (fixed)
-- [#273](../issues/273) option to run a global one-time init routine especially for auth `karate.runSingle()`
+- [#273](../issues/273) option to run a global one-time init routine especially for auth [`karate.runSingle()`](https://github.com/intuit/karate#hooks)
 - [#281](../issues/281) you can now (optionally) use a specified certificate for HTTPS / mutual authentication
 - [#282](../issues/282) NPE when first Scenario is Outline in 0.6.2
 - ---- Parallel reporter now summarizes error messages at the *end* of a test-run making it much easier to troubleshoot a large suite if you only have access to the console log
