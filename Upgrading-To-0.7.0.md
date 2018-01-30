@@ -80,6 +80,11 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 
 :white_check_mark: **Short Fix Description**: Either duplicate the `configure headers` line in the 'called' feature (easy fix), or switch to using `shared scope` (recommended).
 
+### (5) Cucumber native `plugins` if specified for the JUnit runner will be ignored
+If you use something like `@CucumberOptions(plugin = {"pretty", "json:target/cucumber/cucumber-data"})` in conjunction with the [JUnit runner](https://github.com/intuit/karate#cucumber-options), the plugins or formatters specified will be ignored. With Karate, all you need is either the [parallel runner](https://github.com/intuit/karate#parallel-execution) (which emits the JUnit XML and the Cucumber standard JSON which most CI and third-party reporting tools can consume) or the [HTML report](https://github.com/intuit/karate#junit-html-report).
+
+:white_check_mark: **Short Fix Description**: If you were relying on JSON like in the example above, switch to the parallel runner, which is more suited for API tests. Else you don't need to change anything, `plugins` will be silently ignored.
+
 ## Notable Enhancements and Fixes
 - [#255](../issues/255) custom version string should be supported in the `Content-Type` header
 - [#256](../issues/256) non-json non-string fuzzy match does not work (fixed)
