@@ -1,6 +1,8 @@
 # Introduction
 Karate includes a UI in the 'karate-core' JAR itself from version [0.5.0](https://github.com/intuit/karate/releases/tag/0.5.0) onwards. While experimental right now, it should mature rapidly with feedback (and hopefully code pull-requests) so that it becomes an integral part of the test dev experience.
 
+You can easily get this as a stand-alone binary / executable JAR ([download](https://dl.bintray.com/ptrthomas/karate/)). Refer to the [Karate-Netty documentation](https://github.com/intuit/karate/tree/master/karate-netty#ui).
+
 Here is a preview of what it can do: [Video](https://twitter.com/ptrthomas/status/889356965461217281)
 
 ## Java API
