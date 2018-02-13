@@ -101,3 +101,9 @@ If you use something like `@CucumberOptions(plugin = {"pretty", "json:target/cuc
 - [#281](../issues/281) you can now (optionally) use a specified certificate for HTTPS / mutual authentication
 - [#282](../issues/282) NPE when first Scenario is Outline in 0.6.2
 - ---- Parallel reporter now summarizes error messages at the *end* of a test-run making it much easier to troubleshoot a large suite if you only have access to the console log
+- [#298](../issues/298) Empty string supported as the `Content-Type` header (only supported in Apache)
+- [#300](../issues/300) Combination of `form-field` and `header` would re-set headers
+- ---- Introduced [`configure charset`](https://github.com/intuit/karate#configure) which defaults to `utf-8` so existing tests should work un-changed, also see [#302](../issues/302)
+- [#306](../issues/306) Improved JavaFX UI, thanks to @RavinderSinghMaan for the PR
+- [#309](../issues/309) Introduced [`match contains any`](https://github.com/intuit/karate#match-contains-any)
+- [#311](../issues/311) Improved JUnit dev-mode report, thanks to @athityakumar for the PR
