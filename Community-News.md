@@ -46,6 +46,7 @@ Date | Info
 2018-01-25 | [Top 10 API Testing Tools In 2018: REST & SOAP](https://www.guru99.com/top-6-api-testing-tool.html) <br/>list at [guru99.com](https://www.guru99.com)
 2018-01-27 | [Karate Web Service Testing](https://www.swtestacademy.com/karate-web-service-testing/) <br/>blog post by [Ali Aktolun](https://twitter.com/aktolun_ali) at [SW Test Academy](https://twitter.com/swtestacademy)
 2018-02-07 | [6 Great API Testing Tools You Should Use in 2018](http://blog.verbat.com/6-great-api-testing-tools-in-2018/) <br/>blog post by [Suraj Jayaram](http://blog.verbat.com/author/suraj/) at [Verbat.com](http://www.verbat.com)
+2018-02-07 | [Test Automation of Micro services/Web services with Karate](http://qatuts.com/api_testing/test-automation-micro-services-web-services-karate/) <br/>re-post of a LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) at [QA Tutorials](http://qatuts.com/)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
