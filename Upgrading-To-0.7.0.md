@@ -104,6 +104,6 @@ If you use something like `@CucumberOptions(plugin = {"pretty", "json:target/cuc
 - [#298](../issues/298) Empty string supported as the `Content-Type` header (only supported in Apache)
 - [#300](../issues/300) Combination of `form-field` and `header` would re-set headers
 - ---- Introduced [`configure charset`](https://github.com/intuit/karate#configure) which defaults to `utf-8` so existing tests should work un-changed, also see [#302](../issues/302)
-- [#306](../issues/306) Improved JavaFX UI, thanks to @RavinderSinghMaan for the PR
+- [#306](../issues/306) Improved JavaFX UI, thanks to [@RavinderSinghMaan](https://github.com/RavinderSinghMaan) for the PR
 - [#309](../issues/309) Introduced [`match contains any`](https://github.com/intuit/karate#match-contains-any)
-- [#311](../issues/311) Improved JUnit dev-mode report, thanks to @athityakumar for the PR
+- [#311](../issues/311) Improved JUnit dev-mode report, thanks to [@athityakumar](https://github.com/athityakumar) for the PR
