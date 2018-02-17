@@ -82,10 +82,17 @@ If you had faithfully followed the 'sign-in' example in the main Karate document
 
 :white_check_mark: **Short Fix Description**: Either duplicate the `configure headers` line in the 'called' feature (easy fix), or switch to using `shared scope` (recommended).
 
-### (5) Cucumber native `plugins` if specified for the JUnit runner will be ignored
-If you use something like `@CucumberOptions(plugin = {"pretty", "json:target/cucumber/cucumber-data"})` in conjunction with the [JUnit runner](https://github.com/intuit/karate#cucumber-options), the plugins or formatters specified will be ignored. With Karate, all you need is either the [parallel runner](https://github.com/intuit/karate#parallel-execution) (which emits the JUnit XML and the Cucumber standard JSON which most CI and third-party reporting tools can consume) or the [HTML report](https://github.com/intuit/karate#junit-html-report).
+### (5) Karate will send `charset=utf-8` in the request `Content-Type` header by default
+This is expected to be the intent almost all the time. You can over-ride this per-request by setting the [`header`](https://github.com/intuit/karate#header), for example `* header Content-Type = 'application/xml;charset=ISO-8859-15'`. To set the request `charset` 'globally', use the [`configure charset`](https://github.com/intuit/karate#configure) keyword. 
 
-:white_check_mark: **Short Fix Description**: If you were relying on JSON like in the example above, switch to the parallel runner, which is more suited for API tests. Else you don't need to change anything, and `plugins` will be silently ignored.
+In rare cases, the server may be unable to handle a `charset` appearing in the `Content-Type` header, and we encountered this once when the entity happened to be part of a multipart request. This actually can be considered as a bug in the server but you can work around this case by setting `* configure charset = null` before the HTTP request is made.
+
+:white_check_mark: **Short Fix Description**: Set `* configure charset = null` only if you run into a situation where the server doesn't like a `charset` appearing in the `Content-Type` header (which should ideally be fixed on the server).
+
+### (6) Cucumber native `plugins` if specified for the JUnit runner will be ignored
+Most users will not be impacted by this. But if you use something like `@CucumberOptions(plugin = {"pretty", "json:target/cucumber/cucumber-data"})` in conjunction with the [JUnit runner](https://github.com/intuit/karate#cucumber-options), the value of `plugin` (or `format`) if specified will be ignored. With Karate, all you need is either the [parallel runner](https://github.com/intuit/karate#parallel-execution) (which emits the JUnit XML and the Cucumber standard JSON which most CI and third-party reporting tools can consume) or the [HTML report](https://github.com/intuit/karate#junit-html-report).
+
+:white_check_mark: **Short Fix Description**: If you were relying on JSON like in the example above, switch to the parallel runner, which is more suited for API tests. Else you don't need to change anything, and the value of `plugin` will be silently ignored.
 
 ## Notable Enhancements and Fixes
 - [#255](../issues/255) custom version string should be supported in the `Content-Type` header
