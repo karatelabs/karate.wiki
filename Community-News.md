@@ -48,6 +48,7 @@ Date | Info
 2018-01-29 | [Karate framework — approach for testing your API](https://medium.com/evbinary/karate-framework-approach-for-testing-your-api-9106ef647acd) <br/>tutorial / blog post by [Oleg Mazurashu](https://medium.com/@oleg.mazurashu) at the [EVBox](https://twitter.com/evbox) [engineering blog](https://medium.com/evbinary)
 2018-02-07 | [6 Great API Testing Tools You Should Use in 2018](http://blog.verbat.com/6-great-api-testing-tools-in-2018/) <br/>blog post by [Suraj Jayaram](http://blog.verbat.com/author/suraj/) at [Verbat.com](http://www.verbat.com)
 2018-02-07 | [Test Automation of Micro services/Web services with Karate](http://qatuts.com/api_testing/test-automation-micro-services-web-services-karate/) <br/>re-post of a LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) at [QA Tutorials](http://qatuts.com/)
+2018-02-22 | [Testing micro-services with Karate](https://www.youtube.com/watch?v=YWK4J3lhFw4) <br/>[HackerEarth](https://www.hackerearth.com/) Webinar (recording / YouTube) by [Peter Thomas](https://twitter.com/ptrthomas)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
