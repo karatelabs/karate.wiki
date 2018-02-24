@@ -49,6 +49,7 @@ Date | Info
 2018-02-07 | [6 Great API Testing Tools You Should Use in 2018](http://blog.verbat.com/6-great-api-testing-tools-in-2018/) <br/>blog post by [Suraj Jayaram](http://blog.verbat.com/author/suraj/) at [Verbat.com](http://www.verbat.com)
 2018-02-07 | [Test Automation of Micro services/Web services with Karate](http://qatuts.com/api_testing/test-automation-micro-services-web-services-karate/) <br/>re-post of a LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) at [QA Tutorials](http://qatuts.com/)
 2018-02-22 | [Testing micro-services with Karate](https://www.youtube.com/watch?v=YWK4J3lhFw4) <br/>[HackerEarth](https://www.hackerearth.com/) Webinar (recording / YouTube) by [Peter Thomas](https://twitter.com/ptrthomas)
+2018-04-18 | [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>planned RVA QA Meetup event
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
