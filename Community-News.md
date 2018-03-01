@@ -50,8 +50,8 @@ Date | Info
 2018-02-07 | [Test Automation of Micro services/Web services with Karate](http://qatuts.com/api_testing/test-automation-micro-services-web-services-karate/) <br/>re-post of a LinkedIn article by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) at [QA Tutorials](http://qatuts.com/)
 2018-02-22 | [Testing micro-services with Karate](https://www.youtube.com/watch?v=YWK4J3lhFw4) <br/>[HackerEarth](https://www.hackerearth.com/) Webinar (recording / YouTube) by [Peter Thomas](https://twitter.com/ptrthomas)
 2018-02-26 | [Probar servicios web es fácil si practicas Karate](https://www.paradigmadigital.com/dev/probar-servicios-web-facil-practicas-karate/) <br/>blog post and tutorial by  Manuel Abril of [Paradigma Digital](https://twitter.com/paradigmate)
-2018-03-23 | [Data Driven Micro Services Automation with BDD using Cucumber and Karate](http://seleniumsummit18.agiletestingalliance.org/#Workshops) <br/>Post-Conference Workshop by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) at [Selenium Automation Summit 2018](http://seleniumsummit18.agiletestingalliance.org)
-2018-04-18 | [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>planned RVA QA Meetup event
+2018-03-23 | (planned) [Data Driven Micro Services Automation with BDD using Karate](http://seleniumsummit18.agiletestingalliance.org/#Workshops) <br/>Post-Conference Workshop by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) <br/>at [Selenium Automation Summit 2018](http://seleniumsummit18.agiletestingalliance.org)
+2018-04-18 | (planned) [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>RVA QA Meetup event
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
