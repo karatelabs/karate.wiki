@@ -51,6 +51,7 @@ Date | Info
 2018-02-22 | [Testing micro-services with Karate](https://www.youtube.com/watch?v=YWK4J3lhFw4) <br/>[HackerEarth](https://www.hackerearth.com/) Webinar (recording / YouTube) by [Peter Thomas](https://twitter.com/ptrthomas)
 2018-02-26 | [Probar servicios web es fácil si practicas Karate](https://www.paradigmadigital.com/dev/probar-servicios-web-facil-practicas-karate/) <br/>blog post and tutorial by  Manuel Abril of [Paradigma Digital](https://twitter.com/paradigmate) (Spain)
 2018-03-05 | [9 top open-source testing automation frameworks: How to choose](https://techbeacon.com/9-top-open-source-testing-automation-frameworks-how-choose) <br/>[TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
+2018-03-13 | RyanAir Labs Poland [features Karate on their careers page](https://twitter.com/KarateDSL/status/973581198978174977)
 2018-03-23 | (planned) [Data Driven Micro Services Automation with BDD using Karate](http://seleniumsummit18.agiletestingalliance.org/#Workshops) <br/>Post-Conference Workshop by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) <br/>at [Selenium Automation Summit 2018](http://seleniumsummit18.agiletestingalliance.org)
 2018-04-18 | (planned) [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>RVA QA Meetup event
 
