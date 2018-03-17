@@ -54,6 +54,7 @@ Date | Info
 2018-03-13 | RyanAir Labs Poland [features Karate on their careers page](https://twitter.com/KarateDSL/status/973581198978174977)
 2018-03-23 | (planned) [Data Driven Micro Services Automation with BDD using Karate](http://seleniumsummit18.agiletestingalliance.org/#Workshops) <br/>Post-Conference Workshop by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) <br/>at [Selenium Automation Summit 2018](http://seleniumsummit18.agiletestingalliance.org)
 2018-04-18 | (planned) [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>RVA QA Meetup event
+2018-04-19 | (planned) [Ceinture noire Karate en tests d’API REST](http://cfp.devoxx.fr/2018/talk/INV-5571/Ceinture_noire_Karate_en_tests_d%E2%80%99API_REST) <br/>[Devoxx.fr](http://www.devoxx.fr) talk by [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
