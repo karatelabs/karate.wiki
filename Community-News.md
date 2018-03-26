@@ -3,7 +3,6 @@ Date | Info
 ---- | ----
 2017-02-27 | [Karate: Web-Services Testing Made Simple](https://medium.com/blueprint-by-intuit/karate-web-services-testing-made-simple-366e8eb5adc0) / [DZone](https://dzone.com/articles/karate-web-services-testing-made-simple) <br/>a blog post introducing Karate by [Peter Thomas](https://twitter.com/ptrthomas)
 2017-03-22 | [Karate: DSL for writing web service API acceptance tests](https://www.techgig.com/expert-speak/Karate-DSL-for-writing-web-service-API-acceptance-tests-BDD-1042) <br/>[TechGig](https://www.techgig.com) webinar (recording) by [Peter Thomas](https://twitter.com/ptrthomas)
-2017-03-22 | [API Testing Tools: The Ultimate Guide](https://octoperf.com/blog/2018/03/22/api-testing-tools/) <br/>List and evaluation of API testing tools on the [OctoPerf](https://octoperf.com/) web-site
 2017-03-23 | [Karate a REST Test Tool – Basic API Testing](https://www.joecolantonio.com/2017/03/23/rest-test-tool-karate-api-testing/) <br/>blog post and video tutorial by [Joe Colantonio](https://twitter.com/jcolantonio)
 2017-03-26 | [New automation framework released to test APIs: Introducing Karate](http://www.tjmaher.com/2017/03/new-automation-framework-released-to.html) <br/>by [TJ Maher](https://twitter.com/tjmaher1)
 2017-04-01 | [Yes, Karate is not *true* BDD](https://hackernoon.com/yes-karate-is-not-true-bdd-698bf4a9be39) <br/>blog post by [Peter Thomas](https://twitter.com/ptrthomas)
@@ -56,7 +55,8 @@ Date | Info
 2018-03-05 | [9 top open-source testing automation frameworks: How to choose](https://techbeacon.com/9-top-open-source-testing-automation-frameworks-how-choose) <br/>[TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
 2018-03-13 | RyanAir Labs Poland [features Karate on their careers page](https://twitter.com/KarateDSL/status/973581198978174977)
 2018-03-15 | [Karate Team Wins A Scott Cook Innovation Award](https://intuitblog.com/powering-prosperity/karate-team-wins-a-scott-cook-innovation-award/) <br/>[Intuit Blog](https://intuitblog.com/) article with a little bit of history.
-2018-03-23 | (planned) [Data Driven Micro Services Automation with BDD using Karate](http://seleniumsummit18.agiletestingalliance.org/#Workshops) <br/>Post-Conference Workshop by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) <br/>at [Selenium Automation Summit 2018](http://seleniumsummit18.agiletestingalliance.org)
+2018-03-22 | [API Testing Tools: The Ultimate Guide](https://octoperf.com/blog/2018/03/22/api-testing-tools/) <br/>List and evaluation of API testing tools on the [OctoPerf](https://octoperf.com/) web-site
+2018-03-23 | [Data Driven Micro Services Automation with BDD using Karate](http://seleniumsummit18.agiletestingalliance.org/#Workshops) <br/>Post-Conference Workshop by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) <br/>at [Selenium Automation Summit 2018](http://seleniumsummit18.agiletestingalliance.org)
 2018-04-18 | (planned) [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>RVA QA Meetup event
 2018-04-19 | (planned) [Ceinture noire Karate en tests d’API REST](http://cfp.devoxx.fr/2018/talk/INV-5571/Ceinture_noire_Karate_en_tests_d%E2%80%99API_REST) <br/>[Devoxx.fr](http://www.devoxx.fr) talk by [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
 
