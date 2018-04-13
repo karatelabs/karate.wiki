@@ -1,5 +1,5 @@
 # Stuck ? Or found a bug ?
-If something is not working the way you expect and you have failed to get any responses on Stack Overflow or other community channels, it is quite likely that you have not provided enough information for others or the project developers to understand the issue and help you.
+If something is not working the way you expect and you have failed to get any responses on [Stack Overflow](https://stackoverflow.com/questions/tagged/karate) or other community channels, it is quite likely that you have not provided enough information for others or the project developers to understand the issue and help you.
 
 In such cases, the best way to get help and solve your problem is to [file an issue](https://github.com/intuit/karate/issues) and include a [Minimal, Complete and Verifiable example](https://stackoverflow.com/help/mcve).
 
