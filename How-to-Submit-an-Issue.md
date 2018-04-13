@@ -6,7 +6,7 @@ In such cases, the best way to get help and solve your problem is to [file an is
 # Instructions
 * use the [Maven quick-start](https://github.com/intuit/karate#quickstart) to create a skeleton project
 * modify the freshly created project to demonstrate the issue. make sure it is Minimal, Complete and Verifiable (refer the link above)
-* make sure you have not included any secret information such as private URL-s, passwords or data
-* compress the project into a single ZIP file (or alternatively check it into GitHub)
-* [file an issue](https://github.com/intuit/karate/issues) and attach the ZIP file (or link to a public project)
+* make sure that the project does not contain information such as private URL-s, passwords or data that you don't want to make public
+* compress the project into a single ZIP file (or alternatively check it into a public GitHub project or equivalent)
+* [file an issue](https://github.com/intuit/karate/issues) and attach the ZIP file (or link to the public project)
 * provide a clear description of the issue and what the expected behavior is
