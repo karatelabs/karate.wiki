@@ -58,8 +58,8 @@ Date | Info
 2018-03-22 | [API Testing Tools: The Ultimate Guide](https://octoperf.com/blog/2018/03/22/api-testing-tools/) <br/>List and evaluation of API testing tools on the [OctoPerf](https://octoperf.com/) web-site
 2018-03-23 | [Data Driven Micro Services Automation with BDD using Karate](http://seleniumsummit18.agiletestingalliance.org/#Workshops) <br/>Post-Conference Workshop by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) <br/>at [Selenium Automation Summit 2018](http://seleniumsummit18.agiletestingalliance.org)
 2018-03-23 | [Ship Safely and Start Cruising at Maximum Speed](https://issuu.com/31media/docs/test_march_18_digital/32) <br/>[Article](https://www.linkedin.com/feed/update/urn:li:activity:6384048774922244096) by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) in [TEST Magazine](https://twitter.com/testmagazine) March 2018
-2018-04-18 | (planned) [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>RVA QA Meetup event
-2018-04-19 | (planned) [Ceinture noire Karate en tests d’API REST](http://cfp.devoxx.fr/2018/talk/INV-5571/Ceinture_noire_Karate_en_tests_d%E2%80%99API_REST) <br/>[Devoxx.fr](http://www.devoxx.fr) talk by [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
+2018-04-18 | [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>RVA QA Meetup event
+2018-04-19 | [Ceinture noire Karate en tests d’API REST](http://cfp.devoxx.fr/2018/talk/INV-5571/Ceinture_noire_Karate_en_tests_d%E2%80%99API_REST) <br/>[Devoxx.fr](http://www.devoxx.fr) talk by [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
 2018-06-07 | (planned) [API Integration Testing with Karate ](https://www.nloug.nl/techex/?lang=en) <br/>[Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) (NL Oracle User Group) session by [Gerben Vermoen](https://twitter.com/gvermoen)
 
 # Communities
