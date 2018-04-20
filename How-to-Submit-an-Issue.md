@@ -17,4 +17,4 @@ Especially when the issue reported involves the inter-play of multiple feature f
 
 > That said, if the problem can be demonstrated in a *single* snippet of Karate-script (and no external variables or files are needed), you can try submitting an issue *without* the quick-start. The project developers would let you know if it is sufficient or not.
 
-This is also to help *you*. It is quite likely that when you focus on replicating the problem in a fresh project, and boil things down into a *minimal* example, you would figure out what may have been a simple mistake or an issue with your environment.
+This is also to help *you*. It is quite likely that when you focus on replicating the problem in a fresh project, and boil things down into a *minimal* example, you will quickly figure out what may have been a simple mistake or an issue with your environment.
