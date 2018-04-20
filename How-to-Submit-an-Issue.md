@@ -13,6 +13,6 @@ In such cases, the best way to get help and solve your problem is to [file an is
 
 # FAQ
 ## Why should I submit a working maven project ?
-Especially when the issue reported involves the inter-play of multiple feature files, JSON and `karate-config.js`, the only way to be able to be sure about what's going on is for the entire flow to be replicated. This also is important to ensure that the issue is not because of an old version of Karate being used, or because a library dependency conflict is causing the problem.
+Especially when the issue reported involves the inter-play of multiple feature files, JSON and `karate-config.js`, the only way to be able to be sure about what's going on is for the entire flow to be replicated. This is also important to ensure that the issue is not because of an old version of Karate being used, or because a library dependency conflict is causing the problem (which *very often* is the case).
 
 > That said, if the problem can be demonstrated in a *single* snippet of Karate-script (and no external variables or files are needed), you can try submitting an issue *without* the quick-start. The project developers would let you know if it is sufficient or not.
