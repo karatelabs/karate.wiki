@@ -10,3 +10,9 @@ In such cases, the best way to get help and solve your problem is to [file an is
 * compress the project into a single ZIP file (or alternatively check it into a public GitHub project or equivalent)
 * [file an issue](https://github.com/intuit/karate/issues) and attach the ZIP file (or link to the public project)
 * provide a clear description of the issue and what the expected behavior is
+
+# FAQ
+## Why should I submit a working maven project ?
+Especially when the issue reported involves the inter-play of multiple feature files, JSON and `karate-config.js`, the only way to be able to be sure about what's going on is for the entire flow to be replicated. This also is important to ensure that the issue is not because of an old version of Karate being used, or because a library dependency conflict is causing the problem.
+
+> That said, if the problem can be demonstrated in a *single* snippet of Karate-script (and no external variables or files are needed), you can try submitting an issue *without* the quick-start. The project developers would let you know if it is sufficient or not.
