@@ -61,6 +61,7 @@ Date | Info
 2018-04-18 | [Karate: API Test Automation Made Simple](https://www.meetup.com/RVA-QA/events/247952292/) <br/>RVA QA Meetup event
 2018-04-19 | [Ceinture noire Karate en tests d’API REST](http://cfp.devoxx.fr/2018/talk/INV-5571/Ceinture_noire_Karate_en_tests_d%E2%80%99API_REST) - [Video](https://youtu.be/NYlPxd5dZOU) / [Code](https://github.com/binout/karate-devoxxfr2018) / [Slides](https://binout.github.io/karate-devoxxfr2018/) <br/>[Devoxx.fr](http://www.devoxx.fr) talk by [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
 2018-04-24 | [Karate 101 Video Tutorial](https://youtu.be/ndOU3A3aFd8) <br/>start of a YouTube series by [Kalimoh Training](https://www.youtube.com/channel/UCeSHRfncNFXXtDe9S0TxWfA)
+2018-05-13 | [Karate - Web Services Automation Made Simple](https://youtu.be/o-aahzDe3Ms) <br/>Video Tutorial by [Kushan Amarasiri](https://www.linkedin.com/in/kushana/) in the [Global Technical QA YouTube Channel](https://www.youtube.com/channel/UCS6CUaJn-p0pajiURq8XLtg)
 2018-06-07 | (planned) [API Integration Testing with Karate ](https://www.nloug.nl/techex/?lang=en) <br/>[Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) (NL Oracle User Group) session by [Gerben Vermoen](https://twitter.com/gvermoen)
 
 # Communities
