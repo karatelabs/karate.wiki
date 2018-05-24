@@ -63,6 +63,7 @@ Date | Info
 2018-04-24 | [Karate 101 Video Tutorial](https://youtu.be/ndOU3A3aFd8) <br/>start of a YouTube series by [Kalimoh Training](https://www.youtube.com/channel/UCeSHRfncNFXXtDe9S0TxWfA)
 2018-05-13 | [Karate - Web Services Automation Made Simple](https://youtu.be/o-aahzDe3Ms) - Video Tutorial by <br/>[Kushan Amarasiri](https://www.linkedin.com/in/kushana/) in the [Global Technical QA Channel](https://www.youtube.com/channel/UCS6CUaJn-p0pajiURq8XLtg)
 2018-05-22 | [Karate Setup (Video / French)](https://www.youtube.com/watch?v=tESKeKN_HDM) <br/>by [Nesrine Zouari](https://www.linkedin.com/in/nesrine-zouari-1bb0912a/)
+2018-05-23 | [10 API Testing Open Source Tools in 2018](https://www.amarinfotech.com/10-api-testing-open-source-tools-in-2018.html) <br/>article by [Amar Infotech](https://www.amarinfotech.com/)
 2018-06-07 | (planned) [API Integration Testing with Karate ](https://www.nloug.nl/techex/?lang=en) - [Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) <br/>(NL Oracle User Group) session by [Gerben Vermoen](https://twitter.com/gvermoen)
 
 # Communities
