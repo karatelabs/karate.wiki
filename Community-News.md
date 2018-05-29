@@ -66,6 +66,7 @@ Date | Info
 2018-05-23 | [10 API Testing Open Source Tools in 2018](https://www.amarinfotech.com/10-api-testing-open-source-tools-in-2018.html) <br/>article by [Amar Infotech](https://www.amarinfotech.com/)
 2018-05-24 | [Katate TestNG Allure reporting](https://www.youtube.com/watch?v=PvJyKUyh0mc) - Video Tutorial by <br/>[Kushan Amarasiri](https://www.linkedin.com/in/kushana/) in the [Global Technical QA Channel](https://www.youtube.com/channel/UCS6CUaJn-p0pajiURq8XLtg)
 2018-05-25 | [Karate - Vigo Report Integration](https://www.youtube.com/watch?v=l18hIL6K0N8) - Video Tutorial by <br/>[Kushan Amarasiri](https://www.linkedin.com/in/kushana/) in the [Global Technical QA Channel](https://www.youtube.com/channel/UCS6CUaJn-p0pajiURq8XLtg)
+2018-05-28 | [Top 10 API Testing Tools](https://medium.com/@alicealdaine/top-10-api-testing-tools-rest-soap-services-5395cb03cfa9) <br/>blog post on Medium by [Alice Aldaine](https://medium.com/@alicealdaine)
 2018-06-07 | (planned) [API Integration Testing with Karate ](https://www.nloug.nl/techex/?lang=en) [Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) <br/>(NL Oracle User Group) session by [Gerben Vermoen](https://twitter.com/gvermoen)
 
 # Communities
