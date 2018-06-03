@@ -70,6 +70,7 @@ Date | Info
 2018-05-28 | [Top 10 API Testing Tools](https://medium.com/@alicealdaine/top-10-api-testing-tools-rest-soap-services-5395cb03cfa9) <br/>blog post on Medium by [Alice Aldaine](https://medium.com/@alicealdaine)
 2018-05-29 | [Tests automatisés d’api avec Karate](http://www.salto-consulting.com/tests-automatises-dapi-avec-karate/) <br/>[Salto Consulting](http://www.salto-consulting.com) blog / tutorial by [Maxime Decronambourg](http://www.salto-consulting.com/author/mdecronambourg/)
 2018-05-30 | [Karate API Testing Tool Cheat Sheet](https://www.testingexcellence.com/karate-api-testing-tool-cheat-sheet/) <br/>by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
+2018-06-02 | [Karate framework: REST API testing made easy!](https://aboullaite.me/karate-framework-rest-testing/) <br/>blog post by [Aboullaite Mohammed](https://aboullaite.me/)
 2018-06-07 | (planned) [API Integration Testing with Karate ](https://www.nloug.nl/techex/?lang=en) [Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) <br/>(NL Oracle User Group) session by [Gerben Vermoen](https://twitter.com/gvermoen)
 
 # Communities
