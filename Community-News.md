@@ -73,7 +73,8 @@ Date | Info
 2018-06-02 | [Karate framework: REST API testing made easy!](https://aboullaite.me/karate-framework-rest-testing/) <br/>blog post by [Aboullaite Mohammed](https://aboullaite.me/)
 2018-06-02 | [9 фреймворков автоматизированного тестирования](http://www.it-courses.by/9-best-open-source-test-automation-frameworks/) <br/>article in Russian by the [Stormnet IT Academy](http://www.it-courses.by/)
 2018-06-05 | [Top 5 Free API Testing Tools](https://www.katalon.com/resources-center/blog/top-5-free-api-testing-tools/) <br/>blog post at [Katalon](https://www.katalon.com/)
-2018-06-07 | (planned) [API Integration Testing with Karate ](https://www.nloug.nl/techex/abstracts/?lang=en#756) [Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) <br/>(NL Oracle User Group) session by [Gerben Vermoen](https://twitter.com/gvermoen)
+2018-06-07 | [API Integration Testing with Karate ](https://www.nloug.nl/techex/abstracts/?lang=en#756) - [Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) <br/>(NL Oracle User Group) by [Gerben Vermoen](https://twitter.com/gvermoen) ([photo](https://twitter.com/lucasjellema/status/1004712734213267457))
+2018-06-10 | [Calling Custom Java Code in Karate API Tests](https://www.swtestacademy.com/java-code-in-karate-api-tests/) <br/>blog post / tutorial by [Canberk Akduygu](https://www.swtestacademy.com/author/canberka/) of [Software Test Academy](https://twitter.com/swtestacademy)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
