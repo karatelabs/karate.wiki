@@ -76,6 +76,7 @@ Date | Info
 2018-06-07 | [API Integration Testing with Karate ](https://www.nloug.nl/techex/abstracts/?lang=en#756) - [Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) <br/>(NL Oracle User Group) by [Gerben Vermoen](https://twitter.com/gvermoen) ([photo](https://twitter.com/lucasjellema/status/1004712734213267457))
 2018-06-10 | [Calling Custom Java Code in Karate API Tests](https://www.swtestacademy.com/java-code-in-karate-api-tests/) <br/>blog post / tutorial by [Canberk Akduygu](https://www.swtestacademy.com/author/canberka/) of [Software Test Academy](https://twitter.com/swtestacademy)
 2018-06-12 | [KarateによるAPIのシナリオテスト自動化 #01 Quick Start](https://qiita.com/takanorig/items/11fd65a4359280cb82e5) <br/>Japanese tutorial by [Takanori Suzuki](https://twitter.com/takanorig)
+2018-06-14 | [Step-by-Step: Testing APIs with KarateDSL](https://sweetcode.io/step-step-testing-apis-karatedsl/) <br/>blog  tutorial by [Brena Monteiro](https://www.linkedin.com/in/monteirobrena/) at [SweetCode.IO](https://sweetcode.io/)
 2018-08-05 | (planned) [Karate - Microservices Test Automation Made Simple](https://devconfin2018.sched.com/event/F749/karate-microservices-test-automation-made-simple) <br/>[DevConf.in](https://devconf.info/in/2018) session by [Peter Thomas](https://twitter.com/ptrthomas)
 
 # Communities
