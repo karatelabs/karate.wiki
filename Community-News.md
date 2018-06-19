@@ -79,6 +79,7 @@ Date | Info
 2018-06-14 | [Step-by-Step: Testing APIs with KarateDSL](https://sweetcode.io/step-step-testing-apis-karatedsl/) <br/>blog  tutorial by [Brena Monteiro](https://www.linkedin.com/in/monteirobrena/) at [SweetCode.IO](https://sweetcode.io/)
 2018-06-15 | ["Wax on, wax off" - Karate API Testing](https://www.youtube.com/watch?v=mDTjLJ3o21Q) <br/>video of presentation by [Carla de Groot](https://www.linkedin.com/in/carladegroot/) of [bol.com](https://www.bol.com) ([slides](https://www.slideshare.net/bolcomtechlab/wax-on-wax-off-102491171))
 2018-06-15 | [10 API Testing Tools ที่ดีที่สุด](https://www.techstarthailand.com/blog/detail/Top-10-API-Testing-Tools/528) <br/>Thai translation of [this article](https://medium.com/@alicealdaine/top-10-api-testing-tools-rest-soap-services-5395cb03cfa9)
+2018-06-19 | [KarateによるAPIのシナリオテスト自動化 #02 Reading By Example](https://qiita.com/takanorig/items/70f14fa6ef024850ba25) <br/>Japanese tutorial (part 2) by [Takanori Suzuki](https://twitter.com/takanorig)
 2018-08-05 | (planned) [Karate - Microservices Test Automation Made Simple](https://devconfin2018.sched.com/event/F749/karate-microservices-test-automation-made-simple) <br/>[DevConf.in](https://devconf.info/in/2018) session by [Peter Thomas](https://twitter.com/ptrthomas)
 
 # Communities
