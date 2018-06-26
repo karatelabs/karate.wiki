@@ -75,11 +75,12 @@ Date | Info
 2018-06-05 | [Top 5 Free API Testing Tools](https://www.katalon.com/resources-center/blog/top-5-free-api-testing-tools/) <br/>blog post at [Katalon](https://www.katalon.com/)
 2018-06-07 | [API Integration Testing with Karate ](https://www.nloug.nl/techex/abstracts/?lang=en#756) - [Tech Experience 2018](https://www.nloug.nl/page.aspx?lang=en&event=408) <br/>(NL Oracle User Group) by [Gerben Vermoen](https://twitter.com/gvermoen) ([photo](https://twitter.com/lucasjellema/status/1004712734213267457) / [slides](https://www.nloug.nl/downloads/ogh20180613_gerben_vermoen.pdf))
 2018-06-10 | [Calling Custom Java Code in Karate API Tests](https://www.swtestacademy.com/java-code-in-karate-api-tests/) <br/>blog post / tutorial by [Canberk Akduygu](https://www.swtestacademy.com/author/canberka/) of [Software Test Academy](https://twitter.com/swtestacademy)
-2018-06-12 | [KarateによるAPIのシナリオテスト自動化 #01 Quick Start](https://qiita.com/takanorig/items/11fd65a4359280cb82e5) <br/>Japanese tutorial by [Takanori Suzuki](https://twitter.com/takanorig)
+2018-06-12 | [KarateによるAPIのシナリオテスト自動化 #01 Quick Start](https://qiita.com/takanorig/items/11fd65a4359280cb82e5) <br/>Japanese tutorial (part 1) by [Takanori Suzuki](https://twitter.com/takanorig)
 2018-06-14 | [Step-by-Step: Testing APIs with KarateDSL](https://sweetcode.io/step-step-testing-apis-karatedsl/) <br/>blog  tutorial by [Brena Monteiro](https://www.linkedin.com/in/monteirobrena/) at [SweetCode.IO](https://sweetcode.io/)
 2018-06-15 | ["Wax on, wax off" - Karate API Testing](https://www.youtube.com/watch?v=mDTjLJ3o21Q) <br/>video of presentation by [Carla de Groot](https://www.linkedin.com/in/carladegroot/) of [bol.com](https://www.bol.com) ([slides](https://www.slideshare.net/bolcomtechlab/wax-on-wax-off-102491171))
 2018-06-15 | [10 API Testing Tools ที่ดีที่สุด](https://www.techstarthailand.com/blog/detail/Top-10-API-Testing-Tools/528) <br/>Thai translation of [this article](https://medium.com/@alicealdaine/top-10-api-testing-tools-rest-soap-services-5395cb03cfa9)
 2018-06-19 | [KarateによるAPIのシナリオテスト自動化 #02 Reading By Example](https://qiita.com/takanorig/items/70f14fa6ef024850ba25) <br/>Japanese tutorial (part 2) by [Takanori Suzuki](https://twitter.com/takanorig)
+2018-06-26 | [KarateによるAPIのシナリオテスト自動化 #03 Writing Scenarios](https://qiita.com/takanorig/items/2f4963d87af860a60d17) <br/>Japanese tutorial (part 3) by [Takanori Suzuki](https://twitter.com/takanorig)
 2018-08-05 | (planned) [Karate - Microservices Test Automation Made Simple](https://devconfin2018.sched.com/event/F749/karate-microservices-test-automation-made-simple) <br/>[DevConf.in](https://devconf.info/in/2018) session by [Peter Thomas](https://twitter.com/ptrthomas)
 
 # Communities
