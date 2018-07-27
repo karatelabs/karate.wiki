@@ -81,6 +81,7 @@ Date | Info
 2018-06-15 | [10 API Testing Tools ที่ดีที่สุด](https://www.techstarthailand.com/blog/detail/Top-10-API-Testing-Tools/528) <br/>Thai translation of [this article](https://medium.com/@alicealdaine/top-10-api-testing-tools-rest-soap-services-5395cb03cfa9)
 2018-06-19 | [KarateによるAPIのシナリオテスト自動化 #02 Reading By Example](https://qiita.com/takanorig/items/70f14fa6ef024850ba25) <br/>Japanese tutorial (part 2) by [Takanori Suzuki](https://twitter.com/takanorig)
 2018-06-26 | [KarateによるAPIのシナリオテスト自動化 #03 Writing Scenarios](https://qiita.com/takanorig/items/2f4963d87af860a60d17) <br/>Japanese tutorial (part 3) by [Takanori Suzuki](https://twitter.com/takanorig)
+2018-07-25 | [How to Set Multiple Headers in HTTP Request With Karate](https://www.testingexcellence.com/set-multiple-headers-http-request-karate/) <br/>by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
 2018-08-05 | (planned) [Karate - Microservices Test Automation Made Simple](https://devconfin2018.sched.com/event/F749/karate-microservices-test-automation-made-simple) <br/>[DevConf.in](https://devconf.info/in/2018) session by [Peter Thomas](https://twitter.com/ptrthomas)
 
 # Communities
