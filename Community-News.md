@@ -83,8 +83,9 @@ Date | Info
 2018-06-26 | [KarateによるAPIのシナリオテスト自動化 #03 Writing Scenarios](https://qiita.com/takanorig/items/2f4963d87af860a60d17) <br/>Japanese tutorial (part 3) by [Takanori Suzuki](https://twitter.com/takanorig)
 2018-07-25 | [How to Set Multiple Headers in HTTP Request With Karate](https://www.testingexcellence.com/set-multiple-headers-http-request-karate/) <br/>by [Amir Ghahrai](https://www.linkedin.com/in/aghahrai/) of [testingexcellence.com](https://www.testingexcellence.com)
 2018-07-31 | [KarateによるAPIのシナリオテスト自動化 #04 Defining Data](https://qiita.com/takanorig/items/1a7920d0dbc2099db000) <br/>Japanese tutorial (part 4) by [Takanori Suzuki](https://twitter.com/takanorig)
-2018-08-05 | (planned) [Karate - Microservices Test Automation Made Simple](https://devconfin2018.sched.com/event/F749/karate-microservices-test-automation-made-simple) <br/>[DevConf.in](https://devconf.info/in/2018) session by [Peter Thomas](https://twitter.com/ptrthomas)
-2018-08-18 | (planned) [API Testing with Postman & Karate](https://meetup.kms-technology.com/) TECHCON 2018 talk <br>by [Thinh Nguyen](https://www.linkedin.com/in/thinh-nguyen-356b53a1/) of KMS Technology (Vietnam) 
+2018-08-05 | [Karate - Microservices Test Automation Made Simple](https://devconfin2018.sched.com/event/F749/karate-microservices-test-automation-made-simple) <br/>[DevConf.in](https://devconf.info/in/2018) session by [Peter Thomas](https://twitter.com/ptrthomas)
+2018-08-18 | [API Testing with Postman & Karate](https://meetup.kms-technology.com/) TECHCON 2018 talk <br>by [Thinh Nguyen](https://www.linkedin.com/in/thinh-nguyen-356b53a1/) of KMS Technology (Vietnam)
+2018-09-11 | (planned) [Karate, the black belt of HTTP API testing?](https://adapt.to/2018/en/schedule/karate-the-black-belt-of-http-api-testing.html) <br/>[adaptTo() 2018](https://adapt.to/2018/en.html) talk by [Bertrand Delacretaz](https://twitter.com/bdelacretaz) of Adobe
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
