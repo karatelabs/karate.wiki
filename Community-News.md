@@ -85,6 +85,7 @@ Date | Info
 2018-07-31 | [KarateによるAPIのシナリオテスト自動化 #04 Defining Data](https://qiita.com/takanorig/items/1a7920d0dbc2099db000) <br/>Japanese tutorial (part 4) by [Takanori Suzuki](https://twitter.com/takanorig)
 2018-08-05 | [Karate - Microservices Test Automation Made Simple](https://devconfin2018.sched.com/event/F749/karate-microservices-test-automation-made-simple) <br/>[DevConf.in](https://devconf.info/in/2018) session by [Peter Thomas](https://twitter.com/ptrthomas)
 2018-08-18 | [API Testing with Postman & Karate](https://meetup.kms-technology.com/) TECHCON 2018 talk <br>by [Thinh Nguyen](https://www.linkedin.com/in/thinh-nguyen-356b53a1/) of KMS Technology (Vietnam)
+2018-09-03 | [接口自动化测试框架Karate入门](https://www.cnblogs.com/ouguangqian/p/karate_learn.html) <br/>Chinese tutorial by [Guangqian Ou](https://github.com/ouguangqian) - also see this version on [sparkgis.com](http://sparkgis.com/2018/09/03/接口自动化测试框架karate入门/)
 2018-09-11 | (planned) [Karate, the black belt of HTTP API testing?](https://adapt.to/2018/en/schedule/karate-the-black-belt-of-http-api-testing.html) <br/>[adaptTo() 2018](https://adapt.to/2018/en.html) talk by [Bertrand Delacretaz](https://twitter.com/bdelacretaz) of Adobe
 
 # Communities
