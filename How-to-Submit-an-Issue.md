@@ -5,7 +5,7 @@ In such cases, the best way to get help and solve your problem is to [file an is
 
 # Instructions
 * use the [Maven quick-start](https://github.com/intuit/karate#quickstart) to create a skeleton project
-* modify the freshly created project to demonstrate the issue. make sure it is Minimal, Complete and Verifiable (refer the link above). Feel free to delete the content in the quick-start demo feature file and re-use only the parts you really need, for convenience
+* modify the freshly created project to demonstrate the issue. make sure it is Minimal, Complete and Verifiable (please refer to [this link](https://stackoverflow.com/help/mcve)). Feel free to delete the content in the quick-start demo feature file and re-use only the parts you really need, for convenience
 * make sure that the project does not contain information such as private URL-s, passwords or data that you don't want to make public
 * compress the project into a single ZIP file (or alternatively check it into a public GitHub project or equivalent)
 * [file an issue](https://github.com/intuit/karate/issues) and attach the ZIP file (or link to the public project)
