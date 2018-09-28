@@ -89,8 +89,9 @@ Date | Info
 2018-09-11 | [Karate, the black belt of HTTP API testing?](https://adapt.to/2018/en/schedule/karate-the-black-belt-of-http-api-testing.html) ([photo](https://twitter.com/bdelacretaz/status/1039444256572751873) / [slides](https://www.slideshare.net/bdelacretaz/karate-the-black-belt-of-http-api-testing)) <br/>[adaptTo() 2018](https://adapt.to/2018/en.html) talk by [Bertrand Delacretaz](https://twitter.com/bdelacretaz) <br/>of Adobe & the [Apache Software Foundation](http://www.apache.org/foundation/#who-runs-the-asf)
 2018-09-11 | [Testautomation von Microservices mit Karate DSL](https://twitter.com/RudolfGroetz/status/1039575755032801280) <br/>Article in [SQ Magazin](https://issuu.com/isqi/docs/sq-magazin-48?e=1851259/64158096) (German) by [Rudolf Groetz](https://twitter.com/RudolfGroetz)
 2018-09-12 | [Karate Framework'ü ile Rest API Testi](https://www.meetup.com/en-AU/QAIstMeetup/events/254000246/) <br/>QAIst Meetup talk by [Erol Selitektay](https://www.linkedin.com/in/erols/)
-2017-09-17 | [9 great open-source API testing tools: how to choose](https://techbeacon.com/9-great-open-source-api-testing-tools-how-choose) <br/>[TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
-2017-09-21 | [Organizing re-usable functions - KarateDSL](https://medium.com/@babusekaran/organizing-re-usable-functions-karatedsl-575cd76daa27) <br/>blog post by [Babu Sekaran](https://twitter.com/babu_sekaran)
+2018-09-17 | [9 great open-source API testing tools: how to choose](https://techbeacon.com/9-great-open-source-api-testing-tools-how-choose) <br/>[TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
+2018-09-21 | [Organizing re-usable functions - KarateDSL](https://medium.com/@babusekaran/organizing-re-usable-functions-karatedsl-575cd76daa27) <br/>blog post by [Babu Sekaran](https://twitter.com/babu_sekaran)
+2018-09-24 | [API automation in BDD style with KarateDSL](https://allevents.in/lviv/skelia-qa-tech-talk-best-practices-of-api-testing/20002700346169) <br/>talk by [Roman Liubun’](https://www.linkedin.com/in/romanliubun), Lead Automation Engineer at Skelia, Ukraine
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
