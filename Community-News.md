@@ -91,7 +91,7 @@ Date | Info
 2018-09-12 | [Karate Framework'ü ile Rest API Testi](https://www.meetup.com/en-AU/QAIstMeetup/events/254000246/) <br/>QAIst Meetup talk by [Erol Selitektay](https://www.linkedin.com/in/erols/)
 2018-09-17 | [9 great open-source API testing tools: how to choose](https://techbeacon.com/9-great-open-source-api-testing-tools-how-choose) <br/>[TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
 2018-09-21 | [Organizing re-usable functions - KarateDSL](https://medium.com/@babusekaran/organizing-re-usable-functions-karatedsl-575cd76daa27) <br/>blog post by [Babu Sekaran](https://twitter.com/babu_sekaran)
-2018-09-24 | [API automation in BDD style with KarateDSL](https://allevents.in/lviv/skelia-qa-tech-talk-best-practices-of-api-testing/20002700346169) <br/>talk by [Roman Liubun’](https://www.linkedin.com/in/romanliubun), Lead Automation Engineer at Skelia, Ukraine
+2018-09-24 | [API automation in BDD style with KarateDSL](https://skelia.com/press-releases/skelia-gathers-professionals-for-a-qa-tech-talk-in-lviv/) <br/>talk by [Roman Liubun’](https://www.linkedin.com/in/romanliubun), Lead Automation Engineer at [Skelia, Ukraine](https://allevents.in/lviv/skelia-qa-tech-talk-best-practices-of-api-testing/20002700346169)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
