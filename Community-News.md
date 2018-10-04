@@ -92,7 +92,7 @@ Date | Info
 2018-09-17 | [9 great open-source API testing tools: how to choose](https://techbeacon.com/9-great-open-source-api-testing-tools-how-choose) <br/>[TechBeacon](https://techbeacon.com) article by [Joe Colantonio](https://twitter.com/jcolantonio)
 2018-09-21 | [Organizing re-usable functions - KarateDSL](https://medium.com/@babusekaran/organizing-re-usable-functions-karatedsl-575cd76daa27) <br/>blog post by [Babu Sekaran](https://twitter.com/babu_sekaran)
 2018-09-24 | [API automation in BDD style with KarateDSL](https://skelia.com/press-releases/skelia-gathers-professionals-for-a-qa-tech-talk-in-lviv/) <br/>talk by [Roman Liubun’](https://www.linkedin.com/in/romanliubun), Lead Automation Engineer at [Skelia, Ukraine](https://allevents.in/lviv/skelia-qa-tech-talk-best-practices-of-api-testing/20002700346169)
-2018-10-11 | [Ceinture noire Karate en tests d'API REST](https://www.meetup.com/fr-FR/BordeauxJUG/events/255244535/) <br/>[Bordeaux JUG](https://twitter.com/BordeauxJUG) meetup.
+2018-10-11 | [Ceinture noire Karate en tests d'API REST](https://www.meetup.com/fr-FR/BordeauxJUG/events/255244535/) <br/>[Bordeaux JUG](https://twitter.com/BordeauxJUG) meetup talk by [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
