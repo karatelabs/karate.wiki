@@ -93,6 +93,7 @@ Date | Info
 2018-09-21 | [Organizing re-usable functions - KarateDSL](https://medium.com/@babusekaran/organizing-re-usable-functions-karatedsl-575cd76daa27) <br/>blog post by [Babu Sekaran](https://twitter.com/babu_sekaran)
 2018-09-24 | [API automation in BDD style with KarateDSL](https://skelia.com/press-releases/skelia-gathers-professionals-for-a-qa-tech-talk-in-lviv/) <br/>talk by [Roman Liubun’](https://www.linkedin.com/in/romanliubun), Lead Automation Engineer at [Skelia, Ukraine](https://allevents.in/lviv/skelia-qa-tech-talk-best-practices-of-api-testing/20002700346169)
 2018-10-11 | [Ceinture noire Karate en tests d'API REST](https://www.meetup.com/fr-FR/BordeauxJUG/events/255244535/) <br/>[Bordeaux JUG](https://twitter.com/BordeauxJUG) meetup talk by [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
+2018-11-05 | [API Testing con KarateDSL](https://www.youtube.com/watch?v=ab7cwwUOjNE) <br/>YouTube Video Tutorial (Spanish) by [Gabriel Arocha](https://www.linkedin.com/in/mrgabo/)
 2018-12-08 | [マイクロサービスにおけるテスト自動化 with Karate](https://testautomationresearch.connpass.com/event/106559/) <br/>System Test Automation Conference 2018 (Japan) talk by [Takanori Suzuki](https://twitter.com/takanorig)
 
 # Communities
