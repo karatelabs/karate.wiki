@@ -38,8 +38,6 @@ You may face problems on Ubuntu - since JavaFX may not be installed. Refer to [t
 ## Postman Import
 This is experimental, but can load most Postman collections. Use the Import-->Open menu for this. This has also been integrated into the [karate-web](https://github.com/intuit/karate/tree/master/karate-web) UI.
 
-In the current (0.5.0 onwards) version the Karate *.feature file is also created on the file system next to the original Postman collection file. You can also view the "raw" form of the script from the UI and cut and paste it.
-
 #### Notes
 
 Since the Postman Import functionality is experimental,there are some 
