@@ -3,7 +3,7 @@ Karate includes a UI in the 'karate-core' JAR itself from version [0.5.0](https:
 
 You can easily get this as a stand-alone binary / executable JAR ([download](https://dl.bintray.com/ptrthomas/karate/)). Refer to the [Karate-Netty documentation](https://github.com/intuit/karate/tree/master/karate-netty#ui).
 
-Here is a preview of what it can do: [Video](https://twitter.com/ptrthomas/status/889356965461217281)
+Here is a preview of what it can do: [Video](https://twitter.com/KarateDSL/status/1055148362477891584)
 
 ## Java API
 While you can choose a file from the 'File' menu, things are designed so that you can 'script' it to open the feature file you are working on, and save significant time - not needing to fiddle with browsing around and selecting files via the UI.
