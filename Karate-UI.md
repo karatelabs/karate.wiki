@@ -1,9 +1,12 @@
 # Introduction
-Karate includes a UI in the 'karate-core' JAR itself from version [0.5.0](https://github.com/intuit/karate/releases/tag/0.5.0) onwards. While experimental right now, it should mature rapidly with feedback (and hopefully code pull-requests) so that it becomes an integral part of the test dev experience.
+Karate includes a UI in the 'karate-core' JAR itself - that can be used to step-through and debug tests, even when `call`-ed features are involved.
 
 You can easily get this as a stand-alone binary / executable JAR ([download](https://dl.bintray.com/ptrthomas/karate/)). Refer to the [Karate-Netty documentation](https://github.com/intuit/karate/tree/master/karate-netty#ui).
 
-Here is a preview of what it can do: [Video](https://twitter.com/KarateDSL/status/1055148362477891584)
+Here are previews of what it can do: 
+
+* [Running Features and Stepping Through](https://twitter.com/KarateDSL/status/1055148362477891584)
+* [Browser DOM Element selector highlighting](https://twitter.com/KarateDSL/status/1065602097591156736)
 
 ## Java API
 While you can choose a file from the 'File' menu, things are designed so that you can 'script' it to open the feature file you are working on, and save significant time - not needing to fiddle with browsing around and selecting files via the UI.
@@ -36,7 +39,7 @@ The advantage of doing this from within your project is that in case you are usi
 You may face problems on Ubuntu - since JavaFX may not be installed. Refer to [this comment](https://github.com/intuit/karate/issues/124#issuecomment-320212727) for how to solve this.
 
 ## Postman Import
-This is experimental, but can load most Postman collections. Use the Import-->Open menu for this. This has also been integrated into the [karate-web](https://github.com/intuit/karate/tree/master/karate-web) UI.
+This is experimental, but can load most Postman collections. Use the Import-->Open menu for this.
 
 #### Notes
 
