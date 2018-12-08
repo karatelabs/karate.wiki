@@ -99,7 +99,7 @@ Date | Info
 2018-11-09 | [BDX I/O 2018](https://www.bdx.io/) - [Ceinture noire Karate en tests d’API REST](https://twitter.com/bdxio/status/1060898553868910593) / [Video](https://www.youtube.com/watch?v=Cnma3WbKvtE)<br/>Bordeaux Developer eXperience - [Nicolas Comet](https://twitter.com/NicolasComet) and [Benoît Prioux](https://twitter.com/binout)
 2018-11-13 | [Огляд Karate — фреймворка для автоматизації тестування API](https://dou.ua/lenta/articles/karate-framework-guide/) <br/>blog post by [Roman Liubun’](https://www.linkedin.com/in/romanliubun)
 2018-11-21 | [Rest API testing using Karate](https://www.eventbrite.com/e/monthly-morexperts-meeting-november-2018-tickets-50877683521) <br/>moreXperts meeting November 2018 talk by [Sergey Popov](https://www.linkedin.com/in/ibmbpm/)
-2018-12-08 | [マイクロサービスにおけるテスト自動化 with Karate](https://testautomationresearch.connpass.com/event/106559/) <br/>System Test Automation Conference 2018 (Japan) talk by [Takanori Suzuki](https://twitter.com/takanorig)
+2018-12-08 | [マイクロサービスにおけるテスト自動化 with Karate](https://www.slideshare.net/takanorig/microservices-test-automation-with-karate/) <br/>[System Test Automation Conference 2018](https://testautomationresearch.connpass.com/event/106559/) (Japan) talk by [Takanori Suzuki](https://twitter.com/takanorig)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
