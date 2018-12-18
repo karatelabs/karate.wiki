@@ -101,6 +101,7 @@ Date | Info
 2018-11-21 | [Rest API testing using Karate](https://www.eventbrite.com/e/monthly-morexperts-meeting-november-2018-tickets-50877683521) <br/>moreXperts meeting November 2018 talk by [Sergey Popov](https://www.linkedin.com/in/ibmbpm/)
 2018-12-08 | [マイクロサービスにおけるテスト自動化 with Karate](https://www.slideshare.net/takanorig/microservices-test-automation-with-karate/) <br/>[System Test Automation Conference 2018](https://testautomationresearch.connpass.com/event/106559/) (Japan) talk by [Takanori Suzuki](https://twitter.com/takanorig)
 2018-12-10 | [Testing Web Services with Karate](https://automationpanda.com/2018/12/10/testing-web-services-with-karate/)<br/>Automation Panda blog / quick start guide and review by [Andrew Knight](https://twitter.com/automationpanda)
+2018-12-18 | [An Approach To Automating Application Resiliency Testing With Kubernetes](https://hackernoon.com/an-approach-to-automating-application-resiliency-testing-with-kubernetes-c336a4836c19) <br/>blog post / tutorial by [Bruno Marquié](https://twitter.com/bmarquie38)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
