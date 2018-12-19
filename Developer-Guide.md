@@ -9,9 +9,12 @@
 
 ## Build
 * change to the `karate` folder created when you cloned the project from GitHub
-* make sure you switch to the right branch. most likely you want to do this `git checkout develop`
-* `mvn clean install -P pre-release`
-* this will locally "install" the `karate-apache`, `karate-junit4` and other Maven output artifacts, and you can refer to them in a Java project, just make sure you update the version in the `pom.xml` (or `build.gradle`) as appropriate
+* make sure you switch to the right branch. most likely you want to do this:
+  * `git checkout develop`
+* to build the maven artifacts locally:
+  * `mvn clean install -P pre-release`
+  * this will locally "install" the `karate-apache`, `karate-junit4` and other Maven output artifacts, and you can refer to them in a Java project
+  * just make sure you update the version in the `pom.xml` (or `build.gradle`) as appropriate
 
 ## Build Standalone JAR
 * After you ran the above command, change to the `karate/karate-netty` folder
