@@ -2,7 +2,7 @@
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Java 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Eclipse](http://www.eclipse.org/downloads/) or a Java IDE that supports Maven
-* [Maven](http://maven.apache.org/) optional, but recommended - especially to build the JAR-s / binaries
+* [Maven](http://maven.apache.org/) - optional, but recommended - especially to build the JAR-s / binaries
 
 # Git Clone
 `git clone https://github.com/intuit/karate.git`
@@ -15,7 +15,7 @@
 ## Build Standalone JAR
 * After you ran the above command, change to the `karate/karate-netty` folder
 * `mvn install -P fatjar`
-* you will get the JAR in `karate/karate-netty/target/karate-<version>.jar
+* you will get the JAR in `karate/karate-netty/target/karate-<version>.jar`
 
 ## Gradle
 To develop Karate you need to use Maven. If you are trying to build the `karate-demo` project and run into issues, please [read this](https://github.com/intuit/karate/issues/463#issuecomment-406348465).
