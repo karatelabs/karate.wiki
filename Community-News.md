@@ -104,7 +104,7 @@ Date | Info
 2018-12-18 | [An Approach To Automating Application Resiliency Testing With Kubernetes](https://hackernoon.com/an-approach-to-automating-application-resiliency-testing-with-kubernetes-c336a4836c19) <br/>blog post / tutorial by [Bruno Marquié](https://twitter.com/bmarquie38)
 2019-01-10 | [มาดู Performance ของ Node-RED vs WireMock vs Karate vs Mountebank กัน](https://developers.ascendcorp.com/มาดู-performance-ของ-node-red-vs-wiremock-vs-karate-vs-mountebank-กัน-ecbce5ceb90) <br/>blog post in Thai by [Sakul Montha](https://www.linkedin.com/in/iamgique/) <br/>Karate the only tool with 0% errors that survives all rounds !
 2019-02-22 | [Karate: powerful and simple framework for REST API automation](https://seleniumcamp.com/talk/karate-powerful-and-simple-framework-for-rest-api-automation/) <br/>[Selenium Camp](https://seleniumcamp.com/) (Ukraine) talk by [Roman Liubun’](https://www.linkedin.com/in/romanliubun)
-2019-02-28 | [Testing con Karate DSL: Up & Running](https://www.meetup.com/madswcraft/events/258382192/) <br/>meetup at Software Crafters Madrid
+2019-02-28 | [Testing con Karate DSL: Up & Running](https://www.meetup.com/madswcraft/events/258382192/) <br/>meetup at [Software Crafters Madrid](https://twitter.com/madswcraft)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
