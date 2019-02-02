@@ -106,6 +106,7 @@ Date | Info
 2019-01-27 | [Karate API Testing with Peter Thomas](https://www.joecolantonio.com/testtalks/238-peter-thomas-karate/) <br/>[Joe Colantonio's](https://twitter.com/jcolantonio) [Test Talks](https://www.joecolantonio.com/testtalks/) podcast / interview with [Peter Thomas](https://twitter.com/ptrthomas)
 2019-02-22 | [Karate: powerful and simple framework for REST API automation](https://seleniumcamp.com/talk/karate-powerful-and-simple-framework-for-rest-api-automation/) <br/>[Selenium Camp](https://seleniumcamp.com/) (Ukraine) talk by [Roman Liubun’](https://www.linkedin.com/in/romanliubun)
 2019-02-28 | [Testing con Karate DSL: Up & Running](https://www.meetup.com/madswcraft/events/258382192/) <br/>meetup at [Software Crafters Madrid](https://twitter.com/madswcraft)
+2019-03-22 | [How to earn a black belt in GraphQL testing](https://events.codemotion.com/conferences/rome/2019/agenda/22-March/) <br/>[Angela Distratis](https://www.linkedin.com/in/angeladistratis/) and [Luca Pelosi](https://www.linkedin.com/in/luca-pelosi-78411823/) of [Hotels.com](https://hotels.com) at [Codemotion Rome 2019](https://twitter.com/CodemotionIT/status/1091288779674042369)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
