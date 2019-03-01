@@ -13,6 +13,7 @@
   * `git checkout develop`
 * to build the maven artifacts locally:
   * `mvn clean install -P pre-release`
+    * unit tests should never fail and if they do, please do consider debugging and letting us know the fix. but if you get stuck, you can add a `-DskipTests` at the end of the above command to proceed
   * this will locally "install" the `karate-apache`, `karate-junit4` and other Maven output artifacts, and you can refer to them in a Java project
   * just make sure you update the version in the `pom.xml` (or `build.gradle`) as appropriate
 
