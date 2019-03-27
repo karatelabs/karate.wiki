@@ -43,7 +43,7 @@ This is experimental, but can load most Postman collections. Use the Import-->Op
 
 #### Notes
 
-Since the Postman Import functionality is experimental,there are some 
+Since the Postman Import functionality is experimental, there are some 
 limitations. For example:
  
 * If in a POST request the body is just raw text (Content-Type = 'text/plain') the generated
@@ -54,5 +54,5 @@ postman_collection file is not a string but a JSON object, which is not handled 
 
 * Postman tests are not converted and they are completely ignored. Since the postman tests are
 written in javascript with a some special variables and objects like "postman" object, "responseBody", etc.,
-they can be used as it is in the feature files. The only difficuly lies in configuring the Postman
+they can be used as it is in the feature files. The only difficulty lies in configuring the Postman
 object properly. 
