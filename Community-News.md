@@ -114,7 +114,7 @@ Date | Info
 2019-03-22 | [How to earn a black belt in GraphQL testing](https://events.codemotion.com/conferences/rome/2019/agenda/22-March/) <br/>[Angela Distratis](https://www.linkedin.com/in/angeladistratis/) and [Luca Pelosi](https://www.linkedin.com/in/luca-pelosi-78411823/) of [Hotels.com](https://hotels.com) at [Codemotion Rome 2019](https://twitter.com/CodemotionIT/status/1091288779674042369)
 2019-04-02 | [コーディングができないQAがAPIのシナリオテスト<br/>自動化をしたくて「KARATE」さわってみた](https://qiita.com/erika_vaporeon/items/83b908c5766262539ea5) <br/>blog post by [Erika Kanasugi](https://twitter.com/erika_vaporeon)
 2019-04-13 | [GraphQL Test-Automation with Karate](https://www.graphql-asia.org/speaker/peter-thomas) <br/>talk at [GraphQL Asia](https://twitter.com/graphqlasia) by [Peter Thomas](https://twitter.com/ptrthomas)
-2019-05-08 | [Open Source API Test Automation with Karate](https://www.testingmind.com/event/boast19bangalore/) <br/>talk at the "Bridging Open Source And Software Testing summit"
+2019-05-08 | [Open Source API Test Automation with Karate](https://www.testingmind.com/event/boast19bangalore/) <br/>talk by [Peter Thomas](https://twitter.com/ptrthomas) at the [Testingmind](https://twitter.com/testingmindcon) BOAST event
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
