@@ -115,6 +115,7 @@ Date | Info
 2019-03-22 | [How to earn a black belt in GraphQL testing](https://events.codemotion.com/conferences/rome/2019/agenda/22-March/) <br/>[Angela Distratis](https://www.linkedin.com/in/angeladistratis/) and [Luca Pelosi](https://www.linkedin.com/in/luca-pelosi-78411823/) of [Hotels.com](https://hotels.com) at [Codemotion Rome 2019](https://twitter.com/CodemotionIT/status/1091288779674042369)
 2019-04-03 | [コーディングができないQAがAPIのシナリオテスト<br/>自動化をしたくて「KARATE」さわってみた](https://qiita.com/erika_vaporeon/items/83b908c5766262539ea5) <br/>blog post by [Erika Kanasugi](https://twitter.com/erika_vaporeon)
 2019-04-13 | [GraphQL Test-Automation with Karate](https://www.graphql-asia.org/speaker/peter-thomas) <br/>talk at [GraphQL Asia](https://twitter.com/graphqlasia) by [Peter Thomas](https://twitter.com/ptrthomas)
+2019-04-24 | [Karate makes it into the ThoughtWorks Tech Radar](https://twitter.com/KarateDSL/status/1120985060843249664) <br/>as a [framework to "Assess"](https://www.thoughtworks.com/radar/languages-and-frameworks/karate)
 2019-04-26 | [Testing HTTP con Karate DSL](http://apidaysmad.apiaddicts.org/schedule/#session-12) at [API Days Madrid 2019](http://apidaysmad.apiaddicts.org/)<br/>talk by [Marta Arcones](https://github.com/arcones) of [Zooplus Tech Madrid](https://twitter.com/ZooplusTechMad)
 2019-05-08 | [Open Source API Test Automation with Karate](https://www.testingmind.com/event/boast19bangalore/) <br/>talk by [Peter Thomas](https://twitter.com/ptrthomas) at the [Testingmind](https://twitter.com/testingmindcon) BOAST event
 
