@@ -117,6 +117,7 @@ Date | Info
 2019-04-13 | [GraphQL Test-Automation with Karate](https://www.graphql-asia.org/speaker/peter-thomas) <br/>talk at [GraphQL Asia](https://twitter.com/graphqlasia) by [Peter Thomas](https://twitter.com/ptrthomas)
 2019-04-24 | [Karate makes it into the ThoughtWorks Tech Radar](https://twitter.com/KarateDSL/status/1120985060843249664) <br/>as a [framework to "Assess"](https://www.thoughtworks.com/radar/languages-and-frameworks/karate)
 2019-04-26 | [Testing HTTP con Karate DSL](http://apidaysmad.apiaddicts.org/schedule/#session-12) at [API Days Madrid 2019](http://apidaysmad.apiaddicts.org/)<br/>talk by [Marta Arcones](https://github.com/arcones) of [Zooplus Tech Madrid](https://twitter.com/ZooplusTechMad)
+2019-04-27 | [Karatê DSL - Automatizando testes de API de forma simples](http://www.thedevelopersconference.com.br/tdc/2019/florianopolis/trilha-testes#descricao-21) <br/>talk at The Dev Conf 2019 Florianópolis Brazil by [Samuel Lucas](https://twitter.com/samlucax)
 2019-05-08 | [Open Source API Test Automation with Karate](https://www.testingmind.com/event/boast19bangalore/) <br/>talk by [Peter Thomas](https://twitter.com/ptrthomas) at the [Testingmind](https://twitter.com/testingmindcon) BOAST event
 
 # Communities
