@@ -8,7 +8,7 @@ In such cases, the best way to get help and solve your problem is to [file an is
 * modify the freshly created project to demonstrate the issue. make sure it is Minimal, Complete and Verifiable (please refer to [this link](https://stackoverflow.com/help/mcve)). Feel free to delete the content in the quick-start demo feature file and re-use only the parts you really need, for convenience
 * make sure that the project does not contain information such as private URL-s, passwords or data that you don't want to make public
   * public test API-s such as [httpbin.org](https://httpbin.org), [postman-echo](https://docs.postman-echo.com) and [jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com) can be used to simulate specific HTTP scenarios
-  * for more complex scenarios, you can of course use [Karate mocks](https://github.com/intuit/karate/tree/master/karate-netty) or copy parts of the [karate-demo](https://github.com/intuit/karate/tree/master/karate-demo) project, see this [excellent example](https://github.com/intuit/karate/issues/552#issuecomment-433598518)
+  * for more complex scenarios, you can of course use [Karate mocks](https://github.com/intuit/karate/tree/master/karate-netty) or copy parts of the [karate-demo](https://github.com/intuit/karate/tree/master/karate-demo) project, see this [excellent example](https://github.com/ptrthomas/expiresBug)
 * compress the project into a single ZIP file (or alternatively check it into a public GitHub project or equivalent)
 * while creating a ZIP file, make sure the `target` folder is not included or empty by doing: `mvn clean` 
 * [file an issue](https://github.com/intuit/karate/issues) and attach the ZIP file (or link to the public project)
