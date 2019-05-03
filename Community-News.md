@@ -118,6 +118,7 @@ Date | Info
 2019-04-24 | [Karate makes it into the ThoughtWorks Tech Radar](https://twitter.com/KarateDSL/status/1120985060843249664) <br/>as a [framework to "Assess"](https://www.thoughtworks.com/radar/languages-and-frameworks/karate)
 2019-04-26 | [Testing HTTP con Karate DSL](http://apidaysmad.apiaddicts.org/schedule/#session-12) at [API Days Madrid 2019](http://apidaysmad.apiaddicts.org/)<br/>talk by [Marta Arcones](https://github.com/arcones) of [Zooplus Tech Madrid](https://twitter.com/ZooplusTechMad)
 2019-04-26 | [Karatê DSL - Automatizando testes de API de forma simples](http://www.thedevelopersconference.com.br/tdc/2019/florianopolis/trilha-testes#descricao-21) / [Photo](https://twitter.com/arianizac/status/1121784455633485825)<br/>talk at The Dev Conf 2019 Florianópolis Brazil by [Samuel Lucas](https://twitter.com/samlucax)
+2019-05-03 | [Writing integration tests for CORS headers (with Karate)](https://vanwilgenburg.wordpress.com/2019/05/03/writing-integration-tests-for-cors-headers-with-karate/) <br/>blog post by [Jeroen v Wilgenburg](https://twitter.com/jvwilge)
 2019-05-08 | [Open Source API Test Automation with Karate](https://www.testingmind.com/event/boast19bangalore/) <br/>talk by [Peter Thomas](https://twitter.com/ptrthomas) at the [Testingmind](https://twitter.com/testingmindcon) BOAST event
 
 # Communities
