@@ -123,6 +123,7 @@ Date | Info
 2019-05-07 | [KarateによるAPIのシナリオテスト自動化 #07 Test-Double](https://qiita.com/takanorig/items/5f63806219ae30a8f09a) <br/>part of a series of blog posts by [Takanori Suzuki](https://twitter.com/takanorig)
 2019-05-08 | [Open Source API Test Automation with Karate](https://www.testingmind.com/event/boast19bangalore/) <br/>talk by [Peter Thomas](https://twitter.com/ptrthomas) at the [Testingmind](https://twitter.com/testingmindcon) BOAST event
 2019-05-13 | [KarateによるAPIのシナリオテスト自動化 #08 Running Karate](https://qiita.com/takanorig/items/339c20d67f681e882583) <br/>part of a series of blog posts by [Takanori Suzuki](https://twitter.com/takanorig)
+2019-05-14 | [Tribal’s guide to the five best software testing tools](https://medium.com/@TribalWorldwide/tribals-guide-to-the-five-best-software-testing-tools-b7105b6a9d71) <br/>by [Dhivya Sengottaiyan](https://uk.linkedin.com/in/dhivyasengottaiyan), Quality Assurance Lead at Tribal
 2019-05-16 | [Testes de APIs com Karate e Gatling](https://www.meetup.com/pt-BR/devtestscampinas/events/261354526/) <br/>Brazil meetup talk by [Guilherme Rogatto](https://www.linkedin.com/in/guilherme-rogatto-970a6ab8/) of [Sensedia](https://twitter.com/Sensedia)
 
 # Communities
