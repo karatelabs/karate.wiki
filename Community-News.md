@@ -126,6 +126,7 @@ Date | Info
 2019-05-13 | [Karate DSL - Automatizando testes de api de forma simples](https://www.slideshare.net/samulucas/gdg-poa-karate-dsl-automatizando-testes-de-api-de-forma-simples) <br/>[GDG Porto Alegre meetup](https://www.meetup.com/pt-BR/GDG-Porto-Alegre/events/260879240/) presentation by [Samuel Lucas](https://twitter.com/samlucax)
 2019-05-14 | [Tribal’s guide to the five best software testing tools](https://medium.com/@TribalWorldwide/tribals-guide-to-the-five-best-software-testing-tools-b7105b6a9d71) <br/>by [Dhivya Sengottaiyan](https://uk.linkedin.com/in/dhivyasengottaiyan), Quality Assurance Lead at Tribal
 2019-05-16 | [Testes de APIs com Karate e Gatling](https://www.meetup.com/pt-BR/devtestscampinas/events/261354526/) <br/>Brazil meetup talk by [Guilherme Rogatto](https://www.linkedin.com/in/guilherme-rogatto-970a6ab8/) of [Sensedia](https://twitter.com/Sensedia)
+2019-06-25 | [Tests d'API avec Karate](https://www.eventbrite.fr/e/billets-matinale-craftsmanship-rennes-61626072241) <br/>meetup in France hosted by [Zenika Rennes](https://twitter.com/ZenikaRennes/status/1126428189746659328)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
