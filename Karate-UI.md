@@ -1,5 +1,5 @@
 # Introduction
-Karate includes a UI in the 'karate-core' JAR itself - that can be used to step-through and debug tests, even when `call`-ed features are involved.
+The "Karate UI" is very useful to step-through and debug tests, even when `call`-ed features are involved.
 
 You can easily get this as a stand-alone binary / executable JAR ([download](https://dl.bintray.com/ptrthomas/karate/)). Refer to the [Karate-Netty documentation](https://github.com/intuit/karate/tree/master/karate-netty#ui).
 
@@ -8,7 +8,20 @@ Here are previews of what it can do:
 * [Running Features and Stepping Through](https://twitter.com/KarateDSL/status/1055148362477891584)
 * [Browser DOM Element selector highlighting](https://twitter.com/KarateDSL/status/1065602097591156736)
 
-## Java API
+## Maven
+
+> For those who use Maven or Gradle, the Karate UI used to be part of the core framework (`karate-core`), but was split out into an optional dependency from version 0.9.3 onwards - to avoid [complicating your classpath dependencies](https://github.com/intuit/karate/issues/780).
+
+```xml
+<dependency>
+    <groupId>com.intuit.karate</groupId>
+    <artifactId>karate-ui</artifactId>
+    <version>${karate.version}</version>
+    <scope>test</scope>
+</dependency>
+```
+
+### Java API
 While you can choose a file from the 'File' menu, things are designed so that you can 'script' it to open the feature file you are working on, and save significant time - not needing to fiddle with browsing around and selecting files via the UI.
 
 ```java
@@ -35,13 +48,13 @@ App.main(new String[]{});
 
 The advantage of doing this from within your project is that in case you are using Java interop or depending on any JAR-s in the maven classpath (dependencies) - Karate would work correctly even while running in "UI" mode.
 
-### Troubleshooting
+## Troubleshooting
 You may face problems on Ubuntu - since JavaFX may not be installed. Refer to [this comment](https://github.com/intuit/karate/issues/124#issuecomment-320212727) for how to solve this.
 
 ## Postman Import
 This is experimental, but can load most Postman collections. Use the Import-->Open menu for this.
 
-#### Notes
+### Notes
 
 Since the Postman Import functionality is experimental, there are some 
 limitations. For example:
