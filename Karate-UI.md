@@ -1,7 +1,12 @@
 # Introduction
 The "Karate UI" is very useful to step-through and debug tests, even when `call`-ed features are involved.
 
-You can easily get this as a stand-alone binary / executable JAR ([download](https://dl.bintray.com/ptrthomas/karate/)). Refer to the [Karate-Netty documentation](https://github.com/intuit/karate/tree/master/karate-netty#ui).
+You can easily get this as a stand-alone binary / executable JAR
+* [download from Bintray](https://dl.bintray.com/ptrthomas/karate/)
+* or from the GitHub [releases page](https://github.com/intuit/karate/releases)
+
+## Usage
+Refer to the [Karate-Netty documentation](https://github.com/intuit/karate/tree/master/karate-netty#ui) for details.
 
 Here are previews of what it can do: 
 
