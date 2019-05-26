@@ -127,7 +127,7 @@ Date | Info
 2019-05-14 | [Tribal’s guide to the five best software testing tools](https://medium.com/@TribalWorldwide/tribals-guide-to-the-five-best-software-testing-tools-b7105b6a9d71) <br/>by [Dhivya Sengottaiyan](https://uk.linkedin.com/in/dhivyasengottaiyan), Quality Assurance Lead at Tribal
 2019-05-16 | [Testes de APIs com Karate e Gatling](https://www.meetup.com/pt-BR/devtestscampinas/events/261354526/) <br/>Brazil meetup talk by [Guilherme Rogatto](https://www.linkedin.com/in/guilherme-rogatto-970a6ab8/) of [Sensedia](https://twitter.com/Sensedia)
 2019-05-20 | [TestStack 33 Apíčka v @KarateDSL (Czech)](https://twitter.com/RDPanek/status/1130726292444393472) <br/>LiveStream recording of Karate intro by Viktorem Terínkem <br/>with demos of SOAP testing using the stand-alone JAR
-2019-05-25 | [Testing con Karate DSL: Up & Running](https://www.meetup.com/codenares/events/260848001/) / [Photos](https://twitter.com/anabrlzgl/status/1132237877650317314) <br/>9ª Jornada Oficial Codenares Meetup talk by [Marta Arcones](https://github.com/arcones) and [https://twitter.com/micoru90](Mireia Collado Ruiz)
+2019-05-25 | [Testing con Karate DSL: Up & Running](https://www.meetup.com/codenares/events/260848001/) / [Photos](https://twitter.com/anabrlzgl/status/1132237877650317314) <br/>Codenares Meetup talk at [Payvision](https://twitter.com/payvision) by [Marta Arcones](https://github.com/arcones) & [Mireia Collado Ruiz](https://twitter.com/micoru90)
 2019-06-25 | [Tests d'API avec Karate](https://www.eventbrite.fr/e/billets-matinale-craftsmanship-rennes-61626072241) <br/>meetup in France hosted by [Zenika Rennes](https://twitter.com/ZenikaRennes/status/1126428189746659328)
 
 # Communities
