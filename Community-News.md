@@ -133,7 +133,7 @@ Date | Info
 2019-06-04 | [Testingmind](https://twitter.com/testingmindcon) [BOAST event in Melbourne](https://www.testingmind.com/event/boast19melbourne/) <br/>[talk](https://www.linkedin.com/feed/update/urn:li:activity:6541630359426211840/) by [Kanika Agarwal](https://www.linkedin.com/in/kanika-a-48b06a100/) of [Two Bulls](https://www.twobulls.com)
 2019-06-06 | [APIs Tests with Karate and Gatling](https://www.apix.com.br/en/) <br/>talk at APIX São Paulo Brazil by [Guilherme Rogatto](https://www.linkedin.com/in/guilherme-rogatto-970a6ab8/) of [Sensedia](https://twitter.com/Sensedia)
 2019-06-25 | [Tests d'API avec Karate](https://www.eventbrite.fr/e/billets-matinale-craftsmanship-rennes-61626072241) <br/>meetup in France hosted by [Zenika Rennes](https://twitter.com/ZenikaRennes/status/1126428189746659328)
-2019-06-29 | [Teste de API com Karatê DSL](http://guts-rs.blogspot.com/2019/06/guts-rs-qualidade-em-diferentes-niveis.html) <br/>GUTS-RS - Brazil Software Testing User Group talk by [Samuel Lucas](https://twitter.com/samlucax)
+2019-06-29 | [Teste de API com Karatê DSL](http://guts-rs.blogspot.com/2019/06/guts-rs-qualidade-em-diferentes-niveis.html) <br/>[GUTS-RS](https://twitter.com/gutsrs) - Brazil Software Testing User Group talk by [Samuel Lucas](https://twitter.com/samlucax)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
