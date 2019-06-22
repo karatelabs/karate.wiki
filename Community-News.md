@@ -132,6 +132,7 @@ Date | Info
 2019-06-06 | [APIs Tests with Karate and Gatling](https://www.apix.com.br/en/) <br/>talk at APIX São Paulo Brazil by [Guilherme Rogatto](https://www.linkedin.com/in/guilherme-rogatto-970a6ab8/) of [Sensedia](https://twitter.com/Sensedia)
 2019-06-14 | [软件测试人员的挑战与机遇](https://insights.thoughtworks.cn/software-testing/) <br/>by [Bingyu Lin](https://www.linkedin.com/in/bingyu-lin-78920415/) of [ThoughtWorks](https://twitter.com/thoughtworks) Beijing
 2019-06-18 | [Тестирование веб-сервисов с Karate](http://software-testing.ru/library/testing/testing-tools/3084--karate) <br/>Russian translation of the [article](https://automationpanda.com/2018/12/10/testing-web-services-with-karate/) by [Andrew Knight](https://twitter.com/automationpanda)
+2019-06-19 | [Tests de non régression d’API REST- Karate](https://www.ubik-ingenierie.com/blog/tests-de-non-regression-dapi-rest-karate/) <br/>presentation (French) by Geoffrey of [Ubik Ingénierie](https://twitter.com/ubikingenierie)
 2019-06-25 | [Tests d'API avec Karate](https://www.eventbrite.fr/e/billets-matinale-craftsmanship-rennes-61626072241) <br/>meetup in France hosted by [Zenika Rennes](https://twitter.com/ZenikaRennes/status/1126428189746659328)
 2019-06-29 | [Teste de API com Karatê DSL](http://guts-rs.blogspot.com/2019/06/guts-rs-qualidade-em-diferentes-niveis.html) <br/>[GUTS-RS](https://twitter.com/gutsrs) - Brazil Software Testing User Group talk by [Samuel Lucas](https://twitter.com/samlucax)
 
