@@ -1,0 +1,24 @@
+# IDE Support
+Many popular text editors such as [Visual Studio Code](https://code.visualstudio.com) have support for the [Gherkin](https://docs.cucumber.io/gherkin/) syntax. Using a Java IDE with Cucumber-JVM support is recommended for the best developer experience. All the options below provide syntax-coloring and the ability to run a test without writing a single line of Java code. And in IntelliJ and Eclipse you will get the [JUnit HTML report](https://github.com/intuit/karate#junit-html-report).
+
+## IntelliJ Community Edition
+* install only the following 2 plugins:
+  * Cucumber for Java
+  * Gherkin
+* do *NOT* install the Substeps IntelliJ Plugin, make sure you un-select it
+* you will be able to right-click on a `*.feature` file and run it via the [Run 'Feature:'] menu option
+* you will even able to select a `Scenario` in the editor view and right-click and run it via the [Run 'Scenario:'] menu option
+
+## IntelliJ IDEA
+* the needed plugins (mentioned above) are already installed
+
+## Eclipse
+* install the free Cucumber-Eclipse plugin from https://cucumber.io/cucumber-eclipse/
+* then you will be able to right-click within any `*.feature` file and [Run As -> Cucumber Feature]
+* if you see warnings like "does not have a matching glue code",
+  * go to the Eclipse preferences, find the 'Cucumber User Settings', and enter the following Root Package Name: `com.intuit.karate`
+* Refer to the Cucumber-Eclipse wiki for more: http://bit.ly/2mDaXeV
+
+## Visual Studio Code
+* Try the [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota
+* Or you can install syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber)
