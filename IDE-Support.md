@@ -1,4 +1,3 @@
-# IDE Support
 Many popular text editors such as [Visual Studio Code](https://code.visualstudio.com) have support for the [Gherkin](https://docs.cucumber.io/gherkin/) syntax. Using a Java IDE with Cucumber-JVM support is recommended for the best developer experience. All the options below provide syntax-coloring and the ability to run a test without writing a single line of Java code. And in IntelliJ and Eclipse you will get the [JUnit HTML report](https://github.com/intuit/karate#junit-html-report).
 
 ## IntelliJ Community Edition
