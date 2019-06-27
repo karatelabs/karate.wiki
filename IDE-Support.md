@@ -16,8 +16,6 @@ Many popular text editors such as [Visual Studio Code](https://code.visualstudio
 ## Eclipse
 * install the free Cucumber-Eclipse plugin from https://cucumber.io/cucumber-eclipse/
 * then you will be able to right-click within any `*.feature` file and [Run As -> Cucumber Feature]
-* if you see warnings like "does not have a matching glue code",
-  * go to the Eclipse preferences, find the 'Cucumber User Settings', and enter the following Root Package Name: `com.intuit.karate`
 * Refer to the Cucumber-Eclipse wiki for more: http://bit.ly/2mDaXeV
 * If you see warnings such as `Step 'xxx' does not have a matching glue code` or `required(..)+ loop did not match anything at input Scenario:` - refer to [this ticket](https://github.com/intuit/karate/issues/90)
 
