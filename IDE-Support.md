@@ -1,7 +1,8 @@
 Many popular text editors such as [Visual Studio Code](https://code.visualstudio.com) have support for the [Gherkin](https://docs.cucumber.io/gherkin/) syntax. Using a Java IDE with Cucumber-JVM support is recommended for the best developer experience. All the options below provide syntax-coloring and the ability to run a test without writing a single line of Java code. And in IntelliJ and Eclipse you will get the [JUnit HTML report](https://github.com/intuit/karate#junit-html-report).
 
 ## IntelliJ Community Edition
-* refer to this video for clear instructions, skip to 3:45 if needed: [Getting Started](https://youtu.be/W-af7Cd8cMc?t=227)
+Refer to this video for clear instructions, skip to 3:45 if needed: [Getting Started](https://youtu.be/W-af7Cd8cMc?t=227).
+
 * install only the "Cucumber for Java" plugin and this will automatically prompt you to install the "Gherkin" plugin as well which is required.
 * do *NOT* install the Substeps IntelliJ Plugin, make sure you un-select it if you see it selected anywhere when it comes to installing a plugin.
 * you will be able to right-click on a `*.feature` file and run it via the [Run 'Feature:'] menu option
@@ -20,3 +21,10 @@ Many popular text editors such as [Visual Studio Code](https://code.visualstudio
 ## Visual Studio Code
 * Try the [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota
 * Or you can install syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber)
+
+# Other Useful Links
+For Eclipse, you can refer to this [nice blog post and video](https://www.joecolantonio.com/2017/03/23/rest-test-tool-karate-api-testing/) by Joe Colantonio which provides step by step instructions on how to get started using Eclipse (without having to run the "[quickstart](https://github.com/intuit/karate#quickstart)" command). Use the latest available version of Karate, and also make sure you install the [Cucumber-Eclipse plugin](https://cucumber.io/cucumber-eclipse/) !
+
+Another blog post which is a good step-by-step reference is [this one by Micha Kops](https://semaphoreci.com/community/tutorials/testing-a-java-spring-boot-rest-api-with-karate) - especially if you use the 'default' maven folder structure instead of the [one recommended](https://github.com/intuit/karate#folder-structure) in the Karate documentation.
+
+And one more up-to-date and useful reference is this [step-by-step guide by Andy Knight](https://automationpanda.com/2018/12/10/testing-web-services-with-karate/) using Visual Studio Code instead of Eclipse or IntelliJ.
