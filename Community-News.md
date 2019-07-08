@@ -138,7 +138,7 @@ Date | Info
 2019-06-25 | [Tests d'API avec Karate](https://www.eventbrite.fr/e/billets-matinale-craftsmanship-rennes-61626072241) <br/>meetup in France hosted by [Zenika Rennes](https://twitter.com/ZenikaRennes/status/1126428189746659328)
 2019-06-29 | [Teste de API com Karatê DSL](http://guts-rs.blogspot.com/2019/06/guts-rs-qualidade-em-diferentes-niveis.html) <br/>[GUTS-RS](https://twitter.com/gutsrs) - Brazil Software Testing User Group talk by [Samuel Lucas](https://twitter.com/samlucax)
 2019-07-08 | [Elasticsearch integration tests with JUnit 5, Karate & TestContainers](https://vanwilgenburg.wordpress.com/2019/07/08/elasticsearch-junit5-karate-testcontainers/) <br/>blog post by [Jeroen v Wilgenburg](https://twitter.com/jvwilge)
-2019-07-08 | [Karate, le testing e2e automatisé human-readable](http://www.liksi.fr/2019/07/08/karate-le-testing-e2e-automatise-human-readable/) <br/> blog post by [Mathieu Durand](https://twitter.com/NoxFr) of [Liksi](https://twitter.com/liksi_FR)
+2019-07-08 | [Karate, le testing e2e automatisé human-readable](http://www.liksi.fr/2019/07/08/karate-le-testing-e2e-automatise-human-readable/) <br/> blog post by [Mathieu Durand](https://twitter.com/NoxFr) of [LiKSi](https://twitter.com/liksi_FR)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
