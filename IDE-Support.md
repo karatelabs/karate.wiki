@@ -19,7 +19,7 @@ Refer to this video for clear instructions, skip to 3:45 if needed: [Getting Sta
 * If you see warnings such as `Step 'xxx' does not have a matching glue code` or `required(..)+ loop did not match anything at input Scenario:` - refer to [this ticket](https://github.com/intuit/karate/issues/90)
 
 ## Visual Studio Code
-* Try the [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota
+* The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota even supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) - [see video](https://twitter.com/KarateDSL/status/1149828960101924864).
 * Or you can install syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber)
 
 # Other Useful Links
