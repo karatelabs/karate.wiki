@@ -140,7 +140,7 @@ Date | Info
 2019-07-01 | [5 ways open source is reshaping development, collaboration and society](https://techcrunch.com/sponsored/5-ways-open-source-is-reshaping-development-collaboration-and-society/) <br/>article on [TechCrunch](https://twitter.com/TechCrunch)
 2019-07-08 | [Elasticsearch integration tests with JUnit 5, Karate & TestContainers](https://vanwilgenburg.wordpress.com/2019/07/08/elasticsearch-junit5-karate-testcontainers/) <br/>blog post by [Jeroen v Wilgenburg](https://twitter.com/jvwilge)
 2019-07-08 | [Karate, le testing e2e automatisé human-readable](http://www.liksi.fr/2019/07/08/karate-le-testing-e2e-automatise-human-readable/) <br/> blog post by [Mathieu Durand](https://twitter.com/NoxFr) of [LiKSi](https://twitter.com/liksi_FR)
-2019-07-17 | [Karatê DSL - Automatizando testes de API de forma simples](http://thedevelopersconference.com.br/tdc/2019/saopaulo/trilha-devtest) <br/>talk by [Samuel Lucas](https://twitter.com/samlucax) and [Ernesto Barbosar](https://www.linkedin.com/in/ernestosbarbosa/) at TDC São Paulo
+2019-07-17 | [Karatê DSL - Automatizando testes de API de forma simples](http://thedevelopersconference.com.br/tdc/2019/saopaulo/trilha-devtest) <br/>talk by [Samuel Lucas](https://twitter.com/samlucax) and [Ernesto Barbosar](https://www.linkedin.com/in/ernestosbarbosa/) at TDC São Paulo, Brazil
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
