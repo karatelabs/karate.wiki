@@ -143,7 +143,7 @@ Date | Info
 2019-07-08 | [Karate, le testing e2e automatisé human-readable](http://www.liksi.fr/2019/07/08/karate-le-testing-e2e-automatise-human-readable/) <br/> blog post by [Mathieu Durand](https://twitter.com/NoxFr) of [LiKSi](https://twitter.com/liksi_FR)
 2019-07-17 | [Karatê DSL - Automatizando testes de API de forma simples](http://thedevelopersconference.com.br/tdc/2019/saopaulo/trilha-devtest) <br/>talk by [Samuel Lucas](https://twitter.com/samlucax) and [Ernesto Barbosar](https://www.linkedin.com/in/ernestosbarbosa/) at TDC São Paulo, Brazil
 2019-07-18 | [Karate Framework: Testeo de APIs de Impacto](https://apiumhub.com/es/tech-blog-barcelona/karate-framework-testeo-apis/) / [English](https://apiumhub.com/tech-blog-barcelona/karate-framework-api-tests/)<br/>blog post by [Serhii Zabolennyi](https://www.linkedin.com/in/zabolennyy/) of [Apiumhub](https://twitter.com/Apium_hub)
-2019-07-21 | [Why the heck is not everyone using Karate for their automated API testing in 2019?](https://testing.richardd.nl/why-the-heck-is-not-everyone-using-karate-for-their-automated-api-testing-in-2019) <br/>blog post by [Richard Duinmaijer](https://twitter.com/RichardTheQAguy)
+2019-07-21 | [Why the heck is not everyone using Karate <br/>for their automated API testing in 2019?](https://testing.richardd.nl/why-the-heck-is-not-everyone-using-karate-for-their-automated-api-testing-in-2019) blog post by [Richard Duinmaijer](https://twitter.com/RichardTheQAguy)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
