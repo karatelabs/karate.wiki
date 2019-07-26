@@ -16,7 +16,7 @@
     * unit tests should never fail and if they do, please do consider debugging and letting us know the fix. but if you get stuck, you can add a `-DskipTests` at the end of the above command to proceed
   * this will locally "install" the `karate-apache`, `karate-junit4` and other Maven output artifacts, and you can refer to them in a Java project
   * just make sure you update the version in the `pom.xml` (or `build.gradle`) as appropriate
-* the `karate-ui` maven module may be hard to compile, especially if you are not using an Oracle JDK, so if you are not using it, comment it out from the `pom.xml` in the "root" folder like this:
+* if the `karate-ui` maven module [does not compile](https://github.com/intuit/karate/issues/826#issuecomment-511075405), it could be because you are not using an Oracle JDK, so you can comment it out from the `pom.xml` in the "root" folder like this:
   * `<!-- <module>karate-ui</module >-->`
 
 ## Build Standalone JAR
