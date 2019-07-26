@@ -17,7 +17,7 @@
   * this will locally "install" the `karate-apache`, `karate-junit4` and other Maven output artifacts, and you can refer to them in a Java project
   * just make sure you update the version in the `pom.xml` (or `build.gradle`) as appropriate
 * if the `karate-ui` maven module [does not compile](https://github.com/intuit/karate/issues/826#issuecomment-511075405), it could be because you are not using an Oracle JDK, so you can comment it out from the `pom.xml` in the "root" folder like this:
-  * `<!-- <module>karate-ui</module >-->`
+  * `<!-- <module>karate-ui</module > -->`
 
 ## Build Standalone JAR
 * After you ran the above command, change to the `karate/karate-netty` folder
