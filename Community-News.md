@@ -146,7 +146,7 @@ Date | Info
 2019-07-18 | [Karate Framework: Testeo de APIs de Impacto](https://apiumhub.com/es/tech-blog-barcelona/karate-framework-testeo-apis/) / [English](https://apiumhub.com/tech-blog-barcelona/karate-framework-api-tests/)<br/>blog post by [Serhii Zabolennyi](https://www.linkedin.com/in/zabolennyy/) of [Apiumhub](https://twitter.com/Apium_hub)
 2019-07-21 | [Why the heck is not everyone using Karate <br/>for their automated API testing in 2019?](https://testing.richardd.nl/why-the-heck-is-not-everyone-using-karate-for-their-automated-api-testing-in-2019) blog post by [Richard Duinmaijer](https://twitter.com/RichardTheQAguy)
 2019-08-01 | [How to Mock Web Services During Development](https://nordicapis.com/how-to-mock-web-services-during-development/) <br/>article by [Kristopher Sandoval](https://www.linkedin.com/in/kristophersandoval/) of [Nordic APIs](https://nordicapis.com/)
-2019-08-13 | [How to Earn a Black Belt in GraphQL Testing](https://medium.com/expedia-group-tech/how-to-earn-a-black-belt-in-graphql-testing-bd0beb6365a7) <br/>by [Luca Pelosi](https://twitter.com/LucaPelosi) of [Expedia](https://twitter.com/ExpediaEng)
+2019-08-13 | [How to Earn a Black Belt in GraphQL Testing](https://medium.com/expedia-group-tech/how-to-earn-a-black-belt-in-graphql-testing-bd0beb6365a7) <br/>blog post by [Luca Pelosi](https://twitter.com/LucaPelosi) of [Expedia](https://twitter.com/ExpediaEng)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
