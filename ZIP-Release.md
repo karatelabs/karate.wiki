@@ -14,7 +14,7 @@ java -version
 If it responds with a version that is 1.8.0_112 or greater, you are all set !
 
 ## Downloading
-* Option 1: Look for the [latest release](https://github.com/intuit/karate/releases) on GitHub and scroll down to find the "Assets" and download the file with the `*.zip` extension.
+* Option 1: Look for the [latest release](https://github.com/intuit/karate/releases) on GitHub and scroll down to find the "Assets" and download the file that starts with `karate-` and has a `*.zip` extension.
 * Option 2: Download from Bintray: [https://dl.bintray.com/ptrthomas/karate/](https://dl.bintray.com/ptrthomas/karate/)
 
 ## Installing
