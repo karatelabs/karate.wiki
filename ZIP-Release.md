@@ -24,7 +24,7 @@ Just extract the ZIP to any directory.
 You can run commands from the terminal or console after changing to the root of the folder created when you extracted the ZIP file. Also see [IDE Support](#IDE-Support).
 
 ### Web Automation
-To run the web-browser automation demo, Chrome should be installed. Karate should be able to use it if it is in the default install location for your OS.
+To run the web-browser automation demo, [Google Chrome](https://www.google.com/chrome/) should be installed. Karate should be able to use it if it is in the default install location for your OS.
 
 Mac users:
 ```
