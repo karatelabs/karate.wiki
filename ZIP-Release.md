@@ -1,3 +1,5 @@
+> Until released, the latest documentation for UI automation will be at the `develop` branch here: [https://github.com/intuit/karate/tree/develop/karate-core](https://github.com/intuit/karate/tree/develop/karate-core)
+
 Karate can be used as a [stand-alone executable](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar), ideal for teams that don't want to use a Java IDE. And you get all the features such as API [test-doubles](https://github.com/intuit/karate/tree/master/karate-netty) (or mocks) and [UI automation](https://github.com/intuit/karate/tree/master/karate-core) with [parallel-execution](https://github.com/intuit/karate/tree/master/karate-netty#parallel-execution).
 
 The ZIP release is even more convenient because it comes with some sample test-scripts, mocks and even web-UI automation scripts out of the box, ideal for demo-ing Karate to others or just getting started quickly.
