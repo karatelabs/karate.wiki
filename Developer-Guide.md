@@ -19,7 +19,7 @@
 * if the `karate-ui` maven module [does not compile](https://github.com/intuit/karate/issues/826#issuecomment-511075405), it could be because you are not using an Oracle JDK, so you can comment it out from the `pom.xml` in the "root" folder like this:
   * `<!-- <module>karate-ui</module > -->`
 
-## Build Standalone JAR
+## Build Standalone JAR and ZIP
 * After you ran the above command, change to the `karate/karate-netty` folder
 * `mvn install -P fatjar`
 * you will get the [JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) in `karate/karate-netty/target/karate-<version>.jar`
