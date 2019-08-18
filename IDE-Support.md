@@ -19,12 +19,12 @@ Refer to this video for clear instructions, skip to 3:45 if needed: [Getting Sta
 * If you see warnings such as `Step 'xxx' does not have a matching glue code` or `required(..)+ loop did not match anything at input Scenario:` - refer to [this ticket](https://github.com/intuit/karate/issues/90)
 
 ## Visual Studio Code
-The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota even supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) - [see video](https://twitter.com/KarateDSL/status/1149828960101924864).
-
-You can also choose to install just syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber). But for the best experience, read on below.
+You can choose to install just syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber). But for the best experience, read on below.
 
 ### VS Code Karate Plugin
-To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest can configure VS Code extensions by going to the `View Menu` -> `Extensions`.
+The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota even supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) - [see video](https://twitter.com/KarateDSL/status/1149828960101924864).
+
+To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest the following set. To configure VS Code extensions go to the `View Menu` -> `Extensions`.
 * [Language Support for Java by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 * [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
