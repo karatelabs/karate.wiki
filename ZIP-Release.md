@@ -44,7 +44,7 @@ Windows users:
 karate src/demo/web/google.feature
 ```
 
-Try appending `-u` to the above command and see what happens. To change browsers or write more tests, please refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-core). 
+Try appending `-u` to the above command and see what happens. To change browsers or write more tests, please refer to the [documentation](https://github.com/intuit/karate/tree/develop/karate-core). 
 
 ### API Testing
 Note how you can give a path and Karate will find all `*.feature` files within it. You may have to use [tags](https://github.com/intuit/karate/tree/master/karate-netty#tags) to "exclude" files as shown below:
