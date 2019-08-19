@@ -26,6 +26,7 @@ The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslot
 
 To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest the following extensions. To configure, go to the `View Menu` -> `Extensions`.
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
+* [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
 
 # Other Useful Links
 For Eclipse, you can refer to this [nice blog post and video](https://www.joecolantonio.com/2017/03/23/rest-test-tool-karate-api-testing/) by Joe Colantonio which provides step by step instructions on how to get started using Eclipse (without having to run the "[quickstart](https://github.com/intuit/karate#quickstart)" command). Use the latest available version of Karate, and also make sure you install the [Cucumber-Eclipse plugin](https://cucumber.io/cucumber-eclipse/) !
