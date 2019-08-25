@@ -147,6 +147,7 @@ Date | Info
 2019-07-21 | [Why the heck is not everyone using Karate <br/>for their automated API testing in 2019?](https://testing.richardd.nl/why-the-heck-is-not-everyone-using-karate-for-their-automated-api-testing-in-2019) blog post by [Richard Duinmaijer](https://twitter.com/RichardTheQAguy)
 2019-08-01 | [How to Mock Web Services During Development](https://nordicapis.com/how-to-mock-web-services-during-development/) <br/>article by [Kristopher Sandoval](https://www.linkedin.com/in/kristophersandoval/) of [Nordic APIs](https://nordicapis.com/)
 2019-08-13 | [How to Earn a Black Belt in GraphQL Testing](https://medium.com/expedia-group-tech/how-to-earn-a-black-belt-in-graphql-testing-bd0beb6365a7) <br/>blog post by [Luca Pelosi](https://twitter.com/LucaPelosi) of [Expedia](https://twitter.com/ExpediaEng)
+2019-11-30 | [Karateによる開発プロセス改善の事例と、Zipkinと連携したマイクロサービスの障害点検知の仕組み](https://testautomationresearch.connpass.com/event/144768/) <br/>STAC 2019 (Japan) [talk](https://twitter.com/hageyahhoo/status/1165574306174136324) by [Isao Takahashi](https://twitter.com/ricto_H20DIT)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
