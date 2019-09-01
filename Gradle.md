@@ -31,8 +31,8 @@ test {
 }
 
 repositories {
-    // mavenCentral()
-    mavenLocal()
+    mavenCentral()
+    // mavenLocal()
 }
 
 task karateDebug(type: JavaExec) {
@@ -47,3 +47,6 @@ For example, to start the Karate Debug Server:
 ```
 gradle karate --args='-d'
 ```
+
+# Gatling
+It is possible to use the [Karate Gatling integration](https://github.com/intuit/karate/tree/master/karate-gatling) with Karate by using a custom `JavaExec` task as shown above. Refer to the [documentation here](https://github.com/intuit/karate/tree/master/karate-gatling#gradle).
