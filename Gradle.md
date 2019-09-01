@@ -25,14 +25,17 @@ sourceSets {
 
 test {
     useJUnitPlatform()
+    systemProperty "karate.options", System.properties.getProperty("karate.options")
+    systemProperty "karate.env", System.properties.getProperty("karate.env")
+    outputs.upToDateWhen { false }
 }
 
 repositories {
-    mavenCentral()
-    // mavenLocal()
+    // mavenCentral()
+    mavenLocal()
 }
 
-task karate(type: JavaExec) {
+task karateDebug(type: JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
     main = 'com.intuit.karate.cli.Main'
 }
