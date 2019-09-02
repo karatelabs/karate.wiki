@@ -25,6 +25,13 @@ Or to force a port:
 java -jar karate.jar -d 4711
 ```
 
+## Classpath
+For the standalone-jar, you may need finer control over the classpath, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#custom-classpath) for more. For example the below adds the "current directory" (`.`) to the root of the classpath (on linux / mac, for windows - use `;` instead of `:`)
+
+```
+java -cp karate.jar:. com.intuit.karate.Main -d
+```
+
 ## Maven
 When using Karate as a Java library (typically via Maven or Gradle), the "main class" to use is `com.intuit.karate.cli.Main`. You can directly use it via Maven like this:
 
@@ -57,13 +64,7 @@ The good thing about both [CLI Options](#karate-cli) is that both support the sa
 * feature-file or path (directory) as the last parameter
 * you can append a line-number (e.g: `:30`) to the feature-file above if you want to only execute that `Scenario` (or `Scenario Outline` row in an `Examples` table.
 
-What this means is you can debug parallel-execution if you want - which may be useful to troubleshoot problems in large test-suites.
-
-```
-java -jar karate.jar -d -t ~@ignore -T 5 classpath:demo/cats
-```
-
-So VS Code plugin users can create an additional launch configuration and instead of where you see `${file}` you can add the details of the tags, threads and feature / paths to execute as the `feature` property.
+What this means is you can debug parallel-execution if you want - which may be useful to troubleshoot problems in large test-suites. VS Code plugin users can create an additional launch configuration and instead of where you see `${file}` you can add the details of the tags, threads and feature / paths to execute as the `feature` property.
 
 ```json
         {
