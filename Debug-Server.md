@@ -63,7 +63,7 @@ What this means is you can debug parallel-execution if you want - which may be u
 java -jar karate.jar -d -t ~@ignore -T 5 classpath:demo/cats
 ```
 
-So VS Code plugin users can create an additional launch configuration and instead of where you see `${file}` you can add the details of the tags, threads and feature / paths to execute.
+So VS Code plugin users can create an additional launch configuration and instead of where you see `${file}` you can add the details of the tags, threads and feature / paths to execute as the `feature` property.
 
 ```json
         {
