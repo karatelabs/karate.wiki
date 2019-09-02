@@ -60,4 +60,5 @@ The good thing about both [CLI Options](#karate-cli) is that both support the sa
 What this means is you can debug parallel-execution if you want - which may be useful to troubleshoot problems in large test-suites.
 
 ```
-java -jar karate.jar -d
+java -jar karate.jar -d -t ~@ignore -T 5 classpath:demo/cats
+```
