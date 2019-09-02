@@ -71,6 +71,6 @@ So VS Code plugin users can create an additional launch configuration and instea
             "name": "Karate (debug)",
             "request": "launch",
             "feature": "-t ~@ignore -T 5 classpath:demo/cats",
-            "karateCli": "java -jar karate.jar -C"
+            "karateCli": "java -jar karate.jar -d"
         }
 ```
