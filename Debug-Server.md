@@ -47,3 +47,17 @@ And with that, on the command-line you can do this:
 ```
 gradle karate --args="-d" 
 ```
+
+## Karate Options
+The good thing about both [CLI Options](#karate-cli) is that both support the same flags like the [Karate Options](https://github.com/intuit/karate#command-line).
+
+* `-t` tags
+* `-T` threads
+* `-n` `Scenario` name
+* feature-file or path (directory) as the last parameter
+* you can append `:30` to the feature-file above if you want to only execute that `Scenario` (or `Scenario Outline` row in an `Examples` table.
+
+What this means is you can debug parallel-execution if you want - which may be useful to troubleshoot problems in large test-suites.
+
+```
+java -jar karate.jar -d
