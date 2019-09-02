@@ -43,7 +43,7 @@ task karateDebug(type: JavaExec) {
 
 The optional `karate` task makes it easier to connect tools such as the [Visual Studio Code IDE](https://code.visualstudio.com) and use the [dedicated Karate extension](https://github.com/intuit/karate/wiki/IDE-Support#vs-code-karate-plugin).
 
-For example, to start the Karate Debug Server:
+For example, to start the Karate [Debug Server](https://github.com/intuit/karate/wiki/Debug-Server):
 ```
 gradle karate --args='-d'
 ```
