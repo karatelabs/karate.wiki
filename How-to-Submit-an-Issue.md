@@ -6,6 +6,7 @@ In such cases, the best way to get help and solve your problem is to [file an is
 # Instructions
 * use the [Maven quick-start](https://github.com/intuit/karate#quickstart) to create a skeleton project (or if you use Gradle, please create the simplest possible skeleton project)
   * if Gatling related, you can choose to use the [`karate-gatling-demo`](https://github.com/ptrthomas/karate-gatling-demo) project as a base
+  * if using the [standalone JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) use the [ZIP](https://github.com/intuit/karate/wiki/ZIP-Release) as a base and *remove* the JAR file before submitting
 * modify the freshly created project to demonstrate the issue. make sure it is Minimal, Complete and Verifiable (please refer to [this link](https://stackoverflow.com/help/mcve)). Feel free to delete the content in the quick-start demo feature file and re-use only the parts you really need, for convenience
 * make sure that the project does not contain information such as private URL-s, passwords or data that you don't want to make public
   * public test API-s such as [httpbin.org](https://httpbin.org), [postman-echo](https://docs.postman-echo.com) and [jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com) can be used to simulate specific HTTP scenarios
