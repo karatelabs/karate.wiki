@@ -33,7 +33,7 @@ mvn exec:java -Dexec.mainClass='com.intuit.karate.cli.Main' -Dexec.args='-d' -De
 ```
 
 ## Gradle
-If using Gradle, you can define a task to do this:
+If using [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this:
 
 ```gradle
 task karateDebug(type: JavaExec) {
