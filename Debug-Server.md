@@ -11,7 +11,7 @@ The information below is for those who may want to start a debug-server manually
 # Karate CLI
 Karate has a Command Line Interface (CLI) by which you can perform some actions without needing to write Java code, and all you need is a `*.feature` file and other optional Karate artifacts. There are two entry points depending on whether you are using Karate as a [Java library](https://github.com/intuit/karate#maven) or the [Standalone JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar).
 
-In both versions of the CLI, the command to start a debug server is `-d` or `--debug` and a port number is optional. Karate will save a file called `karate-debug-port.txt` after the server is ready to receive connections - and this will be in the default build directory (typically `./target`). This file is designed for IDE-s that run in a different process to be able to start and synchronize debug sessions cleanly.
+In both versions of the CLI, the command to start a debug server is `-d` or `--debug` and a port number is optional. Besides printing the chosen port to the console, Karate will save a file called `karate-debug-port.txt` after the server is ready to receive connections - and this will be in the default build directory (typically `./target`). This file is designed for IDE-s that run in a different process to be able to start and synchronize debug sessions cleanly.
 
 ## Standalone JAR
 So for the standalone JAR - this will start the debug server on any free port.
