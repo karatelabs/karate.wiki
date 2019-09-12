@@ -36,7 +36,7 @@ java -cp karate.jar:. com.intuit.karate.Main -d
 When using Karate as a Java library (typically via Maven or Gradle), the "main class" to use is `com.intuit.karate.cli.Main`. You can directly use it via Maven like this:
 
 ```
-mvn exec:java -Dexec.mainClass=com.intuit.karate.cli.Main -Dexec.args='-d' -Dexec.classpathScope=test
+mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.cli.Main -Dexec.args='-d' -Dexec.classpathScope=test
 ```
 
 ## Gradle
