@@ -1,4 +1,4 @@
-# Prerequisites
+### Prerequisites:
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Java 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (JDK)
 * [Eclipse](http://www.eclipse.org/downloads/) or a Java IDE that supports Maven
@@ -6,10 +6,12 @@
 
 If you just want to build the binaries and are having trouble installing (or want to avoid) the Oracle JDK, see [Docker](#docker).
 
-# Git Clone
-`git clone https://github.com/intuit/karate.git`
+### Git Clone:
+```
+git clone https://github.com/intuit/karate.git
+```
 
-## Build
+### Build
 * change to the `karate` folder created when you cloned the project from GitHub
 * make sure you switch to the right branch. most likely you want to do this:
   * `git checkout develop`
@@ -21,13 +23,13 @@ If you just want to build the binaries and are having trouble installing (or wan
 * if the `karate-ui` maven module [does not compile](https://github.com/intuit/karate/issues/826#issuecomment-511075405), it could be because you are not using an Oracle JDK, so you can comment it out from the `pom.xml` in the "root" folder like this:
   * `<!-- <module>karate-ui</module > -->`
 
-## Build Standalone JAR and ZIP
+### Build Standalone JAR and ZIP
 * After you ran the above command, change to the `karate/karate-netty` folder
 * `mvn install -P fatjar`
 * you will get the [JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) in `karate/karate-netty/target/karate-<version>.jar`
 * you will also get the [ZIP](https://github.com/intuit/karate/wiki/ZIP-Release) in `karate/karate-netty/target/karate-<version>.zip`
 
-## Gradle
+### Gradle
 To develop Karate you need to use Maven. If you are trying to build the `karate-demo` project and run into issues, please [read this](https://github.com/intuit/karate/issues/463#issuecomment-406348465).
 
 ## Docker
