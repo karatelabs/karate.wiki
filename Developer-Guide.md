@@ -31,6 +31,8 @@ To develop Karate you need to use Maven. If you are trying to build the `karate-
 ## Docker
 The "foolproof" way to build Karate using OpenJDK 12 and Docker goes like this. The best part is you *only* need Docker to be installed !
 
+Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "cache" (which saves time), but you can omit it if needed for a true "from scratch" experience.
+
 ```
 docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-12 mvn clean install -P pre-release
 ```
