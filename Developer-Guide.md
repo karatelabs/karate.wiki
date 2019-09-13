@@ -27,3 +27,16 @@
 
 ## Gradle
 To develop Karate you need to use Maven. If you are trying to build the `karate-demo` project and run into issues, please [read this](https://github.com/intuit/karate/issues/463#issuecomment-406348465).
+
+## Docker
+The "foolproof" way to build Karate using OpenJDK 12 and Docker goes like this. The best part is you *only* need Docker to be installed !
+
+```
+docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-12 mvn clean install -P pre-release
+```
+
+And to build the stand-alone JAR:
+
+```
+docker run -it --rm -v "$(pwd)":/src -w /src/karate-netty -v "$HOME/.m2":/root/.m2 maven:3-jdk-12 mvn install -P fatjar
+```
