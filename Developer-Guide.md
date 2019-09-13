@@ -4,14 +4,15 @@
 * [Eclipse](http://www.eclipse.org/downloads/) or a Java IDE that supports Maven
 * [Maven](http://maven.apache.org/) - optional, but recommended - especially to build the JAR-s / binaries
 
-If you just want to build the binaries and are having trouble installing (or want to avoid) the Oracle JDK, see [Docker](#docker).
-
 ### Git Clone:
 ```
 git clone https://github.com/intuit/karate.git
 ```
 
 ### Build
+
+If you just want to build the binaries and are having trouble installing (or want to avoid) the Oracle JDK, see [Docker](#docker).
+
 * change to the `karate` folder created when you cloned the project from GitHub
 * make sure you switch to the right branch. most likely you want to do this:
   * `git checkout develop`
