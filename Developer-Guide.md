@@ -43,4 +43,4 @@ And to build the stand-alone JAR:
 docker run -it --rm -v "$(pwd)":/src -w /src/karate-netty -v "$HOME/.m2":/root/.m2 maven:3-jdk-12 mvn install -P fatjar
 ```
 
-Like mentioned above, if unit-tests fail (they ideally should not, and if you see some do, please help use fix it !) you can add a `-DskipTests` to the above commands.
+Like mentioned above, if unit-tests fail (they ideally should not, and if you see some that do, please help us fix it !) you can add a `-DskipTests` to the above commands.
