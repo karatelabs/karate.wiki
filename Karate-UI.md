@@ -1,4 +1,6 @@
 # Introduction
+> The Karate UI will be deprecated in future releases. Use the [VS Code Debug Support](https://github.com/intuit/karate/wiki/IDE-Support#vs-code-karate-plugin) instead.
+
 The "Karate UI" is very useful to step-through and debug tests, even when `call`-ed features are involved.
 
 You can easily get this as a stand-alone binary / executable JAR
