@@ -22,13 +22,13 @@ Refer to this video for clear instructions, skip to 3:45 if needed: [Getting Sta
 You can choose to install just syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber). But for the best experience, read on below.
 
 ### VS Code Karate Plugin
-The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota even supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) - [see video](https://twitter.com/KarateDSL/status/1149828960101924864).
+The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota even supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) ([see video](https://twitter.com/KarateDSL/status/1149828960101924864)).
 
 The best part about this plugin is a "native" step-through and debug experience ([see video](https://twitter.com/KarateDSL/status/1167533484560142336)). You can even step *back* during a session, re-play steps and *even* edit and hot-reload code at the same time ! 
 
 To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest the following extensions. To configure, go to the `View Menu` -> `Extensions`.
+* [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) (required for debug support to work)
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
-* [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
 
 # Other Useful Links
 For Eclipse, you can refer to this [nice blog post and video](https://www.joecolantonio.com/2017/03/23/rest-test-tool-karate-api-testing/) by Joe Colantonio which provides step by step instructions on how to get started using Eclipse (without having to run the "[quickstart](https://github.com/intuit/karate#quickstart)" command). Use the latest available version of Karate, and also make sure you install the [Cucumber-Eclipse plugin](https://cucumber.io/cucumber-eclipse/) !
