@@ -24,6 +24,8 @@ You can choose to install just syntax support such as [this one](https://marketp
 ### VS Code Karate Plugin
 The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota even supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) - [see video](https://twitter.com/KarateDSL/status/1149828960101924864).
 
+The best part about this plugin is a "native" step-through and debug experience ([see video](https://twitter.com/KarateDSL/status/1167533484560142336)). You can even step *back* during a session, re-play steps and *even* edit and hot-reload code at the same time ! 
+
 To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest the following extensions. To configure, go to the `View Menu` -> `Extensions`.
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 * [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
