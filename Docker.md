@@ -17,3 +17,9 @@ You can use the [`karate-example`](https://github.com/intuit/karate/tree/develop
   * `docker exec -it -w /src karate bash`
   * now you are within the container and you can run *normal* maven commands !
   * `mvn clean test -DargLine='-Dkarate.env=docker' -Dtest=WebRunner`
+
+## Remotely Debugging Chrome
+* along with `-p 5900:5900`, add `-p 9222:9222 -e KARATE_SOCAT_START=true` to the first docker command that starts the container with Chrome in it
+* open Chrome on your host machine and navigate to [`http://localhost:9222`](http://localhost:9222)
+* you should see `Inspectable Pages`, click on the first one
+* TA DA ! you can now seeing a mirrored view of the Chrome running inside Docker. The great thing is that you can use the whole set of developer tools on your host machine, instead of struggling with the limited capabilities of a VNC remote connection.
