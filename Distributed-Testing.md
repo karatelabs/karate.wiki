@@ -24,6 +24,14 @@ Here is how it works.
 ## Example Jenkins pipeline
 ![](https://pbs.twimg.com/media/EEwpHjSUwAA6VGR?format=jpg&name=large)
 
+The following Jenkins config uses a *very* simple `Dockerfile` which can be avoided if you know your way around Docker and Jenkins. Here we are using the [Jenkins-Kubernetes plugin](https://github.com/jenkinsci/kubernetes-plugin). You just need a container in which you can run docker containers.
+
+```docker
+FROM ptrthomas/karate-chrome
+
+COPY . /src
+```
+
 ### Jenkins Config
 ```jenkins
 node {
