@@ -21,8 +21,10 @@ Here is how it works.
     * upload results to server
   * execute shutdown commands (which will stop the Java process and kill the Docker container)
 
+Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help. And yes, a way to execute [Karate-Gatling](https://github.com/intuit/karate/tree/master/karate-gatling) tests in parallel should be eminently possible.
+
 ## Karate Example
-You can use this project as a reference and run this locally (with or without Docker) to get a feel of the whol thing and what to expect [`karate-example`](https://github.com/intuit/karate/tree/develop/karate-example).
+You can use this project as a reference and run this locally (with or without Docker) to get a feel of the whole thing and what to expect [`karate-example`](https://github.com/intuit/karate/tree/develop/karate-example).
 
 ## Example Jenkins pipeline
 ![](https://pbs.twimg.com/media/EEwpHjSUwAA6VGR?format=jpg&name=large)
