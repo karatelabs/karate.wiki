@@ -24,6 +24,10 @@ Here is how it works.
 ## Example Jenkins pipeline
 ![](https://pbs.twimg.com/media/EEwpHjSUwAA6VGR?format=jpg&name=large)
 
+## Example Jenkins config
+
+![](https://pbs.twimg.com/media/EEwpHjPU4AArz2j?format=jpg&name=4096x4096)
+
 The following Jenkins config uses a *very* simple `Dockerfile` which can be avoided if you know your way around Docker and Jenkins. Here we are using the [Jenkins-Kubernetes plugin](https://github.com/jenkinsci/kubernetes-plugin). You just need an environment in which you can run docker commands and you should be all set !
 
 ```docker
@@ -98,4 +102,34 @@ pipeline {
     }    
 }
 
+```
+
+And here is the code for the `JenkinsJobRunner`
+
+```java
+package web;
+
+import com.intuit.karate.Results;
+import com.intuit.karate.Runner;
+import com.intuit.karate.job.MavenChromeJobConfig;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
+
+/**
+ *
+ * @author pthomas3
+ */
+public class JenkinsJobRunner {
+
+    @Test
+    void testAll() {
+        MavenChromeJobConfig config = new MavenChromeJobConfig(-1, "karate", 9080);
+        System.setProperty("karate.env", "jobserver");
+        Results results = Runner.path("classpath:web").tags("~@ignore")
+                .timeoutMinutes(5).startServerAndWait(config);
+        AllTest.generateReport(results.getReportDir());
+        assertEquals(0, results.getFailCount(), results.getErrorMessages());
+    }
+
+}
 ```
