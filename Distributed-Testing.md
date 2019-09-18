@@ -21,6 +21,9 @@ Here is how it works.
     * upload results to server
   * execute shutdown commands (which will stop the Java process and kill the Docker container)
 
+## Karate Example
+You can use this project as a reference and run this locally (with or without Docker) to get a feel of the whol thing and what to expect [`karate-example`](https://github.com/intuit/karate/tree/develop/karate-example).
+
 ## Example Jenkins pipeline
 ![](https://pbs.twimg.com/media/EEwpHjSUwAA6VGR?format=jpg&name=large)
 
