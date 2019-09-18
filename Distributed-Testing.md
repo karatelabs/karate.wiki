@@ -122,10 +122,6 @@ import com.intuit.karate.job.MavenChromeJobConfig;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
-/**
- *
- * @author pthomas3
- */
 public class JenkinsJobRunner {
 
     @Test
