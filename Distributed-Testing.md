@@ -35,6 +35,8 @@ You can use this project as a reference and run this locally (with or without Do
 
 The following Jenkins config uses a *very* simple `Dockerfile` which can be avoided if you know your way around Docker and Jenkins. Here we are using the [Jenkins-Kubernetes plugin](https://github.com/jenkinsci/kubernetes-plugin). You just need an environment in which you can run docker commands and you should be all set !
 
+Here the Git "clone" step is omitted, but all the steps here assume that we are in the root folder of your maven project.
+
 ```docker
 FROM ptrthomas/karate-chrome
 
