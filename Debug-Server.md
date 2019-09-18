@@ -75,3 +75,5 @@ What this means is you can debug parallel-execution if you want - which may be u
             "karateCli": "java -jar karate.jar -d"
         }
 ```
+
+If you run into problems with VS Code starting the debug server, you can fall back to the last resort - of starting the debug server manually. The nice thing about VS Code is that it supports an extra `"debugServer": 4711` property in the above launch-config snippet. And if present, VS Code will completely bypass the plugin when you hit the debug "play" button and will connect to the Karate server *directly*.
