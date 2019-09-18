@@ -1,5 +1,7 @@
 With the [`karate-chrome`](https://hub.docker.com/r/ptrthomas/karate-chrome) Docker image, you can run a Web-UI automation test in 3 steps, with only Docker installed. Yes, you don't need a browser or Java or Maven. You can even view the test in real-time and get a video recording.
 
+And yes, this means you can finally run browser-automation in the background and do your work - without worrying about getting in the way of browser "focus" or keyboard / mouse-events.
+
 See a demo video here: https://twitter.com/KarateDSL/status/1174408469673234432
 
 You can use the [`karate-example`](https://github.com/intuit/karate/tree/develop/karate-example) project, here are the steps.
