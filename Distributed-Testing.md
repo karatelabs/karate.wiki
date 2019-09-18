@@ -18,7 +18,7 @@ Here is how it works.
   * while the server does not respond with `stop`
     * ask for `next` job chunk
     * execute commands as instructed by server
-    * upload results to server
+    * zip and upload results to the server
   * execute shutdown commands (which will stop the Java process and kill the Docker container)
 
 Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help. And yes, a way to execute [Karate-Gatling](https://github.com/intuit/karate/tree/master/karate-gatling) tests in parallel should be eminently possible.
