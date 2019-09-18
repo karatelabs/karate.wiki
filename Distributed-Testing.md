@@ -11,6 +11,7 @@ Here is how it works.
 * the design is such that no continuous communication is needed with the remote executors, see life-cycle below
 * we provide a convenience implementation called [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) and [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) - these will fire `docker` commands to the local shell by default
 * but you can override the `JobConfig.startExecutors()` method to do anything you want, for example we can do Kubernetes deployments
+  * if you set the `executorCount` in the `MavenJobConfig` to -1, Karate will assume that you are going to provision the JobExecutors and will do nothing. This is typical for CI pipelines, e.g. using Jenkins and Docker
 * the responsibilities of the [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) are very simple, the *only* input is the `KARATE_JOBURL`. If you use the Docker container, you pass this as an environment variable. This is the life-cycle
   * connect to the job-server and download a zip, extract it
   * ask job-server for `init` config, e.g. startup and shutdown commands to run
@@ -21,4 +22,4 @@ Here is how it works.
   * execute shutdown commands (which will stop the Java process and kill the Docker container)
 
 ## Example Jenkins pipeline
-/Users/pthomas3/Downloads/image (1).png
+![](https://pbs.twimg.com/media/EEwpHjSUwAA6VGR?format=jpg&name=large)
