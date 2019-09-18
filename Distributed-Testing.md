@@ -19,3 +19,6 @@ Here is how it works.
     * execute commands as instructed by server
     * upload results to server
   * execute shutdown commands (which will stop the Java process and kill the Docker container)
+
+## Example Jenkins pipeline
+/Users/pthomas3/Downloads/image (1).png
