@@ -13,7 +13,7 @@ You can use the [`karate-example`](https://github.com/intuit/karate/tree/develop
   * Change the `<karate.version>X.X.X</karate.version>` part to use the latest version.
 * `docker run --name karate --rm -p 5900:5900 --cap-add=SYS_ADMIN -v "$PWD":/src ptrthomas/karate-chrome`
 * leave the above command "hanging" in that terminal and switch to a new one, again be in the project root
-* optional step on a mac: `open vnc://localhost:5900', the password is `karate` - yes you can see the Chrome browser !
+* optional step on a mac: `open vnc://localhost:5900`, the password is `karate` - and yes you will be able to see the Chrome browser !
   * for non-mac users, you just need to use a VNC client
 * Option 1: run maven via a `docker exec` command from the host directly
   * `docker exec -it -w /src karate mvn clean test -DargLine='-Dkarate.env=docker' -Dtest=WebRunner`
@@ -27,3 +27,6 @@ You can use the [`karate-example`](https://github.com/intuit/karate/tree/develop
 * open Chrome on your host machine and navigate to [`http://localhost:9222`](http://localhost:9222)
 * you should see `Inspectable Pages`, click on the first one
 * TA DA ! you can now seeing a mirrored view of the Chrome running inside Docker. The great thing is that you can use the whole set of developer tools on your host machine, instead of struggling with the limited capabilities of a VNC remote connection.
+
+## Parallel Execution
+Want to test in parallel ? See [Distributed Testing](https://github.com/intuit/karate/wiki/Distributed-Testing).
