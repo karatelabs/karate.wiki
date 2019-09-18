@@ -33,7 +33,7 @@ You can use this project as a reference and run this locally (with or without Do
 
 ![](https://pbs.twimg.com/media/EEwpHjPU4AArz2j?format=jpg&name=4096x4096)
 
-The following Jenkins config uses a *very* simple `Dockerfile` which can be avoided if you know your way around Docker and Jenkins. Here we are using the [Jenkins-Kubernetes plugin](https://github.com/jenkinsci/kubernetes-plugin). You just need an environment in which you can run docker commands and you should be all set !
+The following Jenkins config uses a *very* simple `Dockerfile` which can be avoided if you know your way around Docker and Jenkins. Here we are using the [Jenkins-Kubernetes plugin](https://github.com/jenkinsci/kubernetes-plugin) with a [docker container available](https://github.com/jenkinsci/kubernetes-plugin/blob/master/examples/dood.groovy). But you just need an environment in which you can run docker commands and you should be all set ! So just Jenkins should work if you have Docker support. Do let us know how we can improve these instructions.
 
 Here the Git "clone" step is omitted, but all the steps here assume that we are in the root folder of your maven project.
 
