@@ -37,14 +37,14 @@ The following Jenkins config uses a *very* simple `Dockerfile` which can be avoi
 
 Here the Git "clone" step is omitted, but all the steps here assume that we are in the root folder of your maven project.
 
-```docker
+```dockerfile
 FROM ptrthomas/karate-chrome
 
 COPY . /src
 ```
 
 ### Jenkins Config
-```jenkins
+```groovy
 node {
     karateWorker = "docker run -d --network=karate --rm --cap-add=SYS_ADMIN -e KARATE_JOBURL=http://karate:9080 karate"
 }
