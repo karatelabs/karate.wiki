@@ -18,7 +18,7 @@ You can use the [`karate-example`](https://github.com/intuit/karate/tree/develop
   * now you are within the container and you can run *normal* maven commands !
   * `mvn clean test -DargLine='-Dkarate.env=docker' -Dtest=WebRunner`
 
-## Remotely Debugging Chrome
+## Chrome Remote Debug
 * along with `-p 5900:5900`, add `-p 9222:9222 -e KARATE_SOCAT_START=true` to the first docker command that starts the container with Chrome in it
 * open Chrome on your host machine and navigate to [`http://localhost:9222`](http://localhost:9222)
 * you should see `Inspectable Pages`, click on the first one
