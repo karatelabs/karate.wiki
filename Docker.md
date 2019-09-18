@@ -12,7 +12,7 @@ You can use the [`karate-example`](https://github.com/intuit/karate/tree/develop
 * in a terminal, change to the root of the `karate-example` project
   * Change the `<karate.version>X.X.X</karate.version>` part to use the latest version.
 * `docker run --name karate --rm -p 5900:5900 --cap-add=SYS_ADMIN -v "$PWD":/src ptrthomas/karate-chrome`
-* leave the above command "hanging" in that terminal and switch to a new one, again be in the project root
+* leave the above command "hanging" in that terminal and switch to a new one, again be in the project root. stopping is simple, just do `CTRL+C` or kill the terminal / process
 * optional step on a mac: `open vnc://localhost:5900`, the password is `karate` - and yes you will be able to see the Chrome browser !
   * for non-mac users, you just need to use a VNC client
 * Option 1: run maven via a `docker exec` command from the host directly
