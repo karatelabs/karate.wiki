@@ -11,7 +11,7 @@ git clone https://github.com/intuit/karate.git
 
 ### Build
 
-If you just want to build the binaries and are having trouble installing (or want to avoid) the Oracle JDK, see [Docker](#docker).
+If you just want to build the binaries to test locally, and you have trouble installing (or you just want to avoid) the Oracle JDK, see [Docker](#docker).
 
 * change to the `karate` folder created when you cloned the project from GitHub
 * make sure you switch to the right branch. most likely you want to do this:
@@ -19,8 +19,8 @@ If you just want to build the binaries and are having trouble installing (or wan
 * to build the maven artifacts locally:
   * `mvn clean install -P pre-release`
     * unit tests should never fail and if they do, please do consider debugging and letting us know the fix. but if you get stuck, you can add a `-DskipTests` at the end of the above command to proceed
-  * this will locally "install" the `karate-apache`, `karate-junit4` and other Maven output artifacts, and you can refer to them in a Java project
-  * just make sure you update the version in the `pom.xml` (or `build.gradle`) as appropriate
+  * this will locally "install" the `karate-apache`, `karate-junit5` and other Maven output artifacts, and then you can refer to them in a Java project
+  * just make sure you update the version of the Karate dependencies (typically `karate-apache` and `karate-junit5`) in the `pom.xml` (or `build.gradle`) that you are testing to match what was just "built"
 * if the `karate-ui` maven module [does not compile](https://github.com/intuit/karate/issues/826#issuecomment-511075405), it could be because you are not using an Oracle JDK, so you can comment it out from the `pom.xml` in the "root" folder like this:
   * `<!-- <module>karate-ui</module > -->`
 
@@ -36,7 +36,7 @@ To develop Karate you need to use Maven. If you are trying to build the `karate-
 ## Docker
 The "foolproof" way to build Karate using OpenJDK 12 and Docker goes like this. The best part is you *only* need Docker to be installed !
 
-Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "cache" (which saves time), but you can omit it if needed for a true "from scratch" experience.
+Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "cache" (which saves time), but you can omit it if needed for a true "from scratch" experience. But you most likely should use it, because it makes sure the Java libraries (JAR files) are "installed" locally so that you can refer to them in your maven `pom.xml`.
 
 ```
 docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-12 mvn clean install -P pre-release
