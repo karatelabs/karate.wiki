@@ -1,6 +1,6 @@
 ### Prerequisites:
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-* [Oracle Java / JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Oracle Java / JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (see [Docker](#docker) for alternative)
 * [Eclipse](http://www.eclipse.org/downloads/) or a Java IDE that supports Maven
 * [Maven](http://maven.apache.org/) - optional, but recommended - especially to build the JAR-s / binaries
 
