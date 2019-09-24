@@ -1,6 +1,6 @@
 Karate has first-class debug support based on the [Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol/) (DAP) standard. As of now the [Karate Visual Studio Code Extension](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) (created by [Kirk Slota](https://twitter.com/kirk_slota)) has support for debugging Karate, but we expect support in other IDE-s to be a matter of time.
 
-The Karate Extension takes care of starting a debug session automatically and passing the details of feature files and break-points to the debug server. See [video](https://twitter.com/KarateDSL/status/1167533484560142336).
+The Karate Extension takes care of starting a debug session automatically and passing the details of feature files and break-points to the debug server. See [video](https://twitter.com/KarateDSL/status/1167533484560142336) - and there is more information [on the wiki](https://github.com/intuit/karate/wiki/IDE-Support#vs-code-karate-plugin).
 
 The information below is for those who may want to start a debug-server manually and then you can point Visual Studio Code to it by using the following property in your [launch configuration](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) - once you have debug support for Karate `*.feature` files installed.
 
