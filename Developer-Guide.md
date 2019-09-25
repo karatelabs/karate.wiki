@@ -1,6 +1,6 @@
 ### Prerequisites:
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-* [Oracle Java / JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (see [Docker](#docker) for alternative)
+* [JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Eclipse](http://www.eclipse.org/downloads/) or any Java IDE that supports Maven
   * for example in [IntelliJ](https://www.jetbrains.com/idea/download) and [NetBeans](http://netbeans.apache.org), you can directly open a directory with a `pom.xml` file in it as a "project", and things will *just work*
 * [Maven](http://maven.apache.org/) - optional, but recommended - especially to build the JAR-s / binaries
@@ -12,7 +12,7 @@ git clone https://github.com/intuit/karate.git
 
 ### Build
 
-If you just want to build the binaries to test locally, and you have trouble installing (or you just want to avoid the Oracle JDK), see [Docker](#docker).
+If you just want to build the binaries to test locally, and you have trouble installing (or want to avoid installing) Java and Maven, see [Docker](#docker).
 
 * change to the `karate` folder created when you cloned the project from GitHub
 * make sure you switch to the right branch. most likely you want to do this:
@@ -35,18 +35,18 @@ If you just want to build the binaries to test locally, and you have trouble ins
 To develop Karate you need to use Maven. If you are trying to build the `karate-demo` project and run into issues, please [read this](https://github.com/intuit/karate/issues/463#issuecomment-406348465).
 
 ## Docker
-The "foolproof" way to build Karate using OpenJDK 12 and Docker goes like this. The best part is you *only* need Docker to be installed !
+The "foolproof" way to build Karate using OpenJDK 8 and Docker goes like this. The best part is you *only* need Docker to be installed !
 
 Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "cache" (which saves time), but you can omit it if needed for a true "from scratch" experience. But you most likely should use it, because it makes sure the Java libraries (JAR files) are "installed" locally so that you can refer to them in your maven `pom.xml`.
 
 ```
-docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-12 mvn clean install -P pre-release
+docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-8 mvn clean install -P pre-release
 ```
 
 And to build the stand-alone JAR:
 
 ```
-docker run -it --rm -v "$(pwd)":/src -w /src/karate-netty -v "$HOME/.m2":/root/.m2 maven:3-jdk-12 mvn install -P fatjar
+docker run -it --rm -v "$(pwd)":/src -w /src/karate-netty -v "$HOME/.m2":/root/.m2 maven:3-jdk-8 mvn install -P fatjar
 ```
 
-Like mentioned above, if unit-tests fail (they ideally should not, and if you see some that do, please help us fix it !) you can add a `-DskipTests` to the above commands.
+Like mentioned above, if unit-tests fail (they ideally should not, and if you see some that do, please help us fix it !) you can add a `-DskipTests` to the above commands. This command has been tested to work even up to `jdk-12`.
