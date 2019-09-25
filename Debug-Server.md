@@ -70,14 +70,14 @@ The good thing about both [CLI Options](#karate-cli) is that both support the sa
 * feature-file or path (directory) as the last parameter
 * you can append a line-number (e.g: `:30`) to the feature-file above if you want to only execute that `Scenario` (or `Scenario Outline` row in an `Examples` table.
 
-What this means is you can debug parallel-execution if you want - which may be useful to troubleshoot problems in large test-suites. VS Code plugin users can create an additional launch configuration and instead of where you see `${file}` you can add the details of the tags, threads and feature / paths to execute as the `feature` property.
+What this means is you can debug parallel-execution if you want - which may be useful to troubleshoot problems in large test-suites. VS Code plugin users can create an additional launch configuration and instead of using the `feature` key, add a new one called `karateOptions` - where you can add the details of the tags, threads and feature / paths to execute as the `feature` property.
 
 ```json
         {
             "type": "karate",
             "name": "Karate (debug)",
             "request": "launch",
-            "feature": "-t ~@ignore -T 5 classpath:demo/cats",
+            "karateOptions": "-t ~@ignore -T 5 classpath:demo/cats",
             "karateCli": "java -jar karate.jar -d"
         }
 ```
