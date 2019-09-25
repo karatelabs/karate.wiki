@@ -4,7 +4,7 @@ Karate can be used as a [stand-alone executable](https://github.com/intuit/karat
 
 The ZIP release is even more convenient because it comes with some sample test-scripts, mocks and even web-UI automation scripts out of the box, ideal for demo-ing Karate to others or just getting started quickly.
 
-And you have [Visual Studio Code](#ide-support) as an IDE option.
+And you have [Visual Studio Code](#ide-support) as an IDE option which even has full-fledged debug support !
 
 ## Pre-Requisites
 The only pre-requisite is that Java (just the [Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and not the full-fledged JDK) should be installed and in your system [PATH](https://www.java.com/en/download/help/path.xml). It is quite likely that you already have this in place.
@@ -80,5 +80,7 @@ You can also get more insights about this demo here: [The World's Smallest Micro
 
 # IDE Support
 The [Karate plugin for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota gives you syntax coloring and a way to run tests from within the IDE. Here is a [video of what to expect](https://twitter.com/KarateDSL/status/1163492999906484224).
+
+And you can debug tests ! See [this video](https://twitter.com/KarateDSL/status/1167533484560142336).
 
 For more details see the wiki on [IDE Support](https://github.com/intuit/karate/wiki/IDE-Support#visual-studio-code).
