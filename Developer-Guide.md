@@ -22,8 +22,6 @@ If you just want to build the binaries to test locally, and you have trouble ins
     * unit tests should never fail and if they do, please do consider debugging and letting us know the fix. but if you get stuck, you can add a `-DskipTests` at the end of the above command to proceed
   * this will locally "install" the `karate-apache`, `karate-junit5` and other Maven output artifacts, and then you can refer to them in a Java project
   * just make sure you update the version of the Karate dependencies (typically `karate-apache` and `karate-junit5`) in the `pom.xml` (or `build.gradle`) that you are testing to match what was just "built"
-* if the `karate-ui` maven module [does not compile](https://github.com/intuit/karate/issues/826#issuecomment-511075405), it could be because you are not using an Oracle JDK, so you can comment it out from the `pom.xml` in the "root" folder like this:
-  * `<!-- <module>karate-ui</module > -->`
 
 ### Build Standalone JAR and ZIP
 * After you ran the above command, change to the `karate/karate-netty` folder
