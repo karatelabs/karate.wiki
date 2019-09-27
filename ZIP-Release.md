@@ -33,7 +33,17 @@ Here is a [video of what to expect](https://twitter.com/KarateDSL/status/1163296
 Just extract the ZIP to any directory.
 
 ## Running
-You can run commands from the terminal or console after changing to the root of the folder created when you extracted the ZIP file. Also see [IDE Support](#IDE-Support).
+You can run commands from the terminal or console after changing to the root of the folder created when you extracted the ZIP file. Also see [IDE Support](#IDE-Support). To see a list of all possible commands (`--help`), do:
+
+Mac users:
+```
+./karate -h
+```
+
+Windows users:
+```
+karate -h
+```
 
 ### Web Automation
 To run the web-browser automation demo, [Google Chrome](https://www.google.com/chrome/) should be installed. Karate should be able to use it if it is in the default install location for your OS.
@@ -48,7 +58,7 @@ Windows users:
 karate src/demo/web/google.feature
 ```
 
-Try appending `-u` to the above command and see what happens. To change browsers or write more tests, please refer to the [documentation](https://github.com/intuit/karate/tree/develop/karate-core). 
+To change browsers or write more tests, please refer to the [documentation](https://github.com/intuit/karate/tree/develop/karate-core). 
 
 ### API Testing
 Note how you can give a path and Karate will find all `*.feature` files within it. You may have to use [tags](https://github.com/intuit/karate/tree/master/karate-netty#tags) to "exclude" files as shown below:
