@@ -6,7 +6,7 @@ Here is how it works.
 
 * a [Docker container](https://hub.docker.com/r/ptrthomas/karate-chrome) based on JDK8 and Maven to which the Karate "fatjar" and also the Chrome browser has been added (non-headless mode).
 * a [`JobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobConfig.java) interface which you need to implement (but we have some ready-made ones)
-* you start a test using the [`Runner`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/Runner.java) - but instead of calling `parallel(threads)` you call a method `startServerAndWait(config)`, here is an [example](https://github.com/intuit/karate/blob/develop/karate-example/src/test/java/jobtest/web/WebDockerJobRunner.java).
+* you start a test using the [`Runner`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/Runner.java) - but instead of calling `parallel(threads)` you call a method `startServerAndWait(config)`, here is an [example](https://github.com/intuit/karate/blob/develop/examples/jobserver/src/test/java/jobtest/web/WebDockerJobRunner.java).
 * what this does is start an HTTP job-server that will wait for remote "executors" to connect and ask for "job chunks". The unit of work is a Karate `Scenario`. When all `Scenario`-s are done, the job-server will aggregate the report.
 * the design is such that no continuous communication is needed with the remote executors, see life-cycle below
 * we provide a convenience implementation called [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) and [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) - these will fire `docker` commands to the local shell by default
@@ -24,7 +24,7 @@ Here is how it works.
 Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help. And yes, a way to execute [Karate-Gatling](https://github.com/intuit/karate/tree/master/karate-gatling) tests in parallel should be eminently possible.
 
 ## Karate Example
-You can use this project as a reference and run this locally (with or without Docker) to get a feel of the whole thing and what to expect [`karate-example`](https://github.com/intuit/karate/tree/develop/karate-example).
+You can use this project as a reference and run this locally (with or without Docker) to get a feel of the whole thing and what to expect [`examples/jobserver`](https://github.com/intuit/karate/tree/develop/examples/jobserver).
 
 ## Example Jenkins pipeline
 ![](https://pbs.twimg.com/media/EEwpHjSUwAA6VGR?format=jpg&name=large)
