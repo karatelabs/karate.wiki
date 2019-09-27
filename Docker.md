@@ -9,7 +9,7 @@ You can use the [`examples/jobserver`](https://github.com/intuit/karate/tree/dev
 > right now you can use 0.9.5.RC3, advanced users can also follow the [Developer Guide](https://github.com/intuit/karate/wiki/Developer-Guide)
 
 * start docker and make sure it is running
-* in a terminal, change to the root of the `karate-example` project
+* in a terminal, change to the root of the `jobserver` project
   * In `pom.xml`, change the `<karate.version>X.X.X</karate.version>` part to use the latest version.
 * `docker run --name karate --rm -p 5900:5900 --cap-add=SYS_ADMIN -v "$PWD":/src ptrthomas/karate-chrome`
 * leave the above command "hanging" in that terminal and switch to a new one, again be in the project root. stopping is simple, just do `CTRL+C` or kill the terminal / process
