@@ -33,7 +33,7 @@ Here is a [video of what to expect](https://twitter.com/KarateDSL/status/1163296
 Just extract the ZIP to any directory.
 
 ## Running
-You can run commands from the terminal or console after changing to the root of the folder created when you extracted the ZIP file. Also see [IDE Support](#IDE-Support). To see a list of all possible commands (`--help`), do:
+You can run commands from the terminal or console after changing to the root of the folder created when you extracted the ZIP file. Also see [IDE Support](#IDE-Support). To see a list of all possible commands (`--help`) you can do this:
 
 Mac users:
 ```
@@ -44,6 +44,8 @@ Windows users:
 ```
 karate -h
 ```
+
+And you can also refer to the [detailed documentation](https://github.com/intuit/karate/tree/master/karate-netty#usage).
 
 ### Web Automation
 To run the web-browser automation demo, [Google Chrome](https://www.google.com/chrome/) should be installed. Karate should be able to use it if it is in the default install location for your OS.
