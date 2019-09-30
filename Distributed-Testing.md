@@ -138,7 +138,7 @@ public class JenkinsJobRunner {
 ```
 
 # Gatling
-> This is experimental, please test, provide feedback and contribute if you can !
+> This is experimental, please test, provide feedback and contribute if you can ! Only available in the `develop` branch, see the [Developer Guide](https://github.com/intuit/karate/wiki/Developer-Guide) if needed.
 
 The [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) should work for [`karate-gatling`](https://github.com/intuit/karate/tree/master/karate-gatling) tests. And we have a [`GatlingMavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-gatling/src/main/scala/com/intuit/karate/gatling/GatlingMavenJobConfig.java) and a [`GatlingJobServer`](https://github.com/intuit/karate/blob/develop/karate-gatling/src/main/scala/com/intuit/karate/gatling/GatlingJobServer.java) - which is quite simple, it just takes the `karate-gatling` project (which invoked it) and multiplies it by the number of "executors" that call-back. When each executor completes, the contents of the `target/gatling` folder (which contains `simulation.log`) are uploaded. The "server" takes care of renaming the Gatling `simulation.log` files to be unique and then invokes the Gatling routine to generate the aggregated report.
 
