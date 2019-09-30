@@ -149,6 +149,7 @@ Date | Info
 2019-08-12 | [Kick off Web services testing with Karate](https://medium.com/@snironr/kick-off-web-services-testing-with-karate-a62834c91dea) <br/>blog post by [Niron Rasanjana](https://twitter.com/the_niron)
 2019-08-13 | [How to Earn a Black Belt in GraphQL Testing](https://medium.com/expedia-group-tech/how-to-earn-a-black-belt-in-graphql-testing-bd0beb6365a7) <br/>blog post by [Luca Pelosi](https://twitter.com/LucaPelosi) of [Expedia](https://twitter.com/ExpediaGroupEng)
 2019-09-07 | [Perform Database validations in Karate](https://medium.com/@snironr/perform-database-validations-in-karate-522d458aa313) <br/>blog post by [Niron Rasanjana](https://twitter.com/the_niron)
+2019-09-07 | [API Test Automation with Karate Framework - Tutorial 1](https://www.linkedin.com/pulse/api-test-automation-karate-framework-tutorial-1-sithira-pathirana/) <br/>by [Sithira Pathirana](https://www.linkedin.com/in/sithira-pathirana-4aa3b7a3/)
 2019-09-09 | [Karate ile BDD vari Rest API Testi](https://medium.com/@emirhangul/karate-ile-bdd-vari-rest-api-testi-b7c5651883d4) <br/>blog post in Turkish by [Emirhan Gül](https://www.linkedin.com/in/emirhangl0101/)
 2019-09-15 | [Karate integration with Jenkins](https://medium.com/@snironr/karate-integration-with-jenkins-672bbef741b9) <br/>blog post by [Niron Rasanjana](https://twitter.com/the_niron)
 2019-09-17 | [Functional Test Automation of API's](https://www.meetup.com/meetup-group-axIBaiFI/events/264678612) <br/>meetup in Canberra, Australia
