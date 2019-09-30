@@ -21,7 +21,7 @@ Here is how it works.
     * zip and upload results to the server
   * execute shutdown commands (which will stop the Java process and kill the Docker container)
 
-Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help. And yes, a way to execute [Karate-Gatling](https://github.com/intuit/karate/tree/master/karate-gatling) tests in parallel should be eminently possible.
+Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help. And yes, a way to execute [`karate-gatling`](#gatling) tests in parallel should be eminently possible.
 
 ## Karate Example
 You can use this project as a reference and run this locally (with or without Docker) to get a feel of the whole thing and what to expect [`examples/jobserver`](https://github.com/intuit/karate/tree/develop/examples/jobserver).
@@ -136,3 +136,11 @@ public class JenkinsJobRunner {
 
 }
 ```
+
+# Gatling
+> This is experimental, please test, provide feedback and contribute if you can !
+The [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) should work for [`karate-gatling`](https://github.com/intuit/karate/tree/master/karate-gatling) tests. And we have a [`GatlingMavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-gatling/src/main/scala/com/intuit/karate/gatling/GatlingMavenJobConfig.java) and a [`GatlingJobServer`](https://github.com/intuit/karate/blob/develop/karate-gatling/src/main/scala/com/intuit/karate/gatling/GatlingJobServer.java) this is quite simple, it takes a `karate-gatling` project and multiplies it by the number of "executors" that call-back. When each executor completes, the contents of the `target/gatling` folder (which contains `simulation.log`) are uploaded. The "server" takes care of renaming the Gatling `simulation.log` files to be unique and then invokes the Gatling routine to generate the aggregated report.
+
+Here is an example that uses Docker on the same local node (on a Mac) [`GatlingDockerJobRunner`](https://github.com/intuit/karate/blob/develop/examples/gatling/src/test/java/jobtest/GatlingDockerJobRunner.java)
+
+You should be able to use the same approach to "scale-out" across multiple hardware nodes.Just start multiple `JobExecutor`-s once the server `jobUrl` is known. The example above is for Maven, but you should be able to figure out an approach for Gradle if needed.
