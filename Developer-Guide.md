@@ -49,3 +49,12 @@ docker run -it --rm -v "$(pwd)":/src -w /src/karate-netty -v "$HOME/.m2":/root/.
 ```
 
 Like mentioned above, if unit-tests fail (they ideally should not, and if you see some that do, please help us fix it !) you can add a `-DskipTests` to the above commands. This command has been tested to work even up to `jdk-12`.
+
+## Docker Images
+The [`karate-chrome`](https://hub.docker.com/r/ptrthomas/karate-chrome) Docker container can be built locally by running the `build.sh` in the [`karate-docker/karate-chrome`](https://github.com/intuit/karate/tree/develop/karate-docker/karate-chrome) folder. Of course you need Docker installed and running.
+
+Once you build the container and if you have made changes, you can (optionally) "tag" it locally if you need to test any code or config that points to the `ptrthomas/karate-chrome` image:
+
+```
+docker tag karate-chrome ptrthomas/karate-chrome:latest
+```
