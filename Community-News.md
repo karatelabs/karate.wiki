@@ -164,6 +164,7 @@ Date | Info
 2019-10-19 | [Como testar sua API de maneira simples com Karate e metralhar a <br/>performance desses testes com Gatling](https://www.qaxperience.com) <br/>[QAX 2019 Brazil](https://www.qaxperience.com) talk by [Guilherme Rogatto](https://www.linkedin.com/in/guilherme-rogatto-970a6ab8/)
 2019-11-30 | [Karateによる開発プロセス改善の事例と、<br/>Zipkinと連携したマイクロサービスの障害点検知の仕組み](https://testautomationresearch.connpass.com/event/144768/) <br/>STAC 2019 (Japan) [talk](https://twitter.com/hageyahhoo/status/1165574306174136324) by [Isao Takahashi](https://twitter.com/ricto_H20DIT) of [LINE Corp.](https://twitter.com/LINE_DEV)
 2019-11-30 | [Karate による UI Test Automation 革命](https://testautomationresearch.connpass.com/event/144768/) <br/>STAC 2019 (Japan) [lightning talk](https://twitter.com/takanorig/status/1169224731045711872) by [Takanori Suzuki](https://twitter.com/takanorig)
+2019-12-05 | [Getting a Black Belt in Karate](https://www.eventbrite.com/e/getting-a-black-belt-in-karate-tickets-76231228657) <br/>[Java User Group Paderborn](https://twitter.com/jugpaderborn) [session](https://twitter.com/atomfrede/status/1184174339383611394) by [Peter Quiel](https://twitter.com/peter_quiel)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
