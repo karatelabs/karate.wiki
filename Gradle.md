@@ -1,4 +1,4 @@
-Here is a simple `build.gradle` for Karate and JUnit 5. Please also refer to the [main README](https://github.com/intuit/karate#gradle).
+Here is a simple `build.gradle` for Karate and JUnit 5. Please also refer to the [main README](https://github.com/intuit/karate#gradle). You can also find a standalone project within the Karate source code here [`jobserver`](https://github.com/intuit/karate/tree/develop/examples/jobserver).
 
 ```gradle
 plugins {
