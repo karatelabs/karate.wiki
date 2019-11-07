@@ -20,7 +20,7 @@ java -version
 If it responds with a version that is 1.8.0_112 or greater, you are all set !
 
 ## Downloading
-> Right now 0.9.5.RC3 is available
+> Right now 0.9.5.RC4 is available
 
 Look for the file that starts with `karate-` and has a `*.zip` extension, 
 
