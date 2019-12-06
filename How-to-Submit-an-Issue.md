@@ -17,7 +17,9 @@ In such cases, the best way to get help and solve your problem is to [file an is
 * while creating a ZIP file, make sure the `target` ( or `build`) folder is not included or empty by doing: `mvn clean` (or `gradle clean`) - or if using the stand-alone JAR, you can use the `-C` command-line option
 * and also please don't include IDE specific files such as `.project`, `.classpath`, `.settings`, `.idea`, `.vscode` etc.
 * [file an issue](https://github.com/intuit/karate/issues) and attach the ZIP file (or link to the public project)
-* provide a clear description of the issue and what the expected behavior is, and steps to replicate - e.g. the exact maven command to run
+* provide a clear description of the issue and what the expected behavior is
+* please provide the exact command to run and reproduce the problem locally - this is *very* important !
+  * e.g. `mvn clean test` or `mvn clean test -Dtest=TestRunner` 
 
 # FAQ
 ## Why should I submit a working Maven (or Gradle) project ?
