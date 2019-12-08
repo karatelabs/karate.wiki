@@ -53,6 +53,8 @@ Like mentioned above, if unit-tests fail (they ideally should not, and if you se
 ## Docker Images
 The [`karate-chrome`](https://hub.docker.com/r/ptrthomas/karate-chrome) Docker container can be built locally by running the `build.sh` in the [`karate-docker/karate-chrome`](https://github.com/intuit/karate/tree/develop/karate-docker/karate-chrome) folder. Of course you need Docker installed and running.
 
+> If you are interested, the release process is documented here and can give you some insights into the structure: [`readme.txt`](https://github.com/intuit/karate/blob/develop/karate-core/src/test/resources/readme.txt)
+
 Once you build the container and if you have made changes, you can (optionally) "tag" it locally if you need to test any code or config that points to the `ptrthomas/karate-chrome` image:
 
 ```
