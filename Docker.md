@@ -4,7 +4,7 @@ And yes, this means you can finally run browser-automation in the background and
 
 See a demo video here: https://twitter.com/KarateDSL/status/1174408469673234432
 
-For more information on the Karate Docker images and how to use / edit them, refer to the [Developer Guide](https://github.com/intuit/karate/wiki/Developer-Guide).
+For more information on the Karate Docker images and how to use / edit them, refer to the [Developer Guide](https://github.com/intuit/karate/wiki/Developer-Guide#docker-images).
 
 ## Examples
 
