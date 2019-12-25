@@ -4,6 +4,10 @@ And yes, this means you can finally run browser-automation in the background and
 
 See a demo video here: https://twitter.com/KarateDSL/status/1174408469673234432
 
+For more information on the Karate Docker images and how to use / edit them, refer to the [Developer Guide](https://github.com/intuit/karate/wiki/Developer-Guide).
+
+## Examples
+
 You can use the [`examples/jobserver`](https://github.com/intuit/karate/tree/develop/examples/jobserver) project, here are the steps.
 
 > right now you can use 0.9.5.RC5, advanced users can also follow the [Developer Guide](https://github.com/intuit/karate/wiki/Developer-Guide)
