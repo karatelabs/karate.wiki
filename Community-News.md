@@ -1,4 +1,4 @@
-[Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
+Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
 
 Date | Info
 ---- | ----
