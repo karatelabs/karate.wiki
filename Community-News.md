@@ -1,7 +1,5 @@
-# Communities
-* [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
+[Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
 
-# Articles
 Date | Info
 ---- | ----
 2020-02-08 &nbsp; | [Open Source Test Automation at Scale with Karate](https://twitter.com/AwsPune/status/1210631147266433025) <br/>[AWS Community Day Pune](http://awscommunitydaypune.tech) talk by [Peter Thomas](https://twitter.com/ptrthomas)
