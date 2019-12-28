@@ -170,6 +170,7 @@ Date | Info
 2019-12-02 | [GraphQL testing with Karate](https://www.codemotion.com/magazine/dev-hub/web-developer/graphql-testing-with-karate/) <br/>[Codemotion Magazine](https://www.codemotion.com/magazine) article by [Vito Gentile](https://twitter.com/ViGentile)
 2019-12-05 | [Getting a Black Belt in Karate](https://www.eventbrite.com/e/getting-a-black-belt-in-karate-tickets-76231228657) <br/>[Java User Group Paderborn](https://twitter.com/jugpaderborn) [session](https://twitter.com/atomfrede/status/1184174339383611394) by [Peter Quiel](https://twitter.com/peter_quiel)
 2020-01-16 | [Karate y Gatling para tus pruebas de API y Rendimiento](https://www.eventbrite.es/e/entradas-aftertest-barcelona-karate-y-gatling-para-tus-pruebas-de-api-y-rendimiento-85092186019) <br/>AfterTest / [nexoQA](https://twitter.com/expoQA) meetup Barcelona - featuring [Ignacio Degeneffe](https://twitter.com/natxotron)
+2020-02-08 | [Open Source Test Automation at Scale with Karate](https://twitter.com/AwsPune/status/1210631147266433025) <br/>[AWS Community Day Pune](http://awscommunitydaypune.tech)
 
 # Communities
 * [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
