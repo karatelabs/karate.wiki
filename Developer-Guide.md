@@ -21,6 +21,7 @@ If you just want to build the binaries to test locally, and you have trouble ins
 * to build the maven artifacts locally:
   * `mvn clean install -P pre-release`
     * unit tests should never fail and if they do, please do consider debugging and letting us know the fix. but if you get stuck, you can add a `-DskipTests` at the end of the above command to proceed
+    * the `karate-robot` module will download a lot of large JAR files by default because of the [`javacpp-presets`](https://github.com/bytedeco/javacpp-presets) dependency, you can narrow down your OS by [following these instructions](https://github.com/bytedeco/javacpp-presets/wiki/Reducing-the-Number-of-Dependencies)
   * this will locally "install" the `karate-apache`, `karate-junit5` and other Maven output artifacts, and then you can refer to them in a Java project
   * just make sure you update the version of the Karate dependencies (typically `karate-apache` and `karate-junit5`) in the `pom.xml` (or `build.gradle`) that you are testing to match what was just "built"
 
