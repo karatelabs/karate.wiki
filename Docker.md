@@ -18,8 +18,9 @@ You can use the [`examples/jobserver`](https://github.com/intuit/karate/tree/dev
 * `docker run --name karate --rm -p 5900:5900 --cap-add=SYS_ADMIN -v "$PWD":/src ptrthomas/karate-chrome`
 * leave the above command "hanging" in that terminal and switch to a new one, again be in the project root. stopping is simple, just do `CTRL+C` or kill the terminal / process
 * optional step on a mac: `open vnc://localhost:5900`, the password is `karate` - and yes you will be able to see the Chrome browser !
+  * for mac users using the built-in VNC viewer, setting (from the menu) `View --> Full Quality` instead of `Adaptive Quality` gives better results if you want to interact with the display
   * for non-mac users, you just need to use a VNC client
-  * to improve performance, you can add a `--shm-size=512m` to the docker options
+  * to improve performance, you can try adding a `--shm-size=512m` or `--shm-size=1g` to the docker options, also [read this for more](https://github.com/puppeteer/puppeteer/blob/master/docs/troubleshooting.md#tips)
 * Option 1: run maven via a `docker exec` command from the host directly
   * `docker exec -it -w /src karate mvn clean test -DargLine='-Dkarate.env=docker' -Dtest=WebRunner`
 * Option 2: enter the running docker container via a `bash` shell, *remain there* and run tests. This is great because you can keep editing the files (on your real host) and re-run tests without re-starting the docker container running the browser !
