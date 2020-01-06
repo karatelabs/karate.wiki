@@ -61,3 +61,5 @@ Once you build the container and if you have made changes, you can (optionally) 
 ```
 docker tag karate-chrome ptrthomas/karate-chrome:latest
 ```
+
+Refer to the [Docker wiki](https://github.com/intuit/karate/wiki/Docker) for more.
