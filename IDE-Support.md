@@ -22,7 +22,7 @@ Refer to this video for clear instructions, skip to 3:45 if needed: [Getting Sta
 You can choose to install just syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber). But for the best experience, read on below.
 
 ### VS Code Karate Plugin
-The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota even supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) ([see video](https://twitter.com/KarateDSL/status/1149828960101924864)).
+The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) ([see video](https://twitter.com/KarateDSL/status/1149828960101924864)). It also works with standard Maven (or Gradle projects with some tweaks).
 
 The best part about this plugin is a "native" step-through and debug experience ([see video](https://twitter.com/KarateDSL/status/1167533484560142336)). You can even step *back* during a session, re-play steps and *even* edit and hot-reload code at the same time ! 
 
