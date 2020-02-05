@@ -4,6 +4,7 @@ Date | Info
 ---- | ----
 2020-02-09 | [API testing with Karate DSL](https://www.linkedin.com/posts/gauravmahajan212_qualityassurance-automationtesting-apitesting-activity-6620977980783058944-ZUi8) <br/>Contentserv QA Symposium 2020 talk by [Peter Thomas](https://twitter.com/ptrthomas) 
 2020-02-08 | [Open Source Test Automation at Scale with Karate](https://twitter.com/AwsPune/status/1210631147266433025) <br/>[AWS Community Day Pune](http://awscommunitydaypune.tech) talk by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-02-04 | [Automated API testing with Karate](https://dev.to/dwwhalen/automated-api-testing-with-karate-147f) <br/>[Dev.to](https://dev.to/) article by [Dennis Whalen](https://twitter.com/dwwhalen)
 2020-02-03 | [The best GitHub repos from January 2020](https://jaxenter.com/github-jan-2020-167706.html) <br/>article at [JAXenter.com](https://twitter.com/jaxentercom)
 2020-02-03 &nbsp; | [Test-Framework Karate: APIs automatisiert testen](https://entwickler.de/online/javascript/test-framework-karate-579924613.html) <br/>[entwickler.de](https://entwickler.de/) article by [Alexander Frommelt](https://entwickler.de/author/4v39p)
 2020-01-18 | [Spring Boot Karate Tests](https://honeacademy.com/2020/01/18/spring-boot-karate-tests-data-cleanup/) <br/>blog post by [Hone Academy](https://honeacademy.com/)
