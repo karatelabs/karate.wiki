@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-02-11 | [My GSG (Getting Started Guide) to API testing with Karate](https://twitter.com/sdaas/status/1227138205125758976) <br/>Guide and GitHub starter project by [Soumendra Daas](https://twitter.com/sdaas)
 2020-02-09 | [All about Karate Framework](https://medium.com/@codoid.qa.company/all-about-karate-framework-db7e82c93768) <br/>article at [CODOID](https://twitter.com/codoid)
 2020-02-09 | [API testing with Karate DSL](https://www.linkedin.com/posts/gauravmahajan212_qualityassurance-automationtesting-apitesting-activity-6620977980783058944-ZUi8) <br/>Contentserv QA Symposium 2020 talk by [Peter Thomas](https://twitter.com/ptrthomas) 
 2020-02-08 | [Open Source Test Automation at Scale with Karate](https://twitter.com/AwsPune/status/1210631147266433025) <br/>[AWS Community Day Pune](http://awscommunitydaypune.tech) talk by [Peter Thomas](https://twitter.com/ptrthomas)
