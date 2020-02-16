@@ -1,5 +1,3 @@
-> Until released, the latest documentation for UI automation will be at the `develop` branch here: [https://github.com/intuit/karate/tree/develop/karate-core](https://github.com/intuit/karate/tree/develop/karate-core)
-
 Karate can be used as a [stand-alone executable](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar), ideal for teams that don't want to use a Java IDE. And you get all the features such as API [test-doubles](https://github.com/intuit/karate/tree/master/karate-netty) (or mocks) and [UI automation](https://github.com/intuit/karate/tree/master/karate-core) with [parallel-execution](https://github.com/intuit/karate/tree/master/karate-netty#parallel-execution).
 
 ## No Need to Compile Code
@@ -20,12 +18,10 @@ java -version
 If it responds with a version that is 1.8.0_112 or greater, you are all set !
 
 ## Downloading
-> Right now 0.9.5.RC5 is available
-
 Look for the file that starts with `karate-` and has a `*.zip` extension, 
 
 * Option 1: Download from Bintray: [https://dl.bintray.com/ptrthomas/karate/](https://dl.bintray.com/ptrthomas/karate/)
-> (Not Available Yet) * Option 2: Look for the [latest release](https://github.com/intuit/karate/releases) on GitHub and scroll down to find the "Assets"
+* Option 2: Look for the [latest release](https://github.com/intuit/karate/releases) on GitHub and scroll down to find the "Assets"
 
 Here is a [video of what to expect](https://twitter.com/KarateDSL/status/1163296799999705095).
 
