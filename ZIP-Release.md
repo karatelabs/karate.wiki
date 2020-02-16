@@ -2,7 +2,7 @@ Karate can be used as a [stand-alone executable](https://github.com/intuit/karat
 
 ## No Need to Compile Code
 
-The ZIP release is even more convenient because it comes with some sample test-scripts, mocks and even web-UI automation scripts out of the box, ideal for demo-ing Karate to others or just getting started quickly.
+The ZIP release (version 0.9.5 onwards) is even more convenient because it comes with some sample test-scripts, mocks and even web-UI automation scripts out of the box, ideal for demo-ing Karate to others or just getting started quickly.
 
 And you have [Visual Studio Code](#ide-support) as an IDE option which even has full-fledged debug support !
 
