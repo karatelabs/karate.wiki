@@ -2,7 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
-2020-03-27 | [Functional testing with Karate](https://www.greachconf.com/talk/functional-testing-with-karate/index.html) <br/>[Greach conf 2020](https://twitter.com/greachconf) talk by [Adri C.R.](https://twitter.com/strikecr)
+2020-03-27 | [Functional testing with Karate](https://www.greachconf.com/talk/functional-testing-with-karate/index.html) <br/>[Greach conf 2020](https://twitter.com/greachconf) talk by [Adri C.R.](https://twitter.com/strikecr) in Madrid, Spain
 2020-02-11 | [My GSG (Getting Started Guide) to API testing with Karate](https://twitter.com/sdaas/status/1227138205125758976) <br/>Guide and GitHub starter project by [Soumendra Daas](https://twitter.com/sdaas)
 2020-02-09 | [All about Karate Framework](https://medium.com/@codoid.qa.company/all-about-karate-framework-db7e82c93768) <br/>article at [CODOID](https://twitter.com/codoid)
 2020-02-09 | [API testing with Karate DSL](https://www.linkedin.com/posts/gauravmahajan212_qualityassurance-automationtesting-apitesting-activity-6620977980783058944-ZUi8) <br/>Contentserv QA Symposium 2020 talk by [Peter Thomas](https://twitter.com/ptrthomas) 
