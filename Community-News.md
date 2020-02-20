@@ -3,6 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-03-27 | [Functional testing with Karate](https://www.greachconf.com/talk/functional-testing-with-karate/index.html) <br/>[Greach conf 2020](https://twitter.com/greachconf) talk by [Adri C.R.](https://twitter.com/strikecr) in Madrid, Spain
+2020-02-18 | [Test-Framework Karate erreicht Milestone Release](https://jaxenter.de/frameworks/testautomatisierung-framework-karate-milestone-release-91709) <br/>German version of the below news story by [JAXenter](https://twitter.com/jaxenter)
 2020-02-17 | [Test automation framework Karate reaches milestone release](https://jaxenter.com/karate-0-9-5-test-automation-framework-168351.html) <br/>news flash from [JAXenter.com](https://twitter.com/jaxentercom)
 2020-02-11 | [My GSG (Getting Started Guide) to API testing with Karate](https://twitter.com/sdaas/status/1227138205125758976) <br/>Guide and GitHub starter project by [Soumendra Daas](https://twitter.com/sdaas)
 2020-02-09 | [All about Karate Framework](https://medium.com/@codoid.qa.company/all-about-karate-framework-db7e82c93768) <br/>article at [CODOID](https://twitter.com/codoid)
