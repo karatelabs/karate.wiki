@@ -15,7 +15,9 @@ To test, type this in a terminal or console window:
 java -version
 ```
 
-If it responds with a version that is 1.8.0_112 or greater, you are all set !
+If it responds with a version that is 1.8.0_112 or greater (Java version 8), you are all set !
+
+> Note: Java versions 13 and above are not yet supported.
 
 ## Downloading
 Look for the file that starts with `karate-` and has a `*.zip` extension, 
