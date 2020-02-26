@@ -45,9 +45,9 @@ mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.cli.Main -Dexec.ar
 
 ### Windows
 
-If you are on Windows or run into some problems because of the command-line arguments not being parsed properly, try enclosing the `-D` sections in quotes. This may be needed especially if you are using "powershell". You can try to change the shell that VS Code uses by [changing the default terminal](https://stackoverflow.com/q/44435697/143475).
+If you are on Windows or run into some problems because of the command-line arguments not being parsed properly, try wrapping the critical command-line arguments within quotes. This may be needed especially if you are using "powershell". You can try to change the shell that VS Code uses by [changing the default terminal](https://stackoverflow.com/q/44435697/143475).
 
-For setting the [Classpath](#classpath):
+For setting the [Classpath](#classpath) (note the single-quotes):
 
 ```
 java -cp 'karate.jar;some-other.jar;.' com.intuit.karate.Main
