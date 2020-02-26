@@ -47,10 +47,19 @@ mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.cli.Main -Dexec.ar
 
 If you are on Windows or run into some problems because of the command-line arguments not being parsed properly, try enclosing the `-D` sections in quotes. This may be needed especially if you are using "powershell". You can try to change the shell that VS Code uses by [changing the default terminal](https://stackoverflow.com/q/44435697/143475).
 
+For setting the [Classpath](#classpath):
+
+```
+java -cp 'karate.jar;some-other.jar;.' com.intuit.karate.Main
+```
+
+And for [Maven](#maven):
 
 ```
 mvn test-compile exec:java '-Dexec.mainClass=com.intuit.karate.cli.Main' '-Dexec.args=-d' '-Dexec.classpathScope=test'
 ```
+
+See the comments on [this Stack Overflow answer](https://stackoverflow.com/a/60326917/143475) for more.
 
 ## Gradle
 If using [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this:
