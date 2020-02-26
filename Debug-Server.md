@@ -13,6 +13,8 @@ Karate has a Command Line Interface (CLI) by which you can perform some actions 
 
 In both versions of the CLI, the command to start a debug server is `-d` or `--debug` and a port number is optional. Besides printing the chosen port to the console, Karate will save a file called `karate-debug-port.txt` after the server is ready to receive connections - and this will be in the default build directory (typically `./target`). This file is designed for IDE-s that run in a different process to be able to start and synchronize debug sessions cleanly.
 
+> If you are on Windows and run into issues, see the [Windows](#windows) section of this page.
+
 ## Standalone JAR
 So for the standalone JAR - this will start the debug server on any free port.
 
@@ -26,11 +28,13 @@ java -jar karate.jar -d 4711
 ```
 
 ## Classpath
-For the standalone-jar, you may need finer control over the classpath, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#custom-classpath) for more. For example the below adds the "current directory" (`.`) to the root of the classpath (on linux / mac, for windows - use `;` instead of `:`)
-
+For the standalone-jar, you may need finer control over the classpath, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#custom-classpath) for more. For example the below adds the "current directory" (`.`) to the root of the classpath on linux / mac.
 ```
 java -cp karate.jar:. com.intuit.karate.Main -d
 ```
+
+If you are on windows - use `;` instead of `:` in the above classpath. Also see [Windows](#windows).
+
 
 ## Maven
 When using Karate as a Java library (typically via Maven or Gradle), the "main class" to use is `com.intuit.karate.cli.Main`. You can directly use it via Maven like this:
@@ -39,7 +43,10 @@ When using Karate as a Java library (typically via Maven or Gradle), the "main c
 mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.cli.Main -Dexec.args=-d -Dexec.classpathScope=test
 ```
 
-If you are on Windows or run into some problems because of the command-line arguments not being parsed properly, try enclosing the `-D` sections in quotes:
+### Windows
+
+If you are on Windows or run into some problems because of the command-line arguments not being parsed properly, try enclosing the `-D` sections in quotes. This may be needed especially if you are using "powershell". You can try to change the shell that VS Code uses by [changing the default terminal](https://stackoverflow.com/q/44435697/143475).
+
 
 ```
 mvn test-compile exec:java '-Dexec.mainClass=com.intuit.karate.cli.Main' '-Dexec.args=-d' '-Dexec.classpathScope=test'
