@@ -3,7 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-04-23* | [Full-Stack Test Automation with Karate](https://developersummit.com/india/session.html?insert=PeterThomas&type=ARCHITECTURE) <br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas) 
-2020-03-27* | [Functional testing with Karate](https://www.greachconf.com/talk/functional-testing-with-karate/index.html) <br/>[Greach conf 2020](https://twitter.com/greachconf) talk by [Adri C.R.](https://twitter.com/strikecr) in Madrid, Spain
+2020-03-27 | [Functional testing with Karate](https://www.greachconf.com/talk/functional-testing-with-karate/index.html) (cancelled)<br/>[Greach conf 2020](https://twitter.com/greachconf) talk by [Adri C.R.](https://twitter.com/strikecr) in Madrid, Spain
 2020-03-24* | [API Testing: Kicking Butt With Karate](https://www.meetup.com/Ministry-of-Testing-Columbus/events/268707319/) <br/>[Ministry of Testing Columbus (OH)](https://www.meetup.com/Ministry-of-Testing-Columbus) talk by [Dennis Whalen](https://twitter.com/dwwhalen)
 2020-03-11 | [Karate – Web Services Testing Made Simple](https://crossweb.pl/wydarzenia/qa-talk-by-epam-gdansk/) (cancelled) <br/>QA Talk by EPAM, Gdansk / Poland - by [Yogesh Singh](https://events.epam.com/speakers/87011)
 2020-03-10 | [Summoning Your API Test Automation in One Day](https://quality-matters.org/index.php?page=qm-issues-archive&issue=10) <br/>[article](https://twitter.com/a_zeljkovic/status/1237337612458868742) in [Quality Matters Magazine](https://twitter.com/QMatters1) by [Aleksandar Zeljković](https://twitter.com/a_zeljkovic)
