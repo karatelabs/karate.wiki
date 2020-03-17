@@ -10,8 +10,6 @@ For more information on the Karate Docker images and how to use / edit them, ref
 
 You can use the [`examples/jobserver`](https://github.com/intuit/karate/tree/develop/examples/jobserver) project, here are the steps.
 
-> right now you can use 0.9.5.RC5, advanced users can also follow the [Developer Guide](https://github.com/intuit/karate/wiki/Developer-Guide)
-
 * start docker and make sure it is running
 * in a terminal, change to the root of the `jobserver` project
   * In `pom.xml`, change the `<karate.version>X.X.X</karate.version>` part to use the latest version.
