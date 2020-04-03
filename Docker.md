@@ -28,6 +28,7 @@ You can use the [`examples/jobserver`](https://github.com/intuit/karate/tree/dev
 
 ## Chrome Remote Debug
 * along with `-p 5900:5900`, add `-p 9222:9222 -e KARATE_SOCAT_START=true` to the first docker command that starts the container with Chrome in it
+  * `docker run --name karate --rm -p 5900:5900 --cap-add=SYS_ADMIN -v "$PWD":/src -p 9222:9222 -e KARATE_SOCAT_START=true ptrthomas/karate-chrome`
 * open Chrome on your host machine and navigate to [`http://localhost:9222`](http://localhost:9222)
 * you should see `Inspectable Pages`, click on the first one
 * TA DA ! you will now see a mirrored view of the Chrome instance running inside Docker. The great thing is that you can use the whole set of developer tools on your host machine, instead of struggling with the limited capabilities of a VNC remote connection.
