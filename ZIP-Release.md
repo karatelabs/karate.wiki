@@ -43,7 +43,7 @@ Windows users:
 karate -h
 ```
 
-And you can also refer to the [detailed documentation](https://github.com/intuit/karate/tree/master/karate-netty#usage).
+And you can also refer to the [detailed documentation](https://github.com/intuit/karate/tree/master/karate-netty#usage). And yes, you can [run tests in parallel](https://github.com/intuit/karate/tree/master/karate-netty#parallel-execution).
 
 ### Web Automation
 To run the web-browser automation demo, [Google Chrome](https://www.google.com/chrome/) should be installed. Karate should be able to use it if it is in the default install location for your OS.
