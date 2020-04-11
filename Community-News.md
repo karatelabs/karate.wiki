@@ -4,7 +4,7 @@ Date | Info
 ---- | ----
 2020-08-??* | [Full-Stack Test Automation with Karate](https://developersummit.com/india/session.html?insert=PeterThomas&type=ARCHITECTURE) ([postponed](https://twitter.com/developersummit/status/1237626175599468544))<br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas) 
 2020-04-21* | [API Testing: Kicking Butt With Karate](https://www.meetup.com/Ministry-of-Testing-Columbus/events/268707319/) <br/>[Ministry of Testing Columbus (OH)](https://www.meetup.com/Ministry-of-Testing-Columbus) talk by [Dennis Whalen](https://twitter.com/dwwhalen)
-2020-04-09 | [Karate API automation](https://medium.com/@sonaldwivedi/karate-api-automation-c26ded47d674) <br/>blog / tutorial with code by [Sonal Dwivedi](https://medium.com/@sonaldwivedi) of [Reliance Jio](https://twitter.com/reliancejio)
+2020-04-09 | [Karate API automation](https://medium.com/@sonaldwivedi/karate-api-automation-c26ded47d674) <br/>blog / tutorial with code by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
 2020-04-08 | [Karate API Testing Tool Cheat Sheet](https://devqa.io/api-testing/karate-api-testing-tool-cheat-sheet) <br>article at [DevQA](https://devqa.io/)
 2020-04-06 | [Automated API Testing Made Easy With Karate](https://devqa.io/api-testing/automated-api-testing-made-easy-karate) <br/>article at [DevQA](https://devqa.io/)
 2020-04-05 | [RESTful WebServices API Testing](https://medium.com/@vinayaktitti/restful-webservices-api-testing-rest-assured-karate-framework-4d53f5f8d9b1) <br/>blog post by [Vinayak Titti](https://medium.com/@vinayaktitti)
