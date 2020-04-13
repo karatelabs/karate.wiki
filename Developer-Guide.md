@@ -26,10 +26,19 @@ If you just want to build the binaries to test locally, and you have trouble ins
   * just make sure you update the version of the Karate dependencies (typically `karate-apache` and `karate-junit5`) in the `pom.xml` (or `build.gradle`) that you are testing to match what was just "built"
 
 ### Build Standalone JAR and ZIP
+> Note that this is optional if you only need the Maven (or Gradle) artifacts.
 * After you ran the above command, change to the `karate/karate-netty` folder
 * `mvn install -P fatjar`
 * you will get the [JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) in `karate/karate-netty/target/karate-<version>.jar`
 * you will also get the [ZIP](https://github.com/intuit/karate/wiki/ZIP-Release) in `karate/karate-netty/target/karate-<version>.zip`
+
+### Build Karate Robot
+> Note that this is optional if you only need the Maven (or Gradle) artifacts.
+* change to the `karate/karate-robot` folder
+* edit the [`pom.xml`](https://github.com/intuit/karate/blob/develop/karate-robot/pom.xml)
+  * look for the `fatjar` profile, and tweak the `maven-shade-plugin` `<exclusions>` to only include the "platform" you want to build a JAR for
+  * you can run `mvn dependency:tree` to get a sense of all possible platforms
+* run `mvn install -P fatjar`
 
 ### Gradle
 To develop Karate you need to use Maven. If you are trying to build the `karate-demo` project and run into issues, please [read this](https://github.com/intuit/karate/issues/463#issuecomment-406348465).
