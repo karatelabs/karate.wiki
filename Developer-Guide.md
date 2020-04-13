@@ -32,7 +32,7 @@ If you just want to build the binaries to test locally, and you have trouble ins
 * you will get the [JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) in `karate/karate-netty/target/karate-<version>.jar`
 * you will also get the [ZIP](https://github.com/intuit/karate/wiki/ZIP-Release) in `karate/karate-netty/target/karate-<version>.zip`
 
-### Build Karate Robot
+### Build Standalone Karate Robot JAR
 > Note that this is optional if you only need the Maven (or Gradle) artifacts.
 * change to the `karate/karate-robot` folder
 * edit the [`pom.xml`](https://github.com/intuit/karate/blob/develop/karate-robot/pom.xml)
