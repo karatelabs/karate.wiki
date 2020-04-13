@@ -96,3 +96,23 @@ The [Karate plugin for Visual Studio Code](https://marketplace.visualstudio.com/
 And you can debug tests ! See [this video](https://twitter.com/KarateDSL/status/1167533484560142336).
 
 For more details see the wiki on [IDE Support](https://github.com/intuit/karate/wiki/IDE-Support#visual-studio-code).
+
+## Karate Robot
+For Desktop Automation on Windows and Mac OSX, you can [download](#download) the `karate-robot` JAR file separately. To add this to the classpath, just edit the batch file for your OS after renaming the JAR to `karate-robot.jar` for convenience (remove the version number).
+
+Windows: edit `karate.bat`:
+```
+java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main %*
+```
+
+Mac: edit `karate` (file without an extension in the root folder)
+```
+java -cp karate.jar:karate-robot.jar:. com.intuit.karate.Main $*
+```
+
+And when using the [Karate Runner](https://github.com/intuit/karate/wiki/IDE-Support#visual-studio-code), go to the Karate Runner "Extension Settings", and change the value in the "Karate Jar: Command Line Args" to the above, and omit the last `%*` or `$*` part. For e.g. on Windows:
+```
+java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main
+```
+
+
