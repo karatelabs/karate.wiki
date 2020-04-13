@@ -100,12 +100,12 @@ For more details see the wiki on [IDE Support](https://github.com/intuit/karate/
 ## Karate Robot
 For Desktop Automation on Windows and Mac OSX, you can [download](#download) the `karate-robot` JAR file separately. To add this to the classpath, just edit the batch file for your OS after renaming the JAR to `karate-robot.jar` for convenience (remove the version number).
 
-Windows: edit `karate.bat`:
+Windows users - edit `karate.bat`:
 ```
 java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main %*
 ```
 
-Mac: edit `karate` (file without an extension in the root folder)
+Mac users - edit `karate` (the file without an extension in the root folder):
 ```
 java -cp karate.jar:karate-robot.jar:. com.intuit.karate.Main $*
 ```
