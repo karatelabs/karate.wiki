@@ -5,6 +5,7 @@ Date | Info
 2020-08-??* | [Full-Stack Test Automation with Karate](https://developersummit.com/india/session.html?insert=PeterThomas&type=ARCHITECTURE) ([postponed](https://twitter.com/developersummit/status/1237626175599468544))<br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas) 
 2020-04-21 | [API Testing: Kicking Butt With Karate](https://www.meetup.com/Ministry-of-Testing-Columbus/events/268707319/) / [Video](https://youtu.be/SPXp3JM7isU)<br/>[Ministry of Testing Columbus (OH)](https://www.meetup.com/Ministry-of-Testing-Columbus) talk by [Dennis Whalen](https://twitter.com/dwwhalen)
 2020-04-19 | [API testing with karate](https://www.rajith.me/2020/04/api-testing-with-karate.html) <br/>blog post and tutorial code by [Rajith Konara](https://twitter.com/RajithKonara)
+2020-04-14 | [How to use Karate while Microservices testing](https://www.charterglobal.com/how-to-use-karate-while-microservices-testing/) <br/>article by [Charter Global](https://www.charterglobal.com)
 2020-04-09 | [Karate API automation](https://medium.com/@sonaldwivedi/karate-api-automation-c26ded47d674) <br/>blog / tutorial with code by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
 2020-04-08 | [Karate API Testing Tool Cheat Sheet](https://devqa.io/api-testing/karate-api-testing-tool-cheat-sheet) <br>article at [DevQA](https://devqa.io/)
 2020-04-06 | [Automated API Testing Made Easy With Karate](https://devqa.io/api-testing/automated-api-testing-made-easy-karate) <br/>article at [DevQA](https://devqa.io/)
