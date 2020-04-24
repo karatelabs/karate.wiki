@@ -4,6 +4,7 @@ Date | Info
 ---- | ----
 2020-08-??* | [Full-Stack Test Automation with Karate](https://developersummit.com/india/session.html?insert=PeterThomas&type=ARCHITECTURE) ([postponed](https://twitter.com/developersummit/status/1237626175599468544))<br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas) 
 2020-04-21 | [API Testing: Kicking Butt With Karate](https://www.meetup.com/Ministry-of-Testing-Columbus/events/268707319/) / [Video](https://youtu.be/SPXp3JM7isU)<br/>[Ministry of Testing Columbus (OH)](https://www.meetup.com/Ministry-of-Testing-Columbus) talk by [Dennis Whalen](https://twitter.com/dwwhalen)
+2020-04-19 | [KarateDSL — Automation testing made simple](https://medium.com/@nadeeraderaniyagala/karatedsl-automation-testing-made-simple-s01e01-e8d09124909f) <br/>blog post by [Nadeera Deraniyagala](https://www.linkedin.com/in/nadeera-deraniyagala/)
 2020-04-19 | [API testing with karate](https://www.rajith.me/2020/04/api-testing-with-karate.html) <br/>blog post and tutorial code by [Rajith Konara](https://twitter.com/RajithKonara)
 2020-04-14 | [How to use Karate while Microservices testing](https://www.charterglobal.com/how-to-use-karate-while-microservices-testing/) <br/>article by [Charter Global](https://www.charterglobal.com)
 2020-04-09 | [Karate API automation](https://medium.com/@sonaldwivedi/karate-api-automation-c26ded47d674) <br/>blog / tutorial with code by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
