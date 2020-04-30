@@ -26,6 +26,11 @@ You can use the [`examples/jobserver`](https://github.com/intuit/karate/tree/dev
   * now you are within the container and you can run *normal* maven commands !
   * `mvn clean test -DargLine='-Dkarate.env=docker' -Dtest=WebRunner`
 
+## Display Size
+You can set the following environment variables as additional command-line arguments, e.g. `-e KARATE_WIDTH=360`
+* `kARATE_WIDTH` default 1280
+* `KARATE_HEIGHT`  default 720
+
 ## Chrome Remote Debug
 * along with `-p 5900:5900`, add `-p 9222:9222 -e KARATE_SOCAT_START=true` to the first docker command that starts the container with Chrome in it
   * `docker run --name karate --rm -p 5900:5900 --cap-add=SYS_ADMIN -v "$PWD":/src -p 9222:9222 -e KARATE_SOCAT_START=true ptrthomas/karate-chrome`
