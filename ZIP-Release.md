@@ -98,7 +98,7 @@ And you can debug tests ! See [this video](https://twitter.com/KarateDSL/status/
 For more details see the wiki on [IDE Support](https://github.com/intuit/karate/wiki/IDE-Support#visual-studio-code).
 
 ## Karate Robot
-For [Desktop Automation](https://github.com/intuit/karate/tree/master/karate-robot) on Windows and Mac OSX, you can [download](#download) the `karate-robot` JAR file separately. To add this to the classpath, just edit the batch file for your OS after renaming the JAR to `karate-robot.jar` for convenience (remove the version number).
+For [Desktop Automation](https://github.com/intuit/karate/tree/develop/karate-robot) on Windows and Mac OSX, you can [download](#download) the `karate-robot` JAR file separately. To add this to the classpath, just edit the batch file for your OS after renaming the JAR to `karate-robot.jar` for convenience (remove the version number).
 
 Windows users - edit `karate.bat`:
 ```
