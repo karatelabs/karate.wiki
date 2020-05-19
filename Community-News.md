@@ -3,6 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-08-??* | [Full-Stack Test Automation with Karate](https://developersummit.com/india/session.html?insert=PeterThomas&type=ARCHITECTURE) ([postponed](https://twitter.com/developersummit/status/1237626175599468544))<br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-05-19 | [Your path to black belt begins here: Java, MongoDB & Karate DSL](https://medium.com/@amlugonja/your-path-to-black-belt-begins-here-java-mongodb-and-karate-dsl-a455b5a5eef6) <br/>blog post by [Ana Marija Lugonja](https://medium.com/@amlugonja) of [Clarity AI](https://clarity.ai/)
 2020-05-13 | [Video: Karate API Testing](https://youtu.be/mk_-ffuNO7o) by [Aaditya Seshadri](https://www.linkedin.com/in/aaditya-seshadri-aa9b5397/) of [PALO IT](https://twitter.com/Palo_IT)
 2020-05-12 | [Video: Introduction to API Testing with Karate](https://youtu.be/CuPXzqi1Rc8) by [Ahmet Dokur](https://www.udemy.com/user/david-don-3/)
 2020-05-07 | [Webinar: Zostań mistrzem testów automatycznych z Karate](https://www.meetup.com/GFTPolska/events/270362531/) / [Video](https://youtu.be/DjNE1C-fGQ4)<br/>[GFT Polska](https://twitter.com/GFT_Polska) meetup talk by [Daniel Macikowski](https://www.linkedin.com/in/daniel-macikowski-4976b057/)
