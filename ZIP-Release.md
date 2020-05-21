@@ -102,18 +102,26 @@ For [Desktop Automation](https://github.com/intuit/karate/tree/develop/karate-ro
 
 Windows users - edit `karate.bat`:
 ```
-java -cp karate.jar;karate-robot.jar com.intuit.karate.Main %*
+java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main %*
 ```
 
 Mac users - edit `karate` (the file without an extension in the root folder):
 ```
-java -cp karate.jar:karate-robot.jar com.intuit.karate.Main $*
+java -cp karate.jar:karate-robot.jar:. com.intuit.karate.Main $*
 ```
 
 And when using the [Karate Runner](https://github.com/intuit/karate/wiki/IDE-Support#visual-studio-code), go to the Karate Runner "Extension Settings", and change the value in the "Karate Jar: Command Line Args" to the above, and omit the last `%*` or `$*` part. For e.g. on Windows:
 ```
-java -cp karate.jar;karate-robot.jar com.intuit.karate.Main
+java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main
 ```
+
+IMPORTANT: A fresh install of VS Code on Windows tends to default to "PowerShell". You have to change this to `cmd.exe`. An easy way to do this is use the drop-down that appears in the "Terminal" (towards the bottom of the window).
+
+![](https://user-images.githubusercontent.com/915480/82527066-19765e00-9b53-11ea-8b47-7e5a12f8fced.png)
+
+Or you can change File-->Preferences-->Settings
+
+![](https://user-images.githubusercontent.com/915480/82527097-3743c300-9b53-11ea-9ace-8802e3d077a1.png)
 
 ### Calculator Example
 
