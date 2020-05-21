@@ -132,6 +132,8 @@ You can run this to verify that you have the `karate-robot.jar` in the right pla
 ./karate src/demo/robot/calc.feature
 ```
 
+> depending on your version of Windows / calc, this may or may not work, try the other `calc-old.feature` also
+
 ### Pre-Step Hook
 This is needed when using Karate-Robot for desktop automation and when you use the Karate-Runner in debug mode. Most of the time, Karate-Robot expects a particular application-window to be "in focus" and visible, and on top of all other windows. But when you use the debug actions such as [step-forward], [continue] etc. after hitting a break-point - the Visual Studio Code window would be the one having "focus" instead.
 
