@@ -146,7 +146,7 @@ The Visual Studio Code Launch Configuration for the [Karate Debug Server](https:
   "feature": "${command:karateRunner.getDebugFile}",
   "karateOptions": "",
   "karateCli": "${config:karateRunner.karateJar.commandLineArgs} -d",
-  "debugPreStep": "robot.input(Key.ALT, Key.TAB)"
+  "debugPreStep": "robot.input(Key.ALT + Key.TAB)"
 }
 ```
 
