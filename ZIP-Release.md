@@ -157,3 +157,6 @@ Note that the step-prefix (e.g. `*`, `Given`, `When` then etc. can be omitted). 
     "debugPreStep": "call read('some.feature')"
 ```
 
+### Windows Tips
+The "[Inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspect-objects)" tool can be used to figure out how to select UI elements. One way to acquire this is to install the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/) (selecting "Windows SDK for Desktop C++ x86" should be sufficient), we hear that there may be better options such as [Accessibility Insights for Windows](https://accessibilityinsights.io/docs/en/windows/overview) so you could try that instead.
+
