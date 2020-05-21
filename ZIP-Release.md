@@ -102,17 +102,17 @@ For [Desktop Automation](https://github.com/intuit/karate/tree/develop/karate-ro
 
 Windows users - edit `karate.bat`:
 ```
-java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main %*
+java -cp karate.jar;karate-robot.jar com.intuit.karate.Main %*
 ```
 
 Mac users - edit `karate` (the file without an extension in the root folder):
 ```
-java -cp karate.jar:karate-robot.jar:. com.intuit.karate.Main $*
+java -cp karate.jar:karate-robot.jar com.intuit.karate.Main $*
 ```
 
 And when using the [Karate Runner](https://github.com/intuit/karate/wiki/IDE-Support#visual-studio-code), go to the Karate Runner "Extension Settings", and change the value in the "Karate Jar: Command Line Args" to the above, and omit the last `%*` or `$*` part. For e.g. on Windows:
 ```
-java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main
+java -cp karate.jar;karate-robot.jar com.intuit.karate.Main
 ```
 
 ### Calculator Example
