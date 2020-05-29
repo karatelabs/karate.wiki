@@ -2,7 +2,8 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
-2020-08-??* | [Full-Stack Test Automation with Karate](https://developersummit.com/india/session.html?insert=PeterThomas&type=ARCHITECTURE) ([postponed](https://twitter.com/developersummit/status/1237626175599468544))<br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-07-02* | [Full-Stack Test Automation with Karate](https://www.wurreka.com/ict/virtual-conference/architecture/session/full-stack-test-automation-with-karate) <br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-05-28 | [Test Automation and Digital QA Summit 2020](https://www.testingmind.com/event/test-automation-digital-qa-summit-sydney-2020/) <br/>[session](https://www.linkedin.com/posts/lgangaiah_sydney-activity-6671956895760175104-HPDE) by [Lokesh Gangaiah](https://www.linkedin.com/in/lgangaiah)
 2020-05-23 | [APIのテスト自動化ツール「Karate」を使ってみる](https://reasonable-code.com/karate/) <br/>blog / tutorial by [@donchan922](https://twitter.com/donchan922)
 2020-05-20 | [Karate for Selenium users](https://medium.com/@mneiferbag/karate-for-selenium-users-875a165823ee) <br/>blog post and evaluation by [Markus Neifer](https://www.linkedin.com/in/mneifer/)
 2020-05-19 | [Karate levels-up to "Trial" in the ThoughtWorks Tech Radar Vol.22](https://twitter.com/KarateDSL/status/1262719979104817152) <br/>just 1 year after Karate debuted, which was just 2 years after inception
