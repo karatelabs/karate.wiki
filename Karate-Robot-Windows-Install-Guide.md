@@ -33,7 +33,7 @@ Note that a Java Runtime Environment (JRE) is sufficient and you do not need a J
 
 <img width="800" src="https://user-images.githubusercontent.com/915480/83351887-764cf200-a365-11ea-8257-e135d7c48349.png"/>
 
-One the Java installer EXE is downloaded, run it and go through the install process.
+Once the Java installer EXE is downloaded, run it and go through the install process.
 
 Once done, open a *fresh* `cmd` terminal Window and make sure that Java is installed.
 
