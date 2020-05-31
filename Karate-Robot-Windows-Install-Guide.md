@@ -205,7 +205,7 @@ For the OCR support to work, you need to separately download some data files. Yo
 
 <img width="500" src="https://user-images.githubusercontent.com/915480/83354733-317e8680-a378-11ea-9cb4-e75f8b4b9f65.png"/>
 
-Now you can enter this command in the Debug Console and hit ENTER.
+Now you can enter this command in the Debug Console (when a debug / breakpoint session is in progress) and hit ENTER.
 
 ```
 robot.active.debugExtract()
