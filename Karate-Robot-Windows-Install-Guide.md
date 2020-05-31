@@ -202,3 +202,18 @@ Besides [image-driven navigation](https://github.com/intuit/karate/tree/develop/
 
 <img src="https://user-images.githubusercontent.com/915480/83354733-317e8680-a378-11ea-9cb4-e75f8b4b9f65.png" width="500"/>
 
+Now you can enter this command in the Debug Console and hit ENTER.
+
+```
+robot.active.debugExtract()
+```
+
+<img src="https://user-images.githubusercontent.com/915480/83354772-79051280-a378-11ea-836e-937aabef7f37.png" width="500"/>
+
+You should see Karate attempt to OCR-scan the "active" window for text:
+
+<img width="500" src="https://user-images.githubusercontent.com/915480/83354992-2298d380-a37a-11ea-858a-6902ba99a6dc.png"/>
+
+For convenience an additional Window will appear with details so that you can study it at leisure. There may be some more work needed to make this more accurate and robust, please contribute if you can !
+
+<img width="500" src="https://user-images.githubusercontent.com/915480/83355103-c1253480-a37a-11ea-9128-2c28bdba6e4c.png"/>
