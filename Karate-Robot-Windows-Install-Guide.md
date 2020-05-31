@@ -1,0 +1,1 @@
+To make this a comprehensive guide, this will take you through the process of installing [Karate Robot](https://github.com/intuit/karate/tree/develop/karate-robot) on a freshly provisioned Windows box from [AWS](https://aws.amazon.com/windows).
