@@ -169,7 +169,7 @@ This is needed when using Karate-Robot for desktop automation and when you use t
 
 So there needs to be a way to tell Karate to "flip" focus back to the AUT (Application Under Test). This can be easily done - as Karate has a way to execute any arbitrary script *before* resuming execution when in debug mode. And typically, the most effective way is to trigger an `ALT+TAB` [input](https://github.com/intuit/karate/tree/master/karate-robot#robotinput) sequence.
 
-The Visual Studio Code Launch Configuration for the [Karate Debug Server](https://github.com/intuit/karate/wiki/Debug-Server) takes an optional `debugPreStep` parameter. For example, this is the configuration that can switch focus to the previously most recently focused window:
+The Visual Studio Code Launch Configuration (`.vscode/launch.json`) for the [Karate Debug Server](https://github.com/intuit/karate/wiki/Debug-Server) takes an optional `debugPreStep` parameter. For example, this is the configuration that can switch focus to the previously most recently focused window:
 
 ```json
 {
@@ -195,7 +195,7 @@ The "[Inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspec
 It seems that there may be better options such as [Accessibility Insights for Windows](https://accessibilityinsights.io/docs/en/windows/overview) so you could try or any other similar tool instead.
 
 ## Tesseract Data Files
-Besides [image-driven navigation](https://github.com/intuit/karate/tree/develop/karate-robot#image-locators) Karate Robot has experimental support for OCR (Optical Character Recognition) that can be useful in case there is no other way you could find to "select" an element or control, possibly because it is a UI framework that Windows has limited support for.
+Besides [image-driven navigation](https://github.com/intuit/karate/tree/develop/karate-robot#image-locators), Karate Robot has experimental support for OCR (Optical Character Recognition) that can be useful in case there is no other way you could find to "select" an element or control, possibly because it is a UI framework that Windows has limited support for.
 
 For the OCR support to work, you need to separately download some data files. You can [read the documentation for details](https://github.com/intuit/karate/tree/develop/karate-robot#ocr-locators), but for now we will just use the defaults for "English" and just add a single data-file in a pre-defined (default) directory.
 
