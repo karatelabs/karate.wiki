@@ -192,7 +192,7 @@ Note that the step-prefix (e.g. `*`, `Given`, `When` then etc. can be omitted). 
 ### Windows Tips
 The "[Inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspect-objects)" tool can be used to figure out how to select UI elements. One way to acquire this is to install the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/) (selecting "Windows SDK for Desktop C++ x86" should be sufficient).
 
-It seems that there may be better options such as [Accessibility Insights for Windows](https://accessibilityinsights.io/docs/en/windows/overview) so you could try or any other similar tool instead.
+It seems that there may be better options such as [Accessibility Insights for Windows](https://accessibilityinsights.io/docs/en/windows/overview) so you could try that - or any other similar tool instead.
 
 ## Tesseract Data Files
 Besides [image-driven navigation](https://github.com/intuit/karate/tree/develop/karate-robot#image-locators), Karate Robot has experimental support for OCR (Optical Character Recognition) that can be useful in case there is no other way you could find to "select" an element or control, possibly because it is a UI framework that Windows has limited support for.
