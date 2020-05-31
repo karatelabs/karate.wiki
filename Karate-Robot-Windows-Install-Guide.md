@@ -14,3 +14,20 @@ The main pre-requisites are
 It has to be 64-bit. After we created one on AWS, we installed [FireFox](https://www.mozilla.org/en-US/firefox/new/) because the stock Internet Explorer makes it hard to download files.
 
 <img src="https://user-images.githubusercontent.com/915480/83351731-2883ba00-a364-11ea-9800-54f87480bff2.png" width="700"/>
+
+## Install Java Runtime
+Before you do this, check if you already have Java installed by opening a `cmd` terminal and typing:
+
+```
+java -version
+```
+
+If it responds with a version that is 1.8.0_112 or greater (Java version 8) and less than Java 12, you are all set !
+
+Here, clearly Java is not present:
+
+<img src="https://user-images.githubusercontent.com/915480/83351826-ed35bb00-a364-11ea-8a76-c9c1d2ad6d71.png"/>
+
+Go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this. Java 8 is preferred, so you can download this.
+
+<img src="https://user-images.githubusercontent.com/915480/83351887-764cf200-a365-11ea-8257-e135d7c48349.png" width="800"/>
