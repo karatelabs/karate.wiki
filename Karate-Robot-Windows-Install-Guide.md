@@ -28,6 +28,13 @@ Here, clearly Java is not present:
 
 <img src="https://user-images.githubusercontent.com/915480/83351826-ed35bb00-a364-11ea-8a76-c9c1d2ad6d71.png"/>
 
+
 Go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this. Java 8 is preferred, so you can download this.
 
 <img src="https://user-images.githubusercontent.com/915480/83351887-764cf200-a365-11ea-8257-e135d7c48349.png" width="800"/>
+
+Download the EXE, run it and go through the install process.
+
+Open a fresh `cmd` terminal Window and test that Java is installed.
+
+<img src="https://user-images.githubusercontent.com/915480/83351993-10ad3580-a366-11ea-994e-e3000a995945.png"/>
