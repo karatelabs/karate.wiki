@@ -43,7 +43,7 @@ Once done, open a *fresh* `cmd` terminal Window and make sure that Java is insta
 ## Download Karate
 Download the [Karate ZIP Release](https://github.com/intuit/karate/wiki/ZIP-Release#downloading) and extract it to a folder of your choice.
 
-> currently 0.9.6.RC3 is available
+> currently `karate-0.9.6.RC3.zip` is available
 
 To test that Karate is working fine you can type this command by opening a `cmd` terminal in the "root" of the Karate folder:
 
@@ -58,7 +58,7 @@ This means that Java and Karate are installed correctly.
 ## Download Karate Robot
 Note that `karate.jar` is already present and it came along with the ZIP Release. For the Windows Desktop Automation we need one more binary. Download `karate-robot.jar` from the [locations provided here](https://github.com/intuit/karate/wiki/ZIP-Release#downloading). The file will be suffixed with the version number.
 
-> currently 0.9.6.RC3 is available
+> currently `karate-robot-0.9.6.RC3.jar` is available
 
 After downloading the file, rename it to `karate-robot.jar` for convenience, and place it alongside `karate.jar`. There is one more thing we need to do which is edit `karate.bat` to "include" the new file we just added. Here below you can see what the folder and the edit should look like.
 
