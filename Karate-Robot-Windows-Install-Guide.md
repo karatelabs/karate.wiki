@@ -92,7 +92,7 @@ Download it from [https://code.visualstudio.com/](https://code.visualstudio.com/
 
 ### Install the Karate Runner
 
-After installing, open Visual Studio Code and go to "Extensions" (the last vertical tab on the left). You can type "karate" to find the [Karate Runner](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) extension.
+After installing, open Visual Studio Code and go to "Extensions" (the bottom vertical tab on the left). You can type "karate" to find the [Karate Runner](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) extension.
 
 <img width="400" src="https://user-images.githubusercontent.com/915480/83353145-1d358c00-a36e-11ea-9b1d-22c9c8d268ba.png"/>
 
