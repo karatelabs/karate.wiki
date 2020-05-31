@@ -163,4 +163,35 @@ Hit ENTER and you should see this. You can try other commands such as `highlight
 
 <img src="https://user-images.githubusercontent.com/915480/83354329-9e445180-a375-11ea-83d2-d9ac42782ba6.png"/>
 
+Note that you can even [step *back* and edit & hot-reload steps](https://twitter.com/KarateDSL/status/1252817691963830272). Also see [this video](https://twitter.com/ptrthomas/status/1265334089407541249).
+
+### Pre-Step Hook
+This is needed when using Karate-Robot for desktop automation and when you use the Karate-Runner in debug mode. Most of the time, Karate-Robot expects a particular application-window to be "in focus" and visible, and on top of all other windows. But when you use the debug actions such as [step-forward], [continue] etc. after hitting a break-point - the Visual Studio Code window would be the one having "focus" instead.
+
+So there needs to be a way to tell Karate to "flip" focus back to the AUT (Application Under Test). This can be easily done - as Karate has a way to execute any arbitrary script *before* resuming execution when in debug mode. And typically, the most effective way is to trigger an `ALT+TAB` [input](https://github.com/intuit/karate/tree/master/karate-robot#robotinput) sequence.
+
+The Visual Studio Code Launch Configuration for the [Karate Debug Server](https://github.com/intuit/karate/wiki/Debug-Server) takes an optional `debugPreStep` parameter. For example, this is the configuration that can switch focus to the previously most recently focused window:
+
+```json
+{
+  "type": "karate",
+  "name": "Karate (debug): Standalone",
+  "request": "launch",
+  "feature": "${command:karateRunner.getDebugFile}",
+  "karateOptions": "",
+  "karateCli": "${config:karateRunner.karateJar.commandLineArgs} -d",
+  "debugPreStep": "input(Key.ALT + Key.TAB)"
+}
+```
+
+Note that the step-prefix (e.g. `*`, `Given`, `When` then etc. can be omitted). Only a single step can be configured, but the good thing is that you can [`call`](https://github.com/intuit/karate#call) any valid feature if you have a need to run a sequence of pre-step operations:
+
+```
+    "debugPreStep": "call read('some.feature')"
+```
+
+### Windows Tips
+The "[Inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspect-objects)" tool can be used to figure out how to select UI elements. One way to acquire this is to install the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/) (selecting "Windows SDK for Desktop C++ x86" should be sufficient), we hear that there may be better options such as [Accessibility Insights for Windows](https://accessibilityinsights.io/docs/en/windows/overview) so you could try that instead.
+
 ## Tesseract Data Files
+Besides [image-driven navigation]() Karate Robot has experimental support for OCR (Optical Character Recognition) that can be usef
