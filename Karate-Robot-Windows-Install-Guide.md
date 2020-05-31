@@ -13,7 +13,7 @@ The main pre-requisites are
 ## Acquire Windows Instance
 It has to be 64-bit. After we created one on AWS, we installed [FireFox](https://www.mozilla.org/en-US/firefox/new/) because the stock Internet Explorer makes it hard to download files.
 
-<img src="https://user-images.githubusercontent.com/915480/83351731-2883ba00-a364-11ea-9800-54f87480bff2.png" width="700"/>
+<img width="700" src="https://user-images.githubusercontent.com/915480/83351731-2883ba00-a364-11ea-9800-54f87480bff2.png"/>
 
 ## Install Java Runtime
 Before you do this, check if you already have Java installed by opening a `cmd` terminal and typing:
@@ -27,18 +27,18 @@ If it responds with a version that is 1.8.0_112 or greater (Java version 8) you 
 
 Here, clearly Java is not present:
 
-<img src="https://user-images.githubusercontent.com/915480/83351826-ed35bb00-a364-11ea-8a76-c9c1d2ad6d71.png"/>
+<img width="600" src="https://user-images.githubusercontent.com/915480/83351826-ed35bb00-a364-11ea-8a76-c9c1d2ad6d71.png"/>
 
 
 So to get Java, go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this. Java 8 is preferred, and you can download what is being shown here.
 
-<img src="https://user-images.githubusercontent.com/915480/83351887-764cf200-a365-11ea-8257-e135d7c48349.png" width="800"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83351887-764cf200-a365-11ea-8257-e135d7c48349.png"/>
 
 One the Java installer EXE is downloaded, run it and go through the install process.
 
 Once done, open a *fresh* `cmd` terminal Window and make sure that Java is installed.
 
-<img src="https://user-images.githubusercontent.com/915480/83351993-10ad3580-a366-11ea-994e-e3000a995945.png"/>
+<img width="600" src="https://user-images.githubusercontent.com/915480/83351993-10ad3580-a366-11ea-994e-e3000a995945.png"/>
 
 
 ## Download Karate
@@ -52,7 +52,7 @@ To test that Karate is working fine you can type this command by opening a `cmd`
 karate -h
 ```
 
-<img src="https://user-images.githubusercontent.com/915480/83352546-cb8b0280-a369-11ea-91ae-5436d03007da.png"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83352546-cb8b0280-a369-11ea-91ae-5436d03007da.png"/>
 
 This means that Java and Karate are installed correctly.
 
@@ -67,7 +67,7 @@ After downloading the file, rename it to `karate-robot.jar` for convenience, and
 java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main %*
 ```
 
-<img src="https://user-images.githubusercontent.com/915480/83352489-5b7c7c80-a369-11ea-8e37-022a7bbb0c82.png"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83352489-5b7c7c80-a369-11ea-8e37-022a7bbb0c82.png"/>
 
 After this, you should be able to run Karate tests that operate Windows desktop applications. You can try this command:
 
@@ -83,7 +83,7 @@ karate src/demo/robot/calc-old.feature
 
 Here's what the "old" calculator test in action looks like:
 
-<img src="https://user-images.githubusercontent.com/915480/83353046-689b6a80-a36d-11ea-9883-085a3591c073.png"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83353046-689b6a80-a36d-11ea-9883-085a3591c073.png"/>
 
 ## Install Visual Studio Code
 Download it from [https://code.visualstudio.com/](https://code.visualstudio.com/).
@@ -92,7 +92,7 @@ Download it from [https://code.visualstudio.com/](https://code.visualstudio.com/
 
 After installing, open Visual Studio Code and go to "Extensions" (the last vertical tab on the left). You can type "karate" to find the [Karate Runner](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) extension.
 
-<img src="https://user-images.githubusercontent.com/915480/83353145-1d358c00-a36e-11ea-9b1d-22c9c8d268ba.png"/>
+<img width="400" src="https://user-images.githubusercontent.com/915480/83353145-1d358c00-a36e-11ea-9b1d-22c9c8d268ba.png"/>
 
 ### Change Command Line Settings
 
@@ -102,7 +102,7 @@ Click on "Install". After that you should see the "gear" icon, click on it to ed
 
 Scroll down to find this setting called "Command Line Args"
 
-<img src="https://user-images.githubusercontent.com/915480/83353431-33444c00-a370-11ea-9472-2c53c877f8a3.png"/>
+<img width="400" src="https://user-images.githubusercontent.com/915480/83353431-33444c00-a370-11ea-9472-2c53c877f8a3.png"/>
 
 Change it to add `karate-robot.jar`. The whole line would be:
 
@@ -110,17 +110,17 @@ Change it to add `karate-robot.jar`. The whole line would be:
 java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main
 ```
 
-<img src="https://user-images.githubusercontent.com/915480/83353491-8b7b4e00-a370-11ea-808a-d385c0f57df3.png"/>
+<img width="400" src="https://user-images.githubusercontent.com/915480/83353491-8b7b4e00-a370-11ea-808a-d385c0f57df3.png"/>
 
 Now the IDE is ready to open Karate projects and files and run and even debug tests. Go to `File --> Open Folder` and browse to the Karate / project folder.
 
 Here we have also opened the `calc.feature` (or `calc-old.feature`).
 
-<img src="https://user-images.githubusercontent.com/915480/83353542-f75db680-a370-11ea-9316-4fdca9765876.png"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83353542-f75db680-a370-11ea-9316-4fdca9765876.png"/>
 
 Note how you can click on `Karate Run` at the top of the file to run a test. You can try it now, but you will get this error.
 
-<img src="https://user-images.githubusercontent.com/915480/83353616-60ddc500-a371-11ea-9b08-b60df03cb0a2.png"/>
+<img width="600" src="https://user-images.githubusercontent.com/915480/83353616-60ddc500-a371-11ea-9b08-b60df03cb0a2.png"/>
 
 ### Change Default Shell
 
@@ -128,40 +128,40 @@ This is because Visual Studio Code uses "powershell" by default instead of "cmd.
 
 And now you can choose `cmd.exe`.
 
-<img src="https://user-images.githubusercontent.com/915480/83353667-c2059880-a371-11ea-8b84-a19df8b0b4d9.png"/>
+<img width="600" src="https://user-images.githubusercontent.com/915480/83353667-c2059880-a371-11ea-8b84-a19df8b0b4d9.png"/>
 
 You can change this any time by going to File --> Preferences --> Settings and searching for "terminal windows"
 
-<img src="https://user-images.githubusercontent.com/915480/83353721-304a5b00-a372-11ea-9558-479110995fce.png"/>
+<img width="400" src="https://user-images.githubusercontent.com/915480/83353721-304a5b00-a372-11ea-9558-479110995fce.png"/>
 
 Now try clicking again on "Karate Run" in the `Feature:` and it should work. Note that you can see reports in the `target/surefire-reports` folder - which even includes screenshots if requested as part of the test-script.
 
-<img src="https://user-images.githubusercontent.com/915480/83353950-a4d1c980-a373-11ea-80de-07993522376e.png" width="700"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83353950-a4d1c980-a373-11ea-80de-07993522376e.png" width="700"/>
 
 ### Debug Mode
 This is a must for writing and maintaining tests and one of the best things about the IDE support. Try clicking on "Karate Debug". This one-time prompt to select a "Debug Configuration" will come up. You can choose `Karate (debug)`.
 
-<img src="https://user-images.githubusercontent.com/915480/83353992-fed28f00-a373-11ea-932d-c18fac97de45.png"/>
+<img width="400" src="https://user-images.githubusercontent.com/915480/83353992-fed28f00-a373-11ea-932d-c18fac97de45.png"/>
 
 You don't have to change the default "Launch Configuration" that will be created. You can close this `launch.json` tab now and get back to the feature file.
 
-<img src="https://user-images.githubusercontent.com/915480/83354043-448f5780-a374-11ea-957f-c4f9ecfdb8c0.png"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83354043-448f5780-a374-11ea-957f-c4f9ecfdb8c0.png"/>
 
 Now try "Karate Debug" again, but this time before you do anything, set a break-point, see the red-dot on line 12 below.
 
-<img src="https://user-images.githubusercontent.com/915480/83354119-a94ab200-a374-11ea-8dac-e1e59455e8ff.png"/>
+<img width="500" src="https://user-images.githubusercontent.com/915480/83354119-a94ab200-a374-11ea-8dac-e1e59455e8ff.png"/>
 
 And as we expect, Karate will stop at the break-point like seen below.
 
-<img src="https://user-images.githubusercontent.com/915480/83354153-e020c800-a374-11ea-86eb-11bb5d28061c.png"/>
+<img width="800" src="https://user-images.githubusercontent.com/915480/83354153-e020c800-a374-11ea-86eb-11bb5d28061c.png"/>
 
 Now you can do some interesting things. Find the "Debug Console" tab in the bottom pane (click on the "..." icon if needed) and type `highlightAll('//button')`
 
-<img src="https://user-images.githubusercontent.com/915480/83354299-663d0e80-a375-11ea-99e6-6c1f1cee8acf.png"/>
+<img width="500" src="https://user-images.githubusercontent.com/915480/83354299-663d0e80-a375-11ea-99e6-6c1f1cee8acf.png"/>
 
 Hit ENTER and you should see this. You can try other commands such as `highlight('6')`. Any Karate step should work. You can see how this is extremely useful for building or troubleshooting tests.
 
-<img src="https://user-images.githubusercontent.com/915480/83354329-9e445180-a375-11ea-83d2-d9ac42782ba6.png"/>
+<img width="400" src="https://user-images.githubusercontent.com/915480/83354329-9e445180-a375-11ea-83d2-d9ac42782ba6.png"/>
 
 Note that you can even [step *back* and edit & hot-reload steps](https://twitter.com/KarateDSL/status/1252817691963830272). Also see [this video](https://twitter.com/ptrthomas/status/1265334089407541249).
 
@@ -200,7 +200,7 @@ Besides [image-driven navigation](https://github.com/intuit/karate/tree/develop/
 
 * Place this in a `tessdata` folder in the root of your Karate project folder. This is how it should look.
 
-<img src="https://user-images.githubusercontent.com/915480/83354733-317e8680-a378-11ea-9cb4-e75f8b4b9f65.png" width="500"/>
+<img width="500" src="https://user-images.githubusercontent.com/915480/83354733-317e8680-a378-11ea-9cb4-e75f8b4b9f65.png"/>
 
 Now you can enter this command in the Debug Console and hit ENTER.
 
