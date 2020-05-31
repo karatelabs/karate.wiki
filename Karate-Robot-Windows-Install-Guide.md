@@ -193,10 +193,14 @@ Note that the step-prefix (e.g. `*`, `Given`, `When` then etc. can be omitted). 
 ```
 
 ### Windows Tips
-The "[Inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspect-objects)" tool can be used to figure out how to select UI elements. One way to acquire this is to install the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/) (selecting "Windows SDK for Desktop C++ x86" should be sufficient), we hear that there may be better options such as [Accessibility Insights for Windows](https://accessibilityinsights.io/docs/en/windows/overview) so you could try that instead.
+The "[Inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspect-objects)" tool can be used to figure out how to select UI elements. One way to acquire this is to install the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/) (selecting "Windows SDK for Desktop C++ x86" should be sufficient).
+
+It seems that there may be better options such as [Accessibility Insights for Windows](https://accessibilityinsights.io/docs/en/windows/overview) so you could try or any other similar tool instead.
 
 ## Tesseract Data Files
-Besides [image-driven navigation](https://github.com/intuit/karate/tree/develop/karate-robot#image-locators) Karate Robot has experimental support for OCR (Optical Character Recognition) that can be useful in case there is no other way you could find to "select" an element or control, possibly because it is a UI framework that Windows does not support. For this to work, you need to separately download some data files. You can [read the documentation for details](https://github.com/intuit/karate/tree/develop/karate-robot#ocr-locators), but for now we will just use the defaults for "English" and just add a single data-file in a pre-defined (default) directory.
+Besides [image-driven navigation](https://github.com/intuit/karate/tree/develop/karate-robot#image-locators) Karate Robot has experimental support for OCR (Optical Character Recognition) that can be useful in case there is no other way you could find to "select" an element or control, possibly because it is a UI framework that Windows has limited support for.
+
+For the OCR support to work, you need to separately download some data files. You can [read the documentation for details](https://github.com/intuit/karate/tree/develop/karate-robot#ocr-locators), but for now we will just use the defaults for "English" and just add a single data-file in a pre-defined (default) directory.
 
 * Download [`eng.traineddata`](https://github.com/tesseract-ocr/tessdata_fast/raw/master/eng.traineddata) from the [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) data-set.
 
@@ -216,6 +220,9 @@ You should see Karate attempt to OCR-scan the "active" window for text:
 
 <img width="500" src="https://user-images.githubusercontent.com/915480/83354992-2298d380-a37a-11ea-858a-6902ba99a6dc.png"/>
 
-For convenience an additional Window will appear with details so that you can study it at leisure. There may be some more work needed to make this more accurate and robust, please contribute if you can !
+For convenience an additional Window will appear with details so that you can study it at leisure.
 
 <img width="500" src="https://user-images.githubusercontent.com/915480/83355103-c1253480-a37a-11ea-9128-2c28bdba6e4c.png"/>
+
+### Please Contribute !
+There may be some more work needed to make the OCR capabilities more accurate and robust, please do contribute if you can !
