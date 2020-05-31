@@ -41,7 +41,7 @@ Once done, open a *fresh* `cmd` terminal Window and make sure that Java is insta
 
 
 ## Download Karate
-Download the [Karate ZIP Release](https://github.com/intuit/karate/wiki/ZIP-Release) and extract it to a folder of your choice.
+Download the [Karate ZIP Release](https://github.com/intuit/karate/wiki/ZIP-Release#downloading) and extract it to a folder of your choice.
 
 > currently 0.9.6.RC3 is available
 
