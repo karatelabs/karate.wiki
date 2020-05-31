@@ -126,7 +126,7 @@ Note how you can click on `Karate Run` at the top of the file to run a test. You
 
 ### Change Default Shell
 
-This is because Visual Studio Code uses "powershell" by default instead of "cmd.exe" which is what we need. There is an easy way to set this. Click on the "Task" crop-down you see in the bottom "Terminal" tab and you should see an option to "Select Default Shell" like you see above.
+This is because Visual Studio Code uses "powershell" by default instead of "cmd.exe" which is what we need. There is an easy way to set this. Click on the "Task" drop-down you see in the bottom "Terminal" tab and you should see an option to "Select Default Shell" like you see above.
 
 And now you can choose `cmd.exe`.
 
