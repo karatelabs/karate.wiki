@@ -139,8 +139,28 @@ Now try clicking again on "Karate Run" in the `Feature:` and it should work. Not
 <img src="https://user-images.githubusercontent.com/915480/83353950-a4d1c980-a373-11ea-80de-07993522376e.png" width="700"/>
 
 ### Debug Mode
-This is a must for writing and maintaining tests and one of the best things about the IDE support. Try clicking on "Karate Debug".
+This is a must for writing and maintaining tests and one of the best things about the IDE support. Try clicking on "Karate Debug". This one-time prompt to select a "Debug Configuration" will come up. You can choose `Karate (debug)`.
 
+<img src="https://user-images.githubusercontent.com/915480/83353992-fed28f00-a373-11ea-932d-c18fac97de45.png"/>
 
+You don't have to change the default "Launch Configuration" that will be created. You can close this `launch.json` tab now and get back to the feature file.
 
+<img src="https://user-images.githubusercontent.com/915480/83354043-448f5780-a374-11ea-957f-c4f9ecfdb8c0.png"/>
 
+Now try "Karate Debug" again, but this time before you do anything, set a break-point, see the red-dot on line 12 below.
+
+<img src="https://user-images.githubusercontent.com/915480/83354119-a94ab200-a374-11ea-8dac-e1e59455e8ff.png"/>
+
+And as we expect, Karate will stop at the break-point like seen below.
+
+<img src="https://user-images.githubusercontent.com/915480/83354153-e020c800-a374-11ea-86eb-11bb5d28061c.png"/>
+
+Now you can do some interesting things. Find the "Debug Console" tab in the bottom pane (click on the "..." icon if needed) and type `highlightAll('//button')`
+
+<img src="https://user-images.githubusercontent.com/915480/83354299-663d0e80-a375-11ea-99e6-6c1f1cee8acf.png"/>
+
+Hit ENTER and you should see this. You can try other commands such as `highlight('6')`. Any Karate step should work. You can see how this is extremely useful for building or troubleshooting tests.
+
+<img src="https://user-images.githubusercontent.com/915480/83354329-9e445180-a375-11ea-83d2-d9ac42782ba6.png"/>
+
+## Tesseract Data Files
