@@ -88,9 +88,13 @@ Here's what the "old" calculator test in action looks like:
 ## Install Visual Studio Code
 Download it from [https://code.visualstudio.com/](https://code.visualstudio.com/).
 
+### Install the Karate Runner
+
 After installing, open Visual Studio Code and go to "Extensions" (the last vertical tab on the left). You can type "karate" to find the [Karate Runner](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) extension.
 
 <img src="https://user-images.githubusercontent.com/915480/83353145-1d358c00-a36e-11ea-9b1d-22c9c8d268ba.png"/>
+
+### Change Command Line Settings
 
 Click on "Install". After that you should see the "gear" icon, click on it to edit some extra settings needed for Karate Robot. Choose the "Extension Settings" option from the menu.
 
@@ -118,8 +122,25 @@ Note how you can click on `Karate Run` at the top of the file to run a test. You
 
 <img src="https://user-images.githubusercontent.com/915480/83353616-60ddc500-a371-11ea-9b08-b60df03cb0a2.png"/>
 
+### Change Default Shell
+
 This is because Visual Studio Code uses "powershell" by default instead of "cmd.exe" which is what we need. There is an easy way to set this. Click on the "Task" crop-down you see in the bottom "Terminal" tab and you should see an option to "Select Default Shell" like you see above.
 
 And now you can choose `cmd.exe`.
 
 <img src="https://user-images.githubusercontent.com/915480/83353667-c2059880-a371-11ea-8b84-a19df8b0b4d9.png"/>
+
+You can change this any time by going to File --> Preferences --> Settings and searching for "terminal windows"
+
+<img src="https://user-images.githubusercontent.com/915480/83353721-304a5b00-a372-11ea-9558-479110995fce.png"/>
+
+Now try clicking again on "Karate Run" in the `Feature:` and it should work. Note that you can see reports in the `target/surefire-reports` folder - which even includes screenshots if requested as part of the test-script.
+
+<img src="https://user-images.githubusercontent.com/915480/83353950-a4d1c980-a373-11ea-80de-07993522376e.png" width="700"/>
+
+### Debug Mode
+This is a must for writing and maintaining tests and one of the best things about the IDE support. Try clicking on "Karate Debug".
+
+
+
+
