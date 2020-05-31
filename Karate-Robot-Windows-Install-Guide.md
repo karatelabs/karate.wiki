@@ -32,7 +32,7 @@ Here, clearly Java is not present:
 
 So to get Java, go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this. Java 8 is preferred, and you can download what is being shown here.
 
-Note that a Java Runtime Environment (JRE) is sufficient and you do not need a JDK (Java Development Kit). But if you already have one and [`java.exe` is in `PATH`](https://www.java.com/en/download/help/path.xml) that should be enough.
+Note that a Java Runtime Environment (JRE) is sufficient and you do not need a JDK (Java Development Kit). But if you already have one and [`java.exe` is in the `PATH`](https://www.java.com/en/download/help/path.xml) that should be enough.
 
 <img width="800" src="https://user-images.githubusercontent.com/915480/83351887-764cf200-a365-11ea-8257-e135d7c48349.png"/>
 
