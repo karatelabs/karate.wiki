@@ -80,3 +80,46 @@ Or if it is the "old" version of the Windows Calculator, use this:
 ```
 karate src/demo/robot/calc-old.feature
 ```
+
+Here's what the "old" calculator test in action looks like:
+
+<img src="https://user-images.githubusercontent.com/915480/83353046-689b6a80-a36d-11ea-9883-085a3591c073.png"/>
+
+## Install Visual Studio Code
+Download it from [https://code.visualstudio.com/](https://code.visualstudio.com/).
+
+After installing, open Visual Studio Code and go to "Extensions" (the last vertical tab on the left). You can type "karate" to find the [Karate Runner](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) extension.
+
+<img src="https://user-images.githubusercontent.com/915480/83353145-1d358c00-a36e-11ea-9b1d-22c9c8d268ba.png"/>
+
+Click on "Install". After that you should see the "gear" icon, click on it to edit some extra settings needed for Karate Robot. Choose the "Extension Settings" option from the menu.
+
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/915480/83353369-cfba1e80-a36f-11ea-976f-dc6fdab9c040.png"/>
+
+Scroll down to find this setting called "Command Line Args"
+
+<img src="https://user-images.githubusercontent.com/915480/83353431-33444c00-a370-11ea-9472-2c53c877f8a3.png"/>
+
+Change it to add `karate-robot.jar`. The whole line would be:
+
+```
+java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main
+```
+
+<img src="https://user-images.githubusercontent.com/915480/83353491-8b7b4e00-a370-11ea-808a-d385c0f57df3.png"/>
+
+Now the IDE is ready to open Karate projects and files and run and even debug tests. Go to `File --> Open Folder` and browse to the Karate / project folder.
+
+Here we have also opened the `calc.feature` (or `calc-old.feature`).
+
+<img src="https://user-images.githubusercontent.com/915480/83353542-f75db680-a370-11ea-9316-4fdca9765876.png"/>
+
+Note how you can click on `Karate Run` at the top of the file to run a test. You can try it now, but you will get this error.
+
+<img src="https://user-images.githubusercontent.com/915480/83353616-60ddc500-a371-11ea-9b08-b60df03cb0a2.png"/>
+
+This is because Visual Studio Code uses "powershell" by default instead of "cmd.exe" which is what we need. There is an easy way to set this. Click on the "Task" crop-down you see in the bottom "Terminal" tab and you should see an option to "Select Default Shell" like you see above.
+
+And now you can choose `cmd.exe`.
+
+<img src="https://user-images.githubusercontent.com/915480/83353667-c2059880-a371-11ea-8b84-a19df8b0b4d9.png"/>
