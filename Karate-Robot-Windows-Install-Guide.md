@@ -227,6 +227,6 @@ For convenience an additional Window will appear with details so that you can st
 There may be some more work needed to make the OCR capabilities more accurate and robust, please do contribute if you can !
 
 ## Karate Robot Documentation
-Note that wnen using an RC release, the latest documentation would be in the `develop` branch:
+Note that when using an RC release, the latest documentation would be in the `develop` branch:
 
 [https://github.com/intuit/karate/tree/develop/karate-robot](https://github.com/intuit/karate/tree/develop/karate-robot)
