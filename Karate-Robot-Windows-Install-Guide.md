@@ -84,6 +84,8 @@ Here's what the "old" calculator test in action looks like:
 
 <img width="800" src="https://user-images.githubusercontent.com/915480/83353046-689b6a80-a36d-11ea-9883-085a3591c073.png"/>
 
+So at this point you can create and run Karate tests for Windows applications ! But to really get productive, we recommend that you use the Visual Studio Code IDE support.
+
 ## Install Visual Studio Code
 Download it from [https://code.visualstudio.com/](https://code.visualstudio.com/).
 
@@ -167,7 +169,7 @@ Note that you can even [step *back* and edit & hot-reload steps](https://twitter
 ### Pre-Step Hook
 This is needed when using Karate-Robot for desktop automation and when you use the Karate-Runner in debug mode. Most of the time, Karate-Robot expects a particular application-window to be "in focus" and visible, and on top of all other windows. But when you use the debug actions such as [step-forward], [continue] etc. after hitting a break-point - the Visual Studio Code window would be the one having "focus" instead.
 
-So there needs to be a way to tell Karate to "flip" focus back to the AUT (Application Under Test). This can be easily done - as Karate has a way to execute any arbitrary script *before* resuming execution when in debug mode. And typically, the most effective way is to trigger an `ALT+TAB` [input](https://github.com/intuit/karate/tree/master/karate-robot#robotinput) sequence.
+So there needs to be a way to tell Karate to "flip" focus back to the AUT (Application Under Test). This can be easily done - as Karate has a way to execute any arbitrary script *before* resuming execution when in debug mode. And typically, the most effective way is to trigger an `ALT+TAB` [input](https://github.com/intuit/karate/tree/develop/karate-robot#input) sequence.
 
 The Visual Studio Code Launch Configuration (`.vscode/launch.json`) for the [Karate Debug Server](https://github.com/intuit/karate/wiki/Debug-Server) takes an optional `debugPreStep` parameter. For example, this is the configuration that can switch focus to the previously most recently focused window:
 
@@ -223,3 +225,8 @@ For convenience an additional Window will appear with details so that you can st
 
 ### Please Contribute !
 There may be some more work needed to make the OCR capabilities more accurate and robust, please do contribute if you can !
+
+## Karate Robot Documentation
+Note that wnen using an RC release, the latest documentation would be in the `develop` branch:
+
+[https://github.com/intuit/karate/tree/develop/karate-robot](https://github.com/intuit/karate/tree/develop/karate-robot)
