@@ -3,6 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-07-02* | [Full-Stack Test Automation with Karate](https://www.wurreka.com/ict/virtual-conference/architecture/session/full-stack-test-automation-with-karate) <br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-05-31 | [KarateDSL — Automation testing made simple - E02](https://medium.com/@nadeeraderaniyagala/karatedsl-automation-testing-made-simple-e02-2de93182b666) <br/>blog post by [Nadeera Deraniyagala](https://www.linkedin.com/in/nadeera-deraniyagala/)
 2020-05-28 | [Test Automation and Digital QA Summit 2020](https://www.testingmind.com/event/test-automation-digital-qa-summit-sydney-2020/) <br/>[session](https://www.linkedin.com/posts/lgangaiah_sydney-activity-6671956895760175104-HPDE) by [Lokesh Gangaiah](https://www.linkedin.com/in/lgangaiah)
 2020-05-23 | [APIのテスト自動化ツール「Karate」を使ってみる](https://reasonable-code.com/karate/) <br/>blog / tutorial by [@donchan922](https://twitter.com/donchan922)
 2020-05-20 | [Karate for Selenium users](https://medium.com/@mneiferbag/karate-for-selenium-users-875a165823ee) <br/>blog post and evaluation by [Markus Neifer](https://www.linkedin.com/in/mneifer/)
@@ -15,7 +16,7 @@ Date | Info
 2020-05-05 | [Automation and Performance Testing Using Karate](https://medium.com/expedia-group-tech/automation-and-performance-testing-using-karate-3e93536f3c53) <br/>blog post by [Brijesh Kumar](https://twitter.com/kumarbrij001) of [Expedia](https://twitter.com/ExpediaGroupEng)
 2020-04-30 | [Test-Framework Karate: APIs automatisiert testen](https://jaxenter.de/frameworks/test-framework-karate-94798) <br/>article in [JaxEnter.de](https://twitter.com/jaxenter) by [Alexander Frommelt](https://jax.de/speaker/alexander-frommelt/)
 2020-04-21 | [API Testing: Kicking Butt With Karate](https://www.meetup.com/Ministry-of-Testing-Columbus/events/268707319/) / [Video](https://youtu.be/SPXp3JM7isU)<br/>[Ministry of Testing Columbus (OH)](https://www.meetup.com/Ministry-of-Testing-Columbus) talk by [Dennis Whalen](https://twitter.com/dwwhalen)
-2020-04-19 | [KarateDSL — Automation testing made simple](https://medium.com/@nadeeraderaniyagala/karatedsl-automation-testing-made-simple-s01e01-e8d09124909f) <br/>blog post by [Nadeera Deraniyagala](https://www.linkedin.com/in/nadeera-deraniyagala/)
+2020-04-19 | [KarateDSL — Automation testing made simple - E01](https://medium.com/@nadeeraderaniyagala/karatedsl-automation-testing-made-simple-s01e01-e8d09124909f) <br/>blog post by [Nadeera Deraniyagala](https://www.linkedin.com/in/nadeera-deraniyagala/)
 2020-04-19 | [API testing with karate](https://www.rajith.me/2020/04/api-testing-with-karate.html) <br/>blog post and tutorial code by [Rajith Konara](https://twitter.com/RajithKonara)
 2020-04-14 | [How to use Karate while Microservices testing](https://www.charterglobal.com/how-to-use-karate-while-microservices-testing/) <br/>article by [Charter Global](https://www.charterglobal.com)
 2020-04-09 | [Karate API automation](https://medium.com/@sonaldwivedi/karate-api-automation-c26ded47d674) <br/>blog / tutorial with code by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
