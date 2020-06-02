@@ -1,7 +1,7 @@
 To make this a comprehensive guide, this will take you through the process of installing [Karate Robot](https://github.com/intuit/karate/tree/develop/karate-robot) on a freshly provisioned Windows box from [AWS](https://aws.amazon.com/windows). You may be able to skip some of the steps (e.g. installing Java) depending on what already exists in your environment.
 
 The main pre-requisites are
-* a 64-bit Windows OS
+* a 64-bit Windows OS (32-bit may work, please let us know !)
 * a Java Runtime Environment (JRE, 32-bit will work !)
 * the Karate binaries (`karate.jar` and `karate-robot.jar`)
 * Visual Studio Code (with the Karate Runner plugin)
