@@ -2,7 +2,7 @@ To make this a comprehensive guide, this will take you through the process of in
 
 The main pre-requisites are
 * a 64-bit Windows OS
-* a 64-bit Java Runtime
+* a Java Runtime Environment (JRE, 32-bit will work !)
 * the Karate binaries (`karate.jar` and `karate-robot.jar`)
 * Visual Studio Code (with the Karate Runner plugin)
 * Tesseract Data Files (optional)
