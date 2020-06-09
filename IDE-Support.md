@@ -27,7 +27,7 @@ The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslot
 The best part about this plugin is a "native" step-through and debug experience ([see video](https://twitter.com/KarateDSL/status/1167533484560142336)). You can even step *back* during a session, re-play steps and *even* edit and hot-reload code at the same time ! 
 
 To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest the following extensions. To configure, go to the `View Menu` -> `Extensions`.
-* [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) (required for debug support to work)
+
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 
 # Other Useful Links
