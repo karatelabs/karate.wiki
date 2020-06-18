@@ -127,7 +127,7 @@ Note how you can click on `Karate Run` at the top of the file to run a test. You
 
 This is because Visual Studio Code uses "powershell" by default instead of "cmd.exe" which is what we need. There is an easy way to set this. Click on the "Task" drop-down you see in the bottom "Terminal" tab and you should see an option to "Select Default Shell" like you see above.
 
-> If you really need to use PowerShell, you can try by modifying the [Command Line Settings](#change-command-line-settings) to have the `-cp` (classpath) argument within single-quotes: e.g. `java -cp karate.jar:karate-robot.jar com.intuit.karate.Main`
+> If you really need to use PowerShell, you can try by modifying the [Command Line Settings](#change-command-line-settings) to have the `-cp` (classpath) argument within single-quotes: e.g. `java -cp 'karate.jar:karate-robot.jar;.' com.intuit.karate.Main`
 
 And now you can choose `cmd.exe`.
 
