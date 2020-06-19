@@ -3,6 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-07-02* | [Full-Stack Test Automation with Karate](https://www.wurreka.com/ict/virtual-conference/architecture/session/full-stack-test-automation-with-karate) <br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-06-19 | [Powerful GraphQL Automated Test With Karate](https://dnomyar.dev//karate/automated%20test/karate-graphql/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
 2020-06-14 | [Karate İle Api Testi ve Raporlama](https://medium.com/@tugceakin/karate-i%CC%87le-api-testi-ve-raporlama-341031fd79b5) <br/>blog post and sample code by [Tuğçe Akın](https://twitter.com/tugcee_akin)
 2020-06-07 | [Jenkins Integration using Karate DSL](https://medium.com/@knoldus/jenkins-integration-using-karate-dsl-591f9a6a7683) <br/>blog post by the team at [Knoldus](https://twitter.com/Knolspeak)
 2020-06-04 | [Ceinture noire en test API ? Passez au Dan supérieur avec Karate](https://blog.ineat-group.com/2020/06/ceinture-noire-en-test-api-passez-au-dan-superieur-avec-karate/) <br/>blog / review by [Mathias DEREMER-ACCETTONE](https://twitter.com/mderacc) of [INEAT](https://twitter.com/IneatLab)
