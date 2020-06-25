@@ -3,6 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-07-02* | [Full-Stack Test Automation with Karate](https://www.wurreka.com/ict/virtual-conference/architecture/session/full-stack-test-automation-with-karate) <br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-06-23 | [Testing GraphQL API](https://blog.testproject.io/2020/06/23/testing-graphql-api/) <br/>blog post comparing API testing tools by [Manoj Kumar](https://twitter.com/manoj9788)
 2020-06-19 | [Powerful GraphQL Automated Test With Karate](https://dnomyar.dev//karate/automated%20test/karate-graphql/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
 2020-06-14 | [Karate İle Api Testi ve Raporlama](https://medium.com/@tugceakin/karate-i%CC%87le-api-testi-ve-raporlama-341031fd79b5) <br/>blog post and sample code by [Tuğçe Akın](https://twitter.com/tugcee_akin)
 2020-06-07 | [Jenkins Integration using Karate DSL](https://medium.com/@knoldus/jenkins-integration-using-karate-dsl-591f9a6a7683) <br/>blog post by the team at [Knoldus](https://twitter.com/Knolspeak)
