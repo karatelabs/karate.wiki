@@ -3,7 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-07-02* | [Full-Stack Test Automation with Karate](https://www.wurreka.com/ict/virtual-conference/architecture/session/full-stack-test-automation-with-karate) <br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
-2020-06-29 | [](https://youtu.be/n8tKyg4KKmw) <br/>YouTube video / tech-talk by [Andrés Favre](https://www.linkedin.com/in/andr%C3%A9s-favre-965b8793) of [Oktana](https://twitter.com/oktanacorp)
+2020-06-29 | [Learning Workshop - API testing with Karate](https://youtu.be/n8tKyg4KKmw) <br/>YouTube video / tech-talk by [Andrés Favre](https://www.linkedin.com/in/andr%C3%A9s-favre-965b8793) of [Oktana](https://twitter.com/oktanacorp)
 2020-06-23 | [Testing GraphQL API](https://blog.testproject.io/2020/06/23/testing-graphql-api/) <br/>blog post comparing API testing tools by [Manoj Kumar](https://twitter.com/manoj9788)
 2020-06-23 | [Reusing Karate Tests as Performance Test](https://dnomyar.dev/karate/automated%20test/performance%20test/karate-perf-test/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
 2020-06-19 | [Powerful GraphQL Automated Test With Karate](https://dnomyar.dev//karate/automated%20test/karate-graphql/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
