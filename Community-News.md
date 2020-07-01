@@ -8,6 +8,7 @@ Date | Info
 2020-06-23 | [Reusing Karate Tests as Performance Test](https://dnomyar.dev/karate/automated%20test/performance%20test/karate-perf-test/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
 2020-06-19 | [Powerful GraphQL Automated Test With Karate](https://dnomyar.dev//karate/automated%20test/karate-graphql/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
 2020-06-14 | [Karate İle Api Testi ve Raporlama](https://medium.com/@tugceakin/karate-i%CC%87le-api-testi-ve-raporlama-341031fd79b5) <br/>blog post and sample code by [Tuğçe Akın](https://twitter.com/tugcee_akin)
+2020-06-09 | [Karate vs Cucumber + RestAssured](https://otus.ru/nest/post/1449/) comparison (Russian) by Анна at [OTUS.ru](https://otus.ru)
 2020-06-07 | [Jenkins Integration using Karate DSL](https://medium.com/@knoldus/jenkins-integration-using-karate-dsl-591f9a6a7683) <br/>blog post by the team at [Knoldus](https://twitter.com/Knolspeak)
 2020-06-04 | [Ceinture noire en test API ? Passez au Dan supérieur avec Karate](https://blog.ineat-group.com/2020/06/ceinture-noire-en-test-api-passez-au-dan-superieur-avec-karate/) <br/>blog / review by [Mathias DEREMER-ACCETTONE](https://twitter.com/mderacc) of [INEAT](https://twitter.com/IneatLab)
 2020-06-03 | [Karate Framework: Let's Make API Tests Green Again](https://devsday.ru/blog/details/18929) <br/>blog post by [Serhii Zabolenny](https://dzone.com/users/4362682/serhii-zabolenny.html) at [DevDays.ru](https://devsday.ru/)
