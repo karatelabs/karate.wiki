@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-08-17 | [Automation testing made simple by Karate DSL :)](https://www.linkedin.com/pulse/automation-testing-made-simple-karate-dsl-nikhil-gaikwad) <br/>blog post and sample code by [Nikhil Gaikwad](https://www.linkedin.com/in/nikhil-gaikwad-7ng10?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BsEtranbuRuKZELm14Gii%2Fg%3D%3D)
 2020-07-25 | [Reusing Fragments and Autogenerate GraphQL Queries Using Karate](https://dnomyar.dev//karate/automated%20test/graphql/auto-generate-grapql-queries-karate/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
 2020-07-18 | [Perform Data Manipulations in Karate DSL](https://medium.com/@priyankab85/perform-data-manipulations-in-karate-dsl-ac4a2fe61c9f) <br/>blog post and code by [Priyanka Brahmane](https://www.linkedin.com/in/priyanka-b-a32425bb/)
 2020-07-09 | [UI Test Automation Reimagined](https://twitter.com/IntuitIN/status/1280014892167098368) <br/>[Intuit India](https://twitter.com/IntuitIN) Virtual Tech Talk by [Peter Thomas](https://twitter.com/ptrthomas)
