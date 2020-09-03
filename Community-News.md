@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-09-02 | [Karate with Gatling](https://blog.knoldus.com/karate-with-gatling/) - blog post by the team at [Knoldus](https://twitter.com/Knolspeak)
 2020-08-25 | [オープンソースのフレームワーク「Karate」](https://logmi.jp/tech/articles/323169#s1) <br/>part of article / series by [Hiroyuki Ito](https://twitter.com/hageyahhoo/status/1165574306174136324) of [LINE Corp.](https://twitter.com/LINE_DEV)
 2020-08-18 | [How we simplified API testing at Haptik](https://haptik.ai/tech/how-we-simplified-api-testing-at-haptik/) <br/>blog post by [Saumil Shah](https://www.linkedin.com/in/saumil85/) of [Haptik](https://twitter.com/haptik)
 2020-08-17 | [Automation testing made simple by Karate DSL :)](https://www.linkedin.com/pulse/automation-testing-made-simple-karate-dsl-nikhil-gaikwad) <br/>blog post and sample code by [Nikhil Gaikwad](https://www.linkedin.com/in/nikhil-gaikwad-7ng10?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BsEtranbuRuKZELm14Gii%2Fg%3D%3D)
