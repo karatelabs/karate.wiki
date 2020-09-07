@@ -2,7 +2,7 @@
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (even [OpenJDK](https://openjdk.java.net/install/index.html) is fine)
 * [Eclipse](http://www.eclipse.org/downloads/) or any Java IDE that supports Maven
-  * for example in [IntelliJ](https://www.jetbrains.com/idea/download) and [NetBeans](http://netbeans.apache.org), you can [directly open a folder](https://stackoverflow.com/a/36242422/143475) with a `pom.xml` file in it as a "project", and things will *just work*
+  * for example in [IntelliJ](https://www.jetbrains.com/idea/download) and [NetBeans](http://netbeans.apache.org), you can [directly "import" a folder](https://stackoverflow.com/a/36242422/143475) with a `pom.xml` file in it as a "project", and things will *just work*
   * if you are behind a proxy, [this article may be helpful](https://www.javahelps.com/2015/08/set-proxy-for-maven-in-eclipse.html)
 * [Maven](http://maven.apache.org/) - optional, but recommended - especially to build the JAR-s / binaries
 
