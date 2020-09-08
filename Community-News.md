@@ -2,6 +2,8 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-09-07 | [Run Test Cases In Parallel & Generate Reports Using Karate Tool](https://www.softwaretestinghelp.com/karate-run-test-cases-generate-reports/) <br/>tutorial with code at [softwaretestinghelp.com](https://www.softwaretestinghelp.com/)
+2020-09-07 | [Karate Framework Tutorial: Automated API Testing With Karate](https://www.softwaretestinghelp.com/api-testing-with-karate-framework/) <br/>tutorial with code at [softwaretestinghelp.com](https://www.softwaretestinghelp.com/)
 2020-09-02 | [Karate with Gatling](https://blog.knoldus.com/karate-with-gatling/) - blog post by the team at [Knoldus](https://twitter.com/Knolspeak)
 2020-08-25 | [オープンソースのフレームワーク「Karate」](https://logmi.jp/tech/articles/323169#s1) <br/>part of article / series by [Hiroyuki Ito](https://twitter.com/hageyahhoo/status/1165574306174136324) of [LINE Corp.](https://twitter.com/LINE_DEV)
 2020-08-18 | [How we simplified API testing at Haptik](https://haptik.ai/tech/how-we-simplified-api-testing-at-haptik/) <br/>blog post by [Saumil Shah](https://www.linkedin.com/in/saumil85/) of [Haptik](https://twitter.com/haptik)
