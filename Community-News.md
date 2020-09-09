@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-09-12 | [API Automation with Karate DSL Directly in VS Code](https://twitter.com/KarateDSL/status/1303557973646557189) <br/>[QA Challenge Accepted](https://twitter.com/qachallenge) (Bulgaria) conference talk by [Plamen Gospodinov](https://www.linkedin.com/in/plgospodinov/)
 2020-09-07 | [Run Test Cases In Parallel & Generate Reports Using Karate Tool](https://www.softwaretestinghelp.com/karate-run-test-cases-generate-reports/) <br/>tutorial with code at [softwaretestinghelp.com](https://www.softwaretestinghelp.com/)
 2020-09-07 | [Karate Framework Tutorial: Automated API Testing With Karate](https://www.softwaretestinghelp.com/api-testing-with-karate-framework/) <br/>tutorial with code at [softwaretestinghelp.com](https://www.softwaretestinghelp.com/)
 2020-09-02 | [Karate with Gatling](https://blog.knoldus.com/karate-with-gatling/) - blog post by the team at [Knoldus](https://twitter.com/Knolspeak)
