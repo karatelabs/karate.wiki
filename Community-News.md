@@ -3,6 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-09-22 | [Karate - Full-Stack Test-Automation Re-Imagined](https://www.qaatl.com/speakers/peter-thomas) <br/>[QAATL](https://twitter.com/AQAAorg) [The Future of Testing](https://www.qaatl.com) conference talk by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-09-13 | [Test Automation using Karate Framework (part 1)](https://medium.com/@sankarakatabathina/test-automation-using-karate-framework-9bf3acbc15ed) <br/>blog post by [Sankara Katabathina](https://medium.com/@sankarakatabathina)
 2020-09-12 | [API Automation with Karate DSL Directly in VS Code](https://twitter.com/KarateDSL/status/1303557973646557189) <br/>[QA Challenge Accepted](https://twitter.com/qachallenge) (Bulgaria) conference talk by [Plamen Gospodinov](https://www.linkedin.com/in/plgospodinov/)
 2020-09-07 | [Testing Async systems with Karate Testing Framework](https://thejeshgn.com/2020/09/07/testing-async-systems-with-karate-testing-framework/) <br/>blog post by [Thejesh GN](https://twitter.com/thej)
 2020-09-07 | [Run Test Cases In Parallel & Generate Reports Using Karate Tool](https://www.softwaretestinghelp.com/karate-run-test-cases-generate-reports/) <br/>tutorial with code at [softwaretestinghelp.com](https://www.softwaretestinghelp.com/)
