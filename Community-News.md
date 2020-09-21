@@ -3,6 +3,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 Date | Info
 ---- | ----
 2020-09-22 | [Karate - Full-Stack Test-Automation Re-Imagined](https://www.qaatl.com/speakers/peter-thomas) <br/>[QAATL](https://twitter.com/AQAAorg) [The Future of Testing](https://www.qaatl.com) conference talk by [Peter Thomas](https://twitter.com/ptrthomas)
+2020-09-20 | [Karate DSL: API Automation and Performance from Zero to Hero](https://www.udemy.com/course/karate-dsl-api-automation-and-performance-from-zero-to-hero/) <br/>the first [Udemy](https://twitter.com/udemy) course for Karate in English by [Artem Bondar](https://www.linkedin.com/in/artem-bondar/)
 2020-09-15 | [Getting Started with Karate - ZIP release](https://kalimoh.blogspot.com/2020/09/Getting-started-with-karate-ZIP-release.html) <br/>blog post by [Kalimoh](https://twitter.com/KalimohTraining)
 2020-09-15 | [Karate, BDD, and API Automation](https://perspectives.mobilelive.ca/blog/karate-bdd-and-api-automation) <br/>article by [Hassaan Momin](https://www.linkedin.com/in/hassaan-momin-76410742/) of [mobileLIVE](https://twitter.com/mobileLIVEinc)
 2020-09-13 | [Test Automation using Karate Framework (part 1)](https://medium.com/@sankarakatabathina/test-automation-using-karate-framework-9bf3acbc15ed) <br/>blog post by [Sankara Katabathina](https://medium.com/@sankarakatabathina)
