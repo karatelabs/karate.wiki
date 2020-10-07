@@ -2,7 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
-2020-10-06 | [API Testing Using Karate DSL](https://www.meetup.com/Test-Heads-Dublin/events/273614775/) <br/>[Test Heads Dublin](https://www.meetup.com/Test-Heads-Dublin) Meetup talk by [Stephan Meehan](https://www.linkedin.com/in/stephen-meehan-5021955/) of [Poppulo](https://twitter.com/PoppuloTech)
+2020-10-06 | [API Testing Using Karate DSL](https://www.meetup.com/Test-Heads-Dublin/events/273614775/) / [Video](https://youtu.be/eVxTUhpor6c)<br/>[Test Heads Dublin](https://www.meetup.com/Test-Heads-Dublin) Meetup talk by [Stephan Meehan](https://www.linkedin.com/in/stephen-meehan-5021955/) of [Poppulo](https://twitter.com/PoppuloTech)
 2020-09-22 | [Karate - Full-Stack Test-Automation Re-Imagined](https://www.qaatl.com/speakers/peter-thomas) <br/>[QAATL](https://twitter.com/AQAAorg) [The Future of Testing](https://www.qaatl.com) conference talk by [Peter Thomas](https://twitter.com/ptrthomas)
 2020-09-20 | [Karate DSL: API Automation and Performance from Zero to Hero](https://www.udemy.com/course/karate-dsl-api-automation-and-performance-from-zero-to-hero/) <br/>the first [Udemy](https://twitter.com/udemy) course for Karate in English by [Artem Bondar](https://www.linkedin.com/in/artem-bondar/)
 2020-09-15 | [Getting Started with Karate - ZIP release](https://kalimoh.blogspot.com/2020/09/Getting-started-with-karate-ZIP-release.html) <br/>blog post by [Kalimoh](https://twitter.com/KalimohTraining)
