@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-10-19 | [Extent Report Integration using Karate DSL](https://medium.com/@Jagannatham66/extent-report-integration-using-karate-dsl-e41a6fa61147) <br/>blog post with sample code by [Jagannatha V](https://twitter.com/Jagannatham66)
 2020-10-12 | [Karate API Automation-Assertions using matcher APIs](https://medium.com/@sonaldwivedi/karate-api-automation-assertions-using-matcher-apis-f3c9fbd96fb0) <br/>blog post by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
 2020-10-06 | [API Testing Using Karate DSL](https://www.meetup.com/Test-Heads-Dublin/events/273614775/) / [Video](https://youtu.be/eVxTUhpor6c)<br/>[Test Heads Dublin](https://www.meetup.com/Test-Heads-Dublin) Meetup talk by [Stephan Meehan](https://www.linkedin.com/in/stephen-meehan-5021955/) of [Poppulo](https://twitter.com/PoppuloTech)
 2020-09-22 | [Karate - Full-Stack Test-Automation Re-Imagined](https://www.qaatl.com/speakers/peter-thomas) <br/>[QAATL](https://twitter.com/AQAAorg) [The Future of Testing](https://www.qaatl.com) conference talk by [Peter Thomas](https://twitter.com/ptrthomas)
