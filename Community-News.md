@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-10-21 | [Karate API automation / Cucumber Reporting / Parallel execution / LogBack](https://medium.com/@sonaldwivedi/karate-api-automation-cucumber-reporting-parallel-execution-logback-3eae3887fb64) <br/>blog post by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
 2020-10-19 | [Extent Report Integration using Karate DSL](https://medium.com/@Jagannatham66/extent-report-integration-using-karate-dsl-e41a6fa61147) <br/>blog post with sample code by [Jagannatha V](https://twitter.com/Jagannatham66)
 2020-10-16 | [Appka Covid-19: case study automatizace testů](https://www.tesena.com/novinky/appka-covid-19-case-study-automatizace-testu) <br/>case study (Czech) by [Viktor Terinek](https://www.linkedin.com/in/terinek/) of [Tesena](https://www.linkedin.com/company/tesena/)
 2020-10-12 | [Karate API Automation-Assertions using matcher APIs](https://medium.com/@sonaldwivedi/karate-api-automation-assertions-using-matcher-apis-f3c9fbd96fb0) <br/>blog post by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
