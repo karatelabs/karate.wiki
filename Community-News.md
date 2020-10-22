@@ -2,7 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
-2020-10-22 | [Automatically Retrying Failed Karate Tests](https://dnomyar.dev/karate/automated%20test/retry-failed-karate-tests/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
+2020-10-22 | [Automatically Retrying Failed Karate Tests](https://dnomyar.dev/karate/automated%20test/retry-failed-karate-tests/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/sumaru90)
 2020-10-21 | [Karate API automation / Cucumber Reporting / Parallel execution / LogBack](https://medium.com/@sonaldwivedi/karate-api-automation-cucumber-reporting-parallel-execution-logback-3eae3887fb64) <br/>blog post by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
 2020-10-19 | [Extent Report Integration using Karate DSL](https://medium.com/@Jagannatham66/extent-report-integration-using-karate-dsl-e41a6fa61147) <br/>blog post with sample code by [Jagannatha V](https://twitter.com/Jagannatham66)
 2020-10-16 | [Appka Covid-19: case study automatizace testů](https://www.tesena.com/novinky/appka-covid-19-case-study-automatizace-testu) <br/>case study (Czech) by [Viktor Terinek](https://www.linkedin.com/in/terinek/) of [Tesena](https://www.linkedin.com/company/tesena/)
@@ -22,14 +22,14 @@ Date | Info
 2020-08-18 | [How we simplified API testing at Haptik](https://haptik.ai/tech/how-we-simplified-api-testing-at-haptik/) <br/>blog post by [Saumil Shah](https://www.linkedin.com/in/saumil85/) of [Haptik](https://twitter.com/haptik)
 2020-08-17 | [Automation testing made simple by Karate DSL :)](https://www.linkedin.com/pulse/automation-testing-made-simple-karate-dsl-nikhil-gaikwad) <br/>blog post and sample code by [Nikhil Gaikwad](https://www.linkedin.com/in/nikhil-gaikwad-7ng10?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BsEtranbuRuKZELm14Gii%2Fg%3D%3D)
 2020-07-29 | [API Testing with the Karate Framework](https://www.oktana.com/api-testing-using-karate-framework/) <br/>blog post by [Andrés Favre](https://www.linkedin.com/in/andr%C3%A9s-favre-965b8793) of [Oktana](https://twitter.com/oktanacorp)
-2020-07-25 | [Reusing Fragments and Autogenerate GraphQL Queries Using Karate](https://dnomyar.dev//karate/automated%20test/graphql/auto-generate-grapql-queries-karate/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
+2020-07-25 | [Reusing Fragments and Autogenerate GraphQL Queries Using Karate](https://dnomyar.dev//karate/automated%20test/graphql/auto-generate-grapql-queries-karate/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/sumaru90)
 2020-07-18 | [Perform Data Manipulations in Karate DSL](https://medium.com/@priyankab85/perform-data-manipulations-in-karate-dsl-ac4a2fe61c9f) <br/>blog post and code by [Priyanka Brahmane](https://www.linkedin.com/in/priyanka-b-a32425bb/)
 2020-07-09 | [UI Test Automation Reimagined](https://twitter.com/IntuitIN/status/1280014892167098368) <br/>[Intuit India](https://twitter.com/IntuitIN) Virtual Tech Talk by [Peter Thomas](https://twitter.com/ptrthomas)
 2020-07-02 | [Full-Stack Test Automation with Karate](https://www.wurreka.com/ict/virtual-conference/architecture/session/full-stack-test-automation-with-karate) <br/>[GIDS 2020](https://twitter.com/developersummit) session by [Peter Thomas](https://twitter.com/ptrthomas)
 2020-06-29 | [Learning Workshop - API testing with Karate](https://youtu.be/n8tKyg4KKmw) <br/>YouTube video / tech-talk by [Andrés Favre](https://www.linkedin.com/in/andr%C3%A9s-favre-965b8793) of [Oktana](https://twitter.com/oktanacorp)
 2020-06-23 | [Testing GraphQL API](https://blog.testproject.io/2020/06/23/testing-graphql-api/) <br/>blog post comparing API testing tools by [Manoj Kumar](https://twitter.com/manoj9788)
-2020-06-23 | [Reusing Karate Tests as Performance Test](https://dnomyar.dev/karate/automated%20test/performance%20test/karate-perf-test/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
-2020-06-19 | [Powerful GraphQL Automated Test With Karate](https://dnomyar.dev//karate/automated%20test/karate-graphql/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/wongpuyuh)
+2020-06-23 | [Reusing Karate Tests as Performance Test](https://dnomyar.dev/karate/automated%20test/performance%20test/karate-perf-test/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/sumaru90)
+2020-06-19 | [Powerful GraphQL Automated Test With Karate](https://dnomyar.dev//karate/automated%20test/karate-graphql/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/sumaru90)
 2020-06-14 | [Karate İle Api Testi ve Raporlama](https://medium.com/@tugceakin/karate-i%CC%87le-api-testi-ve-raporlama-341031fd79b5) <br/>blog post and sample code by [Tuğçe Akın](https://twitter.com/tugcee_akin)
 2020-06-09 | [Karate vs Cucumber + RestAssured](https://otus.ru/nest/post/1449/) comparison (Russian) by Анна at [OTUS.ru](https://otus.ru)
 2020-06-07 | [Jenkins Integration using Karate DSL](https://medium.com/@knoldus/jenkins-integration-using-karate-dsl-591f9a6a7683) <br/>blog post by the team at [Knoldus](https://twitter.com/Knolspeak)
