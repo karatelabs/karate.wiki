@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-10-23 | [APIs at Ridgeline](https://medium.com/ridgeline/apis-at-ridgeline-edac4d48d544) - Karate being used for GraphQL <br/>blog post by [Timophey Zaitsev](https://www.linkedin.com/in/tzaitsev/) of [RidgeLine](https://www.ridgelineapps.com/)
 2020-10-22 | [Automatically Retrying Failed Karate Tests](https://dnomyar.dev/karate/automated%20test/retry-failed-karate-tests/) <br/>blog post by [Raymond L Sumargo](https://twitter.com/sumaru90)
 2020-10-21 | [Karate API automation / Cucumber Reporting / Parallel execution / LogBack](https://medium.com/@sonaldwivedi/karate-api-automation-cucumber-reporting-parallel-execution-logback-3eae3887fb64) <br/>blog post by [Sonal Dwivedi](https://medium.com/@sonaldwivedi)
 2020-10-19 | [Extent Report Integration using Karate DSL](https://medium.com/@Jagannatham66/extent-report-integration-using-karate-dsl-e41a6fa61147) <br/>blog post with sample code by [Jagannatha V](https://twitter.com/Jagannatham66)
