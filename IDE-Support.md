@@ -24,7 +24,9 @@ You can choose to install just syntax support such as [this one](https://marketp
 ### VS Code Karate Plugin
 The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota supports the [stand alone JAR executable](https://github.com/intuit/karate/wiki/Karate-UI) ([see video](https://twitter.com/KarateDSL/status/1149828960101924864)). It also works with standard Maven projects (or Gradle projects with some tweaks) and you can switch between other Java IDE-s if you want.
 
-The best part about this plugin is a "native" step-through and debug experience ([see video](https://twitter.com/KarateDSL/status/1167533484560142336)). You can even step *back* during a session, re-play steps and *even* edit and hot-reload code at the same time ! 
+The best part about this plugin is a "native" step-through and debug experience ([see video](https://twitter.com/KarateDSL/status/1167533484560142336)). You can even step *back* during a session, re-play steps and *even* edit and hot-reload code at the same time !
+
+If you run into issues, you can find additional instructions here: [Karate Robot Windows Install Guide](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#install-visual-studio-code) - and note that a common source of problems is using Powershell which is the "Default Shell" for VS Code. [Switch to `cmd` instead](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#change-default-shell).
 
 To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest the following extension if you use Java + Maven. To configure, go to the `View Menu` -> `Extensions`.
 
