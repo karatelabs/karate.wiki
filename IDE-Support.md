@@ -26,7 +26,7 @@ The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslot
 
 The best part about this plugin is a "native" step-through and debug experience ([see video](https://twitter.com/KarateDSL/status/1167533484560142336)). You can even step *back* during a session, re-play steps and *even* edit and hot-reload code at the same time !
 
-If you run into issues, you can find additional instructions here: [Karate Robot Windows Install Guide](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#install-visual-studio-code) - and note that a common source of problems is using Powershell which is the "Default Shell" for VS Code. [Switch to `cmd` instead](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#change-default-shell).
+If you run into issues, you can find additional instructions here: [Karate Robot Windows Install Guide](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#install-visual-studio-code) - and note that a common source of problems is due to Powershell being the "Default Shell" for VS Code. [Switch to `cmd` instead](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#change-default-shell) to avoid problems.
 
 To get the best experience after installing [Visual Studio Code](https://code.visualstudio.com) we suggest the following extension if you use Java + Maven. To configure, go to the `View Menu` -> `Extensions`.
 
