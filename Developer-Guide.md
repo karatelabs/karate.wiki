@@ -55,7 +55,7 @@ Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "
 docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-8 mvn clean install -P pre-release -pl -karate-robot
 ```
 
-Again, if unit-tests fail (they ideally should not, and if you see some that do, please help us fix those !) you can add `-DskipTests`. This command should work for all Java versions, for e.g. instead of `maven:3-jdk-8`, use `maven:3-jdk-11`
+Again, if unit-tests fail (they ideally should not, and if you see some that do, please help us fix those !) you can add `-DskipTests`. This command should work for all Java versions, for e.g. instead of [`maven:3-jdk-8`, use `maven:3-jdk-11`](https://hub.docker.com/_/maven)
 
 Here is an example if you only want to build `karate-junit5` and for Java 11:
 
