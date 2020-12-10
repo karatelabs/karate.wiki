@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-12-09 | [Simple Automated scripts with Karate: Database connection example](https://luis-aguirre.medium.com/simple-automated-scripts-with-karate-framework-database-connection-example-d8f6e11466d6) <br/>blog post by [Luís Aguirre](https://www.linkedin.com/in/lu%C3%ADs-aguirre-bb839a33/)
 2020-12-07 | [Getting Started With Karate API Testing Framework](https://software-that-matters.com/2020/11/25/the-definitive-karate-api-testing-framework-getting-started-guide/) <br/>detailed guide and tutorial (especially for Gradle users) by [Peter Quiel](https://twitter.com/peter_quiel)
 2020-11-13 | [Karate](https://www.testingmind.com/event/testautomationsummit20-philippines-virtual/agenda/) - a [Test Automation & digital QA Virtual Summit 2020](https://www.testingmind.com/event/testautomationsummit20-philippines-virtual/)<br/>talk by [Lokesh Gangaiah](https://twitter.com/itslokesh19)
 2020-11-12 | [Automatización de pruebas con Karate (I)](https://www.sngular.com/es/automatizacion-de-pruebas-con-karate-i/) <br/>article by [Patricia Mateo](https://www.linkedin.com/in/patricia-mateo-vega-561a0815a/) of [Sngular](https://twitter.com/sngular)
