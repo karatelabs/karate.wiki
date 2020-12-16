@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-12-16 | [Karateに性能試験とUI試験を任せてみる](https://acro-engineer.hatenablog.com/entry/2020/12/16/090000) <br/>by [@kareyama_r](https://twitter.com/kareyama_r) on using Karate for performance *and* UI testing at the same time !
 2020-12-16 | [Primer on Automated Testing With Karate DSL](https://dev.to/chaudharydeepak/primer-on-automated-testing-with-karate-dsl-11m8) <br/>article by [Deepak Chaudhary](https://www.linkedin.com/in/deepakchaudhary08/)
 2020-12-14 | [(YouTube) Getting Started with Karate DSL](https://youtu.be/FEGkKi-1P2k) <br/>talk by [Sparsh Bhardwaj](https://www.linkedin.com/in/sparsh-bhardwaj-7802741b4/) of [Knoldus Inc](https://twitter.com/Knolspeak)
 2020-12-09 | [Simple Automated scripts with Karate: Database connection example](https://luis-aguirre.medium.com/simple-automated-scripts-with-karate-framework-database-connection-example-d8f6e11466d6) <br/>blog post by [Luís Aguirre](https://www.linkedin.com/in/lu%C3%ADs-aguirre-bb839a33/)
