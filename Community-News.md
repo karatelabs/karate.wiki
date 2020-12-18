@@ -2,6 +2,7 @@ Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/k
 
 Date | Info
 ---- | ----
+2020-12-18 | [Steps to read Kafka topic messages from Test-consumer](https://priyankab85.medium.com/steps-to-read-kafka-topic-from-test-consumer-in-karate-framework-3e1a443e5989) <br/>blog post and code by [Priyanka Brahmane](https://www.linkedin.com/in/priyanka-b-a32425bb/)
 2020-12-16 | [Karateに性能試験とUI試験を任せてみる](https://acro-engineer.hatenablog.com/entry/2020/12/16/090000) by [@kareyama_r](https://twitter.com/kareyama_r)<br/>on using Karate for performance *and* UI testing at the same time !
 2020-12-16 | [Primer on Automated Testing With Karate DSL](https://dev.to/chaudharydeepak/primer-on-automated-testing-with-karate-dsl-11m8) <br/>article by [Deepak Chaudhary](https://www.linkedin.com/in/deepakchaudhary08/)
 2020-12-14 | [(YouTube) Getting Started with Karate DSL](https://youtu.be/FEGkKi-1P2k) <br/>talk by [Sparsh Bhardwaj](https://www.linkedin.com/in/sparsh-bhardwaj-7802741b4/) of [Knoldus Inc](https://twitter.com/Knolspeak)
