@@ -12,7 +12,7 @@ Here is how it works.
 * we provide a convenience implementation called [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) and [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) - these will fire `docker` commands to the local shell by default
 * but you can override the `JobConfig.startExecutors()` method to do anything you want, for example Kubernetes deployments if that is your thing :)
   * you can choose to do nothing when you over-ride this method (or call `config.setStartExecutors(false)` for convenience), this is typical for CI pipelines, e.g. when using Jenkins and Docker
-  * so in this approach, you can start multiple executor "worker nodes" (e.g. using shell scripts or Jenkins steps), and the only thing you need to ensure is that each worker node can make HTTP calls to the central "manager" node
+  * so in this approach, you are responsible for starting multiple executor "worker nodes" (e.g. using shell scripts or Jenkins steps), and the only thing you need to ensure is that each worker node can make HTTP calls to the central "manager" node
 * the responsibilities of the [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) are very simple, the *only* input is the `KARATE_JOBURL`. If you use the Docker container, you pass this as an environment variable. This is the life-cycle
   * connect to the job-server and download a zip, extract it
   * ask job-server for `init` config, e.g. startup and shutdown commands to run
