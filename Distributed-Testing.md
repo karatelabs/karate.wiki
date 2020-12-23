@@ -11,7 +11,7 @@ Here is how it works.
 * the design is such that no continuous communication is needed with the remote executors, see life-cycle below
 * we provide a convenience implementation called [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) and [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) - these will fire `docker` commands to the local shell by default
 * but you can override the `JobConfig.startExecutors()` method to do anything you want, for example Kubernetes deployments if that is your thing :)
-  * if you set the `executorCount` in the `MavenJobConfig` to -1, Karate will assume that you are going to provision the JobExecutors and will do nothing. This is typical for CI pipelines, e.g. using Jenkins and Docker
+  * you can choose to do nothing when you over-ride this method, this is typical for CI pipelines, e.g. when using Jenkins and Docker
 * the responsibilities of the [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) are very simple, the *only* input is the `KARATE_JOBURL`. If you use the Docker container, you pass this as an environment variable. This is the life-cycle
   * connect to the job-server and download a zip, extract it
   * ask job-server for `init` config, e.g. startup and shutdown commands to run
@@ -21,7 +21,9 @@ Here is how it works.
     * zip and upload results to the server
   * execute shutdown commands (which will stop the Java process and kill the Docker container)
 
-Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help. And yes, a way to execute [`karate-gatling`](#gatling) tests in parallel should be eminently possible.
+Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help.
+
+And yes, a way to execute [`karate-gatling`](#gatling) tests in parallel is [also possible](#gatling).
 
 ## Karate Example
 You can use this project as a reference and run this locally (with or without Docker) to get a feel of the whole thing and what to expect [`examples/jobserver`](https://github.com/intuit/karate/tree/develop/examples/jobserver).
@@ -126,11 +128,10 @@ public class JenkinsJobRunner {
 
     @Test
     void testAll() {
-        MavenChromeJobConfig config = new MavenChromeJobConfig(-1, "karate", 9080);
+        MavenChromeJobConfig config = new MavenChromeJobConfig(3, "karate", 9080);
         System.setProperty("karate.env", "jobserver");
         Results results = Runner.path("classpath:web").tags("~@ignore")
-                .timeoutMinutes(5).startServerAndWait(config);
-        AllTest.generateReport(results.getReportDir());
+                .timeoutMinutes(5).jobManager(config);
         assertEquals(0, results.getFailCount(), results.getErrorMessages());
     }
 
