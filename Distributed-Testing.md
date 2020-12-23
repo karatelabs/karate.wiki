@@ -11,7 +11,8 @@ Here is how it works.
 * the design is such that no continuous communication is needed with the remote executors, see life-cycle below
 * we provide a convenience implementation called [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) and [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) - these will fire `docker` commands to the local shell by default
 * but you can override the `JobConfig.startExecutors()` method to do anything you want, for example Kubernetes deployments if that is your thing :)
-  * you can choose to do nothing when you over-ride this method, this is typical for CI pipelines, e.g. when using Jenkins and Docker
+  * you can choose to do nothing when you over-ride this method (or call `config.setStartExecutors(false)` for convenience), this is typical for CI pipelines, e.g. when using Jenkins and Docker
+  * so in this approach, you can start multiple executor "worker nodes", and the only thing you need to ensure is that each node can make HTTP calls to the central "manager" node
 * the responsibilities of the [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) are very simple, the *only* input is the `KARATE_JOBURL`. If you use the Docker container, you pass this as an environment variable. This is the life-cycle
   * connect to the job-server and download a zip, extract it
   * ask job-server for `init` config, e.g. startup and shutdown commands to run
@@ -129,6 +130,7 @@ public class JenkinsJobRunner {
     @Test
     void testAll() {
         MavenChromeJobConfig config = new MavenChromeJobConfig(3, "karate", 9080);
+        config.setStartExecutors(false);
         System.setProperty("karate.env", "jobserver");
         Results results = Runner.path("classpath:web").tags("~@ignore")
                 .timeoutMinutes(5).jobManager(config);
