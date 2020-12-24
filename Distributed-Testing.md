@@ -8,10 +8,12 @@ Here's how it works.
 * a [`JobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobConfig.java) interface which you need to implement (but we have some ready-made ones)
 * a [Docker container](https://hub.docker.com/r/ptrthomas/karate-chrome) based on JDK8 and Maven to which the [Karate "fatjar"](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) and also the Chrome browser has been added (this is the full, "real" Chrome - not just limited to "headless")
 * you start a test using the [`Runner`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/Runner.java) - but instead of calling `parallel(threads)` you call a method `jobManager(config)`, here is an [example](https://github.com/intuit/karate/blob/develop/examples/jobserver/src/test/java/jobtest/web/WebDockerJobRunner.java)
-* what this does is start an HTTP job-server that will wait for remote "executors" to connect and ask for "job chunks". The unit of work is a Karate `Scenario`. When all `Scenario`-s are done, the job-server will aggregate the report
-* the design is such that no continuous communication is needed with the remote executors, see life-cycle below
+* what this does is start an HTTP job-server that will wait for remote "executors" to connect and ask for "job chunks"
+  * the unit of work is a Karate `Scenario`
+  * when all `Scenario`-s are done, the job-server will aggregate the report
+* the design is such that no continuous communication is needed with the remote executors (see life-cycle below)
 * we provide a convenience implementation called [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) and [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) - these will fire `docker` commands to the local shell by default
-* but you can override the `JobConfig.startExecutors()` method to do anything you want, for example Kubernetes deployments if that is your thing :)
+* but you can override the `JobConfig.startExecutors()` method to do anything you want, for example Kubernetes deployments if that is your thing !
   * you can choose to do nothing when you over-ride this method (or call `config.setStartExecutors(false)` for convenience), this is typical for CI pipelines, e.g. when using Jenkins and Docker
   * in which case, you are responsible for starting multiple executor "worker nodes" (e.g. using shell scripts or Jenkins steps), and the only thing you need to ensure is that each worker node can make HTTP calls to the central "manager" node
 
