@@ -31,7 +31,7 @@ Right now this works for Maven projects. This can be made to work for Gradle wit
 
 ### Custom Jobs
 The `JobExecutor` is designed so that it:
-* is part of the Karate "fatjar" / standalone JAR / single binary / ~50 MB
+* is part of the Karate "fatjar" / [standalone JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) / single binary / ~50 MB
 * can be started and configured via the CLI
 * requires only a JRE to run
   * note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use the right version)
