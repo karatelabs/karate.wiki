@@ -2,7 +2,7 @@ Karate can split a test-suite across multiple nodes that can be running remotely
 
 > We really need you to try this and help us stabilize this ! Right now only the [`develop`](https://github.com/intuit/karate/wiki/Developer-Guide) branch is available.
 
-Here is how it works.
+Here's how it works.
 
 * a [Docker container](https://hub.docker.com/r/ptrthomas/karate-chrome) based on JDK8 and Maven to which the Karate "fatjar" and also the Chrome browser has been added (non-headless mode).
 * a [`JobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobConfig.java) interface which you need to implement (but we have some ready-made ones)
@@ -13,16 +13,30 @@ Here is how it works.
 * but you can override the `JobConfig.startExecutors()` method to do anything you want, for example Kubernetes deployments if that is your thing :)
   * you can choose to do nothing when you over-ride this method (or call `config.setStartExecutors(false)` for convenience), this is typical for CI pipelines, e.g. when using Jenkins and Docker
   * in which case, you are responsible for starting multiple executor "worker nodes" (e.g. using shell scripts or Jenkins steps), and the only thing you need to ensure is that each worker node can make HTTP calls to the central "manager" node
-* the responsibilities of the [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) are very simple, the *only* input is the `KARATE_JOBURL`. If you use the Docker container, you pass this as an environment variable. This is the life-cycle
-  * connect to the job-server and download a zip, extract it
-  * ask job-server for `init` config, e.g. startup and shutdown commands to run
-  * while the server does not respond with `stop`
-    * ask for `next` job chunk
-    * execute commands as instructed by server
-    * zip and upload results to the server
-  * execute shutdown commands (which will stop the Java process and kill the Docker container)
+
+## `JobExecutor`
+The responsibilities of the [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) are very simple, the *only* input is the `KARATE_JOBURL`. If you use the Docker container, you pass this as an environment variable.
+
+This is the life-cycle
+* connect to the job-server and download a zip, extract it
+* ask job-server for `init` config, e.g. startup and shutdown commands to run
+* while the server does not respond with `stop`
+  * ask for `next` job chunk
+  * execute commands as instructed by server
+  * zip and upload results to the server
+* execute shutdown commands (which will stop the Java process and kill the Docker container)
 
 Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help.
+
+The `JobExecutor` is designed so that it:
+* is part of the Karate "fatjar" / standalone JAR / single binary / ~50 MB
+* can be started and configured via the CLI
+* requires only a JRE to run
+  * note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use the right version)
+  * `curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:0.9.9.RC2
+* as mentioned above, just needs to be told where the server is (`KARATE_JOBURL`) and should be able to call that URL over HTTP
+
+Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenkins if you will.
 
 And yes, a way to execute [`karate-gatling`](#gatling) tests in parallel is [also possible](#gatling).
 
