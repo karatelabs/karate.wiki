@@ -42,9 +42,9 @@ Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenki
 
 So as long as you can:
 * run the Karate JAR on a given machine
-* provide (via the server `JobConfig`) the exact shell commands to run
+* provide (via the server [`JobConfig`](#jobconfig)) the exact shell commands to run
 
-You can distribute *anything* using this approach. Note that the [`JobConfig`](#jobconfig) is responsible for what to do once the results are uploaded back to the server. Here is where you need to merge or aggregate the results into one report. The Karate [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) can be used as a reference.
+You can distribute *anything* using this approach. Note that the [`JobConfig`](#jobconfig) is responsible for what to do once the results are uploaded back to the server. Here is where you need to merge or aggregate the results into one report. The Karate [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) can be used as a reference.
 
 And yes, a way to execute [`karate-gatling`](#gatling) tests in parallel is [also possible](#gatling).
 
