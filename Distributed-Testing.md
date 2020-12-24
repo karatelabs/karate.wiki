@@ -4,6 +4,7 @@ Karate can split a test-suite across multiple nodes that can be running remotely
 
 Here's how it works.
 
+## `JobConfig`
 * a [Docker container](https://hub.docker.com/r/ptrthomas/karate-chrome) based on JDK8 and Maven to which the Karate "fatjar" and also the Chrome browser has been added (non-headless mode).
 * a [`JobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobConfig.java) interface which you need to implement (but we have some ready-made ones)
 * you start a test using the [`Runner`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/Runner.java) - but instead of calling `parallel(threads)` you call a method `jobManager(config)`, here is an [example](https://github.com/intuit/karate/blob/develop/examples/jobserver/src/test/java/jobtest/web/WebDockerJobRunner.java).
@@ -36,7 +37,13 @@ The `JobExecutor` is designed so that it:
   * `curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:0.X.X -j http://myhost.com:8080`
 * as mentioned above, just needs to be told where the server is (`KARATE_JOBURL`) and should be able to call that URL over HTTP
 
-Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenkins if you will.
+Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenkins if you will ! What this means is that you are not tied to the Karate Docker container.
+
+So as long as you can:
+* run the Karate JAR on a given machine
+* provide (via the server `JobConfig`) the exact shell commands to run
+
+You can distribute *anything* using this approach. Note that the JobConfig is responsible for what to do once the results are uploaded back to the server. Here is where you need to merge or aggregate the results into one report. The Karate [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) can be used as a reference.
 
 And yes, a way to execute [`karate-gatling`](#gatling) tests in parallel is [also possible](#gatling).
 
