@@ -27,8 +27,9 @@ This is the life-cycle
   * zip and upload results to the server
 * execute shutdown commands (which will stop the Java process and kill the Docker container)
 
-Right now this works for Maven projects. This can be made to work for Gradle with very little effort but we need your help.
+Right now this works for Maven projects. This can be made to work for Gradle with very little effort.
 
+### Custom Jobs
 The `JobExecutor` is designed so that it:
 * is part of the Karate "fatjar" / standalone JAR / single binary / ~50 MB
 * can be started and configured via the CLI
