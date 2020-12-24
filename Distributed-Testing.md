@@ -33,10 +33,12 @@ Right now this works for Maven projects. This can be made to work for Gradle wit
 The `JobExecutor` is designed so that it:
 * is part of the Karate "fatjar" / [standalone JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) / single binary / ~50 MB
 * can be started and configured via the CLI
+* just needs to be told where the server is (`KARATE_JOBURL` for which the CLI option is `-j` or `--jobserver`)
 * requires only a JRE to run
-  * note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use the right version instead of `X.X.X`)
-  * `curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:X.X.X -j http://myhost.com:8080`
-* just needs to be told where the server is (`KARATE_JOBURL` for which the CLI option is `-j` or `--jobserver`) and that URL should be accessible over HTTP
+
+Note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use the right version instead of `X.X.X`):
+
+`curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:X.X.X -j http://myhost.com:8080`
 
 Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenkins if you will ! What this means is that you are not tied to the Karate Docker container.
 
