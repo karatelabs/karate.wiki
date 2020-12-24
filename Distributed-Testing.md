@@ -33,7 +33,7 @@ The `JobExecutor` is designed so that it:
 * can be started and configured via the CLI
 * requires only a JRE to run
   * note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use the right version)
-  * `curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:0.9.9.RC2
+  * `curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:0.X.X`
 * as mentioned above, just needs to be told where the server is (`KARATE_JOBURL`) and should be able to call that URL over HTTP
 
 Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenkins if you will.
