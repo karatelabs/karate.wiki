@@ -42,6 +42,7 @@ Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenki
 
 So as long as you can:
 * run the Karate JAR on a given machine
+* have that machine be able to make HTTP calls to the job server URL
 * provide (via the server [`JobConfig`](#jobconfig)) the exact shell commands to run
 
 You can distribute *anything* using this approach. Note that the [`JobConfig`](#jobconfig) is responsible for what to do once the results are uploaded back to the server. Here is where you need to merge or aggregate the results into one report. The Karate [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) can be used as a reference.
