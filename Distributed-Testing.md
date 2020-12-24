@@ -18,14 +18,14 @@ Here's how it works.
 ## `JobExecutor`
 The responsibilities of the [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobExecutor.java) are very simple, the *only* input is the `KARATE_JOBURL`. If you use the Docker container, you pass this as an environment variable.
 
-This is the life-cycle
+This is the life-cycle:
 * connect to the job-server and download a zip, extract it
 * ask job-server for `init` config, e.g. startup and shutdown commands to run
 * while the server does not respond with `stop`
   * ask for `next` job chunk
   * execute commands as instructed by server
   * zip and upload results to the server
-* execute shutdown commands (which will stop the Java process and kill the Docker container)
+* execute shutdown commands after which the Java process will end (and terminate the Docker container if applicable)
 
 Right now this works for Maven projects. This can be made to work for Gradle with very little effort.
 
