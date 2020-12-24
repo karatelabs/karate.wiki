@@ -95,18 +95,18 @@ pipeline {
             container('docker') {
                 sh "docker cp karate:/src/target ."
             }            
-            junit "target/surefire-reports/*.xml"
+            junit "target/karate-reports/*.xml"
             publishHTML(
                 target: [
                     allowMissing: false,
                     alwaysLinkToLastBuild: false,
                     keepAll: true,
-                    reportDir: "target/cucumber-html-reports",
-                    reportFiles: 'overview-features.html',
-                    reportName: "Features"
+                    reportDir: "target/karate-reports",
+                    reportFiles: 'karate-summary.html',
+                    reportName: "Karate Summary"
                 ]
             )
-            zip zipFile: "target.zip", archive: false, dir: "target", glob: "surefire-reports/*,**/*.log"
+            zip zipFile: "target.zip", archive: false, dir: "target", glob: "karate-reports/**/*,**/*.log"
             archiveArtifacts "target.zip"
         }
     }    
@@ -133,6 +133,7 @@ public class JenkinsJobRunner {
         config.setStartExecutors(false);
         System.setProperty("karate.env", "jobserver");
         Results results = Runner.path("classpath:web").tags("~@ignore")
+                .outputJunitXml(true)
                 .timeoutMinutes(5).jobManager(config);
         assertEquals(0, results.getFailCount(), results.getErrorMessages());
     }
