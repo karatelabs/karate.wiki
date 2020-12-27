@@ -14,7 +14,7 @@ Here's how it works.
 * the design is such that no continuous communication is needed with the remote executors (see life-cycle below)
 * we provide a convenience implementation called [`MavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenJobConfig.java) and [`MavenChromeJobConfig`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/MavenChromeJobConfig.java) - these will fire `docker` commands to the local shell by default
 * but you can override the `JobConfig.startExecutors()` method to do anything you want, for example Kubernetes deployments if that is your thing !
-  * you can choose to do nothing when you over-ride this method (or call `config.setStartExecutors(false)` for convenience), this is typical for CI pipelines, e.g. when using Jenkins and Docker
+  * you can choose to do nothing when you over-ride this method (or use an executor count of 0 or -1) for convenience), this is typical for CI pipelines, e.g. when using Jenkins and Docker
   * in which case - you are responsible for starting multiple executor "worker nodes" (e.g. using shell scripts or Jenkins steps), and the only thing you need to ensure is that each worker node can make HTTP calls to the central "manager" node
 
 ## `JobExecutor`
@@ -156,8 +156,7 @@ public class JenkinsJobRunner {
 
     @Test
     void testAll() {
-        MavenChromeJobConfig config = new MavenChromeJobConfig(3, "karate", 9080);
-        config.setStartExecutors(false);
+        MavenChromeJobConfig config = new MavenChromeJobConfig(0, "karate", 9080);
         System.setProperty("karate.env", "jobserver");
         Results results = Runner.path("classpath:web").tags("~@ignore")
                 .outputJunitXml(true)
@@ -176,8 +175,7 @@ The [`JobExecutor`](https://github.com/intuit/karate/blob/develop/karate-core/sr
 A convenience `JobConfig` implementation [`GatlingMavenJobConfig`](https://github.com/intuit/karate/blob/develop/karate-gatling/src/main/scala/com/intuit/karate/gatling/GatlingMavenJobConfig.java) is available and then you can use a [`JobManager`](https://github.com/intuit/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/job/JobManager.java) directly like this:
 
 ```java
-        GatlingMavenJobConfig config = new GatlingMavenJobConfig(2, "hostname", 8080);
-        config.setStartExecutors(false);
+        GatlingMavenJobConfig config = new GatlingMavenJobConfig(-1, "hostname", 8080);
         JobManager manager = new JobManager(config);
         manager.start();
         manager.waitForCompletion();
