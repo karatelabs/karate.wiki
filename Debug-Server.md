@@ -61,6 +61,8 @@ mvn test-compile exec:java '-Dexec.mainClass=com.intuit.karate.cli.Main' '-Dexec
 
 See the comments on [this Stack Overflow answer](https://stackoverflow.com/a/60326917/143475) for more.
 
+And also see the section on "Debug Mode" in the [Karate Robot Windows Install Guide](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#debug-mode).
+
 ## Gradle
 If using [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this:
 
