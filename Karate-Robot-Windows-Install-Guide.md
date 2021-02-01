@@ -20,7 +20,6 @@ java -version
 ```
 
 If it responds with a version that is 1.8.0_112 or greater (Java version 8) you are all set !
-> note that Java 13 and greater is not yet supported.
 
 Here, clearly Java is not present:
 
