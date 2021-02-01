@@ -1,5 +1,7 @@
 Here is a simple `build.gradle` for Karate and JUnit 5. Please also refer to the [main README](https://github.com/intuit/karate#gradle). You can also find a standalone project within the Karate source code here: [`jobserver`](https://github.com/intuit/karate/tree/develop/examples/jobserver).
 
+Also see other references such as [this one](https://software-that-matters.com/2020/11/25/the-definitive-karate-api-testing-framework-getting-started-guide/).
+
 ```gradle
 plugins {
     id 'java'
