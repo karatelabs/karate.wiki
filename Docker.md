@@ -38,8 +38,9 @@ You can set the following environment variables as additional command-line argum
 * you should see `Inspectable Pages`, click on the first one
 * TA DA ! you will now see a mirrored view of the Chrome instance running inside Docker. The great thing is that you can use the whole set of developer tools on your host machine, instead of struggling with the limited capabilities of a VNC remote connection.
 
-## Karate CI
+## Karate CI Example
 The Karate CI uses GitHub Actions to run a Chrome based test which you can use as a reference.
+
 How it works is [described here](https://stackoverflow.com/a/66005331/143475).
 
 ## Parallel Execution
