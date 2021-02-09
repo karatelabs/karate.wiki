@@ -1,6 +1,6 @@
 Karate can split a test-suite across multiple nodes that can be running remotely. This means that you can run Web-UI automation in parallel but get a single consolidated report which includes video of each `Scenario`.
 
-> We really need you to try this and help us stabilize this ! Right now 0.9.9.RC3 is available.
+> We really need you to try this and help us stabilize this ! Right now 0.9.9.RC4 is available.
 
 Here's how it works.
 
