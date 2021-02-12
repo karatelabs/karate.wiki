@@ -1,3 +1,9 @@
+As of January 2021 as Karate completes 4 years of existence - we have stopped updating this page. Karate is an established, mature project with clear evidence of accelerating adoption. This page has served its purpose, and was important in the early days to give potential users confidence that Karate was a viable choice for test-automation.
+
+Thanks to all who have featured below and to all those who have used and supported this project !
+
+We will keep posting news and links on the Twitter feed: [@KarateDSL](https://twitter.com/KarateDSL)
+
 Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
 
 Date | Info
