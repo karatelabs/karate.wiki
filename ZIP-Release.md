@@ -18,10 +18,7 @@ java -version
 If it responds with a version that is 1.8 or greater (Java version 8), you are all set !
 
 ## Downloading
-Look for the file that starts with `karate-` and has a `*.zip` extension, 
-
-* Option 1: Download from Bintray: [https://dl.bintray.com/ptrthomas/karate/](https://dl.bintray.com/ptrthomas/karate/)
-* Option 2: Look for the [latest release](https://github.com/intuit/karate/releases) on GitHub and scroll down to find the "Assets" (only major releases, use the above link for RC releases)
+Look for the [latest release](https://github.com/intuit/karate/releases) on GitHub and scroll down to find the "Assets". And look for the file that starts with `karate-` and has a `*.zip` extension, 
 
 Here is a [video of what to expect](https://twitter.com/KarateDSL/status/1163296799999705095).
 
