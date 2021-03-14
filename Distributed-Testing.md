@@ -38,11 +38,11 @@ The `JobExecutor` is designed so that it:
 * just needs to be told where the server is (`KARATE_JOBURL` for which the CLI option is `-j` or `--jobserver`)
 * requires only a JRE to run
 
-Note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use the right version instead of `X.X.X`):
+Note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use a specific version instead of `RELEASE` if applicable):
 
-`curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:X.X.X -j http://myhost.com:8080`
+`curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:RELEASE -j http://myhost.com:8080`
 
-For more complicated scripts, look at the [docs for the stand-alone JAR](https://github.com/intuit/karate/tree/develop/karate-netty#jbang).
+For more complex scripts or options, look at the [docs for the stand-alone JAR](https://github.com/intuit/karate/tree/develop/karate-netty#jbang).
 
 Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenkins if you will ! What this means is that you are not tied to the Karate Docker container.
 
