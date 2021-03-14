@@ -1,6 +1,6 @@
 Karate can split a test-suite across multiple nodes that can be running remotely. This means that you can run Web-UI automation in parallel but get a single consolidated report which includes video of each `Scenario`.
 
-> We really need you to try this and help us stabilize this ! Right now 0.9.9.RC4 is available.
+> We really need you to try this and help us stabilize this ! Right now 1.0.0 is available.
 
 Here's how it works.
 
@@ -41,6 +41,8 @@ The `JobExecutor` is designed so that it:
 Note that you can use [jbang](https://jbang.dev/) to bootstrap both a JVM and Karate in a single command e.g. (just use the right version instead of `X.X.X`):
 
 `curl -Ls https://sh.jbang.dev | bash -s - com.intuit.karate:karate-core:X.X.X -j http://myhost.com:8080`
+
+For more complicated scripts, look at the [docs for the stand-alone JAR](https://github.com/intuit/karate/tree/develop/karate-netty#jbang).
 
 Think of the `JobExecutor` as a lightweight CI worker process. Yes, a mini-Jenkins if you will ! What this means is that you are not tied to the Karate Docker container.
 
