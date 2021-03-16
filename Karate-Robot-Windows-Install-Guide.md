@@ -128,13 +128,15 @@ And now you can choose `cmd.exe`.
 
 <img width="600" src="https://user-images.githubusercontent.com/915480/83353667-c2059880-a371-11ea-8b84-a19df8b0b4d9.png"/>
 
-You can change this any time by going to File --> Preferences --> Settings and searching for "terminal windows"
+You can change this any time by going to File --> Preferences --> Settings and searching for "terminal windows".
 
 <img width="400" src="https://user-images.githubusercontent.com/915480/83353721-304a5b00-a372-11ea-9558-479110995fce.png"/>
 
 Now try clicking again on "Karate Run" in the `Feature:` and it should work. Note that you can see reports in the `target/surefire-reports` folder - which even includes screenshots if requested as part of the test-script.
 
 <img width="800" src="https://user-images.githubusercontent.com/915480/83353950-a4d1c980-a373-11ea-80de-07993522376e.png" width="700"/>
+
+For more information on changing the default terminal on Windows, refer to [this thread on Stack Overflow](https://stackoverflow.com/q/42729130/143475).
 
 ### Debug Mode
 This is a must for writing and maintaining tests and one of the best things about the IDE support. Try clicking on "Karate Debug". This one-time prompt to select a "Debug Configuration" will come up. You can choose `Karate (debug)`.
