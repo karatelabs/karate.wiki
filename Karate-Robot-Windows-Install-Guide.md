@@ -136,6 +136,7 @@ Now try clicking again on "Karate Run" in the `Feature:` and it should work. Not
 
 <img width="800" src="https://user-images.githubusercontent.com/915480/83353950-a4d1c980-a373-11ea-80de-07993522376e.png" width="700"/>
 
+
 For more information on changing the default terminal on Windows, refer to [this thread on Stack Overflow](https://stackoverflow.com/q/42729130/143475).
 
 ### Debug Mode
