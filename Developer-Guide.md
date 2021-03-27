@@ -27,6 +27,7 @@ If you just want to build the binaries to test locally, and you have trouble ins
   * if you are only interested in e.g. `karate-junit5`, you can save time by doing this:
     * `mvn clean install -P pre-release -pl karate-core,karate-junit5`
 * and finally, make sure that you update the version of the Karate dependencies (typically `karate-junit5`) in the `pom.xml` (or `build.gradle`) that you are testing to match what was just "built"
+  * Gradle users will need to point to [`mavenLocal()`](https://docs.gradle.org/current/userguide/declaring_repositories.html#sub:maven_local)
 
 ### Build Standalone JAR and ZIP
 > Note that this is optional if you only need the Maven (or Gradle) artifacts.
