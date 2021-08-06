@@ -26,7 +26,7 @@ Here, clearly Java is not present:
 <img width="600" src="https://user-images.githubusercontent.com/915480/83351826-ed35bb00-a364-11ea-8a76-c9c1d2ad6d71.png"/>
 
 
-So to get Java, go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this. Java 8 is preferred, and you can download what is being shown here.
+So to get Java, go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this.
 
 Note that a Java Runtime Environment (JRE) is sufficient and you do not need a JDK (Java Development Kit). But if you already have one and [`java.exe` is in the `PATH`](https://www.java.com/en/download/help/path.xml), that should be enough.
 
