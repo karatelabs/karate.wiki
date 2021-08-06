@@ -19,7 +19,7 @@ Before you do this, check if you already have Java installed by opening a `cmd` 
 java -version
 ```
 
-If it responds with a version that is 1.8.0_112 or greater (Java version 8) you are all set !
+If it responds with a version that is 1.8 or greater (Java version 8) you are all set !
 
 Here, clearly Java is not present:
 
