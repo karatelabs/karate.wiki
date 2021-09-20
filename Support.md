@@ -4,6 +4,4 @@ If you have found a bug, please [open a ticket](https://github.com/intuit/karate
 
 If you [become a GitHub sponsor](https://github.com/sponsors/ptrthomas), you can get access to a Slack channel for more interactive support.
 
-If you want to keep up to date, follow us on Twitter: [@KarateDSL](https://twitter.com/KarateDSL).
-
-Or join the [Karate Test Automation LinkedIn group](https://www.linkedin.com/groups/10448828/).
+If you want to keep up to date, follow us on Twitter: [@KarateDSL](https://twitter.com/KarateDSL) - or join the [Karate Test Automation LinkedIn group](https://www.linkedin.com/groups/10448828/).
