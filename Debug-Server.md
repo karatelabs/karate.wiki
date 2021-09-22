@@ -9,9 +9,9 @@ The information below is for those who may want to start a debug-server manually
 ```
 
 # Karate CLI
-Karate has a Command Line Interface (CLI) by which you can perform some actions without needing to write Java code, and all you need is a `*.feature` file and other optional Karate artifacts. There are two entry points depending on whether you are using Karate as a [Java library](https://github.com/intuit/karate#maven) or the [Standalone JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar).
+Karate has a Command Line Interface (CLI) by which you can perform some actions without needing to write Java code, and all you need is a `*.feature` file and other optional Karate artifacts. The entry point is the same for the [Java library](https://github.com/intuit/karate#maven) as well as the [Standalone JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar).
 
-In both versions of the CLI, the command to start a debug server is `-d` or `--debug` and a port number is optional. Besides printing the chosen port to the console, Karate will save a file called `karate-debug-port.txt` after the server is ready to receive connections - and this will be in the default build directory (typically `./target`). This file is designed for IDE-s that run in a different process to be able to start and synchronize debug sessions cleanly.
+The command to start a debug server is `-d` or `--debug` and a port number is optional. Besides printing the chosen port to the console, Karate will save a file called `karate-debug-port.txt` after the server is ready to receive connections - and this will be in the default build directory (typically `./target`). This file is designed for IDE-s that run in a different process to be able to start and synchronize debug sessions cleanly.
 
 > If you are on Windows and run into issues, see the [Windows](#windows) section of this page.
 
@@ -37,10 +37,10 @@ If you are on windows - use `;` instead of `:` in the above classpath. Also see 
 
 
 ## Maven
-When using Karate as a Java library (typically via Maven or Gradle), the "main class" to use is `com.intuit.karate.cli.Main`. You can directly use it via Maven like this:
+When using Karate as a Java library (typically via Maven or Gradle), you can directly use the main class `com.intuit.karate.Main` via Maven like this:
 
 ```
-mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.cli.Main -Dexec.args=-d -Dexec.classpathScope=test
+mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.Main -Dexec.args=-d -Dexec.classpathScope=test
 ```
 
 ### Windows
@@ -56,7 +56,7 @@ java -cp 'karate.jar;some-other.jar;.' com.intuit.karate.Main
 And for [Maven](#maven):
 
 ```
-mvn test-compile exec:java '-Dexec.mainClass=com.intuit.karate.cli.Main' '-Dexec.args=-d' '-Dexec.classpathScope=test'
+mvn test-compile exec:java '-Dexec.mainClass=com.intuit.karate.Main' '-Dexec.args=-d' '-Dexec.classpathScope=test'
 ```
 
 See the comments on [this Stack Overflow answer](https://stackoverflow.com/a/60326917/143475) for more.
@@ -69,7 +69,7 @@ If using [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define 
 ```gradle
 task karateDebug(type: JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
-    main = 'com.intuit.karate.cli.Main'
+    main = 'com.intuit.karate.Main'
 }
 ```
 
@@ -80,7 +80,7 @@ gradle karate --args="-d"
 ```
 
 ## Karate Options
-The good thing about both [CLI Options](#karate-cli) is that both support the same flags like the [Karate Options](https://github.com/intuit/karate#command-line).
+For a full list, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar).
 
 * `-t` tags
 * `-T` threads
