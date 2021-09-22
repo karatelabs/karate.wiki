@@ -80,7 +80,7 @@ gradle karate --args="-d"
 ```
 
 ## Karate Options
-For a full list, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar).
+For a full list, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) or use the `-h` or `--help` option.
 
 * `-t` tags
 * `-T` threads
