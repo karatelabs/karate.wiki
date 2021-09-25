@@ -4,7 +4,7 @@ Karate has become a mature project with clear evidence of wide and accelerating 
 
 Thanks to all who have featured below and to all those who have used and supported this project !
 
-We will keep posting news and links on the Twitter handle: [@KarateDSL](https://twitter.com/KarateDSL). You can also choose to join the [Karate Test Automation LinkedIn group](https://www.linkedin.com/groups/10448828/).
+We will keep posting news and links on the Twitter handle: [@getkarate](https://twitter.com/getkarate). You can also choose to join the [Karate Test Automation LinkedIn group](https://www.linkedin.com/groups/10448828/) or follow us [on LinkedIn](https://www.linkedin.com/company/53398608).
 
 Also see [Karate on Stack Overflow](https://stackoverflow.com/questions/tagged/karate)
 
