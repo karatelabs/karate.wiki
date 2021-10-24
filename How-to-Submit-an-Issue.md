@@ -4,7 +4,8 @@ If something is not working the way you expect and you have failed to get any sa
 In such cases, the best way to get help and solve your problem is to [file an issue](https://github.com/intuit/karate/issues) and include a [Minimal, Complete and Verifiable example](https://stackoverflow.com/help/mcve).
 
 # Instructions
-* use the [Maven quick-start](https://github.com/intuit/karate#quickstart) to create a skeleton project (or if you use Gradle, please create the simplest possible skeleton project, also see [this wiki page](https://github.com/intuit/karate/wiki/Gradle))
+* use the [Maven quick-start](https://github.com/intuit/karate#quickstart) to create a skeleton project
+  * if you use Gradle, please use the build file from [this wiki page](https://github.com/intuit/karate/wiki/Gradle) (and use the folder-structure and files from the Maven quick-start)
   * for Gatling: you can choose to use the [`examples/gatling`](https://github.com/intuit/karate/tree/develop/examples/gatling) project as a base
   * for UI / web-browser automation: use the [`examples/ui-test`](https://github.com/intuit/karate/tree/develop/examples/ui-test) project as a base
   * if using the [standalone JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar), use the [ZIP Release](https://github.com/intuit/karate/wiki/ZIP-Release) as a base - you can remove the JAR file to reduce the size, but please mention the exact version number
