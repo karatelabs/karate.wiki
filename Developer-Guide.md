@@ -8,7 +8,7 @@
 
 ### Git Clone:
 ```
-git clone https://github.com/intuit/karate.git
+git clone https://github.com/karatelabs/karate.git
 ```
 
 ### Build
