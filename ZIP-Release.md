@@ -56,16 +56,16 @@ karate src/demo/web/google.feature
 To change browsers or write more tests, please refer to the [documentation](https://github.com/intuit/karate/tree/develop/karate-core). 
 
 ### API Testing
-Note how you can give a path and Karate will find all `*.feature` files within it. You may have to use [tags](https://github.com/intuit/karate/tree/master/karate-netty#tags) to "exclude" files as shown below:
+Note how you can give a path and Karate will find all `*.feature` files within it. Note that [tags](https://github.com/intuit/karate/tree/master/karate-netty#tags) can be used to "include" or "exclude" tests if needed. The examples below show how to "exclude":
 
 Mac users:
 ```
-./karate -t ~@ignore src/demo/api
+./karate -t ~@sometag src/demo/api
 ```
 
 Windows users:
 ```
-karate -t ~@ignore src/demo/api
+karate -t ~@sometag src/demo/api
 ```
 
 ### API Mocks
