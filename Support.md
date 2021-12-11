@@ -6,4 +6,4 @@ If you want to keep up to date, follow us on Twitter: [@getkarate](https://twitt
 
 There is also a [Karate Test Automation](https://www.linkedin.com/groups/10448828) group on LinkedIn.
 
-For enquiries or support, see [https://karatelabs.io](karatelabs.io).
+### For enquiries, training or enterprise support, see [karatelabs.io](https://karatelabs.io)
