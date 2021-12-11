@@ -2,6 +2,8 @@ Karate has a [dedicated tag on Stack Overflow](https://stackoverflow.com/questio
 
 If you have found a bug, please [open a ticket](https://github.com/intuit/karate/issues) on the project issue tracker. If you don't provide enough information for the developers to understand or replicate the issue, you will be asked to follow the process here: [How to Submit an Issue](https://github.com/intuit/karate/wiki/How-to-Submit-an-Issue).
 
-If you [become a GitHub sponsor](https://github.com/sponsors/ptrthomas), you can get access to a Slack channel for more interactive support.
+If you want to keep up to date, follow us on Twitter: [@getkarate](https://twitter.com/getkarate) - or follow [Karate Labs](https://www.linkedin.com/company/karatelabs) on LinkedIn.
 
-If you want to keep up to date, follow us on Twitter: [@getkarate](https://twitter.com/getkarate) - or join the [Karate Test Automation LinkedIn group](https://www.linkedin.com/groups/10448828/).
+There is also a [Karate Test Automation](https://www.linkedin.com/groups/10448828) group on LinkedIn.
+
+For enquiries or support, see [https://karatelabs.io](karatelabs.io).
