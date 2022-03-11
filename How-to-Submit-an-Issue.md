@@ -16,7 +16,7 @@ In such cases, the best way to get help and solve your problem is to [file an is
 * make sure that the project does not contain information such as private URL-s, passwords or data that you don't want to make public
   * public test API-s such as [httpbin.org](https://httpbin.org), [postman-echo](https://docs.postman-echo.com) and [jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com) can be used to simulate specific HTTP scenarios
   * for more complex scenarios, we recommend that you use [Karate mocks](https://github.com/intuit/karate/tree/master/karate-netty), and here is a [detailed guide](https://github.com/intuit/karate/issues/1645#issuecomment-862502881) (no Java knowledge is required)
-  * or you can choose to copy parts of the [karate-demo](https://github.com/intuit/karate/tree/master/karate-demo) project, see this [excellent example](https://github.com/ptrthomas/expiresBug)
+  * or you can choose to copy parts of the [karate-demo](https://github.com/intuit/karate/tree/master/karate-demo) project
 * compress the project into a single ZIP file (or alternatively check it into a public GitHub project or equivalent)
 * while creating a ZIP file, make sure the `target` ( or `build`) folder is not included or empty by doing: `mvn clean` (or `gradle clean`) - or if using the stand-alone JAR, you can use the `-C` command-line option
 * and also please don't include IDE specific files such as `.project`, `.classpath`, `.settings`, `.idea`, `.vscode` etc.
