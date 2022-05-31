@@ -1,7 +1,9 @@
 ## IntelliJ
 Karate has an official IntelliJ plugin: https://plugins.jetbrains.com/plugin/19232-karate
 
-This is the best option (auto-complete, syntax, run-configurations and debug), so choose this if possible.
+This is the best option (auto-complete, syntax, run-configurations, embedded JSON / XML and debug), so choose this if possible.
+
+If you use IntelliJ IDEA, embedded JavaScript support will also be available.
 
 ## Eclipse
 * install the free Cucumber-Eclipse plugin from https://cucumber.io/cucumber-eclipse/
