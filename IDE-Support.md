@@ -12,7 +12,7 @@ If you use IntelliJ IDEA, embedded JavaScript support will also be available.
 * If you see warnings such as `Step 'xxx' does not have a matching glue code` or `required(..)+ loop did not match anything at input Scenario:` - refer to [this ticket](https://github.com/intuit/karate/issues/90)
 
 ## Visual Studio Code
-You can choose to install just syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber). But for the best experience, read on below.
+You can choose to install just syntax support such as [this one](https://marketplace.visualstudio.com/items?itemName=stevejpurves.cucumber).
 
 ### VS Code Karate Plugin
 The [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota supports the [stand alone JAR executable](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) ([see video](https://twitter.com/KarateDSL/status/1149828960101924864)). It also works with standard Maven projects (or Gradle projects with some tweaks) and you can switch between other Java IDE-s if you want.
