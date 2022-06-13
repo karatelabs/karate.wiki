@@ -27,7 +27,7 @@ To get the best experience after installing [Visual Studio Code](https://code.vi
 
 # Other Useful Links
 
-[Getting started with just the (free) IntelliJ Community Edition](https://youtu.be/W-af7Cd8cMc).
+[Getting started with just the (free) IntelliJ Community Edition](https://youtu.be/W-af7Cd8cMc) using the [Maven quick-start](https://github.com/karatelabs/karate#quickstart).
 
 [Soumendra Daas](https://twitter.com/sdaas) has created a nice example and guide that you can use as a reference here: [`hello-karate`](https://github.com/Sdaas/hello-karate). This demonstrates a Java Maven + JUnit4 project set up to test a [Spring Boot](http://projects.spring.io/spring-boot/) app.
 
