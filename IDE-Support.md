@@ -27,6 +27,8 @@ To get the best experience after installing [Visual Studio Code](https://code.vi
 
 # Other Useful Links
 
+[Getting started with just the (free) IntelliJ Community Edition](https://youtu.be/W-af7Cd8cMc).
+
 [Soumendra Daas](https://twitter.com/sdaas) has created a nice example and guide that you can use as a reference here: [`hello-karate`](https://github.com/Sdaas/hello-karate). This demonstrates a Java Maven + JUnit4 project set up to test a [Spring Boot](http://projects.spring.io/spring-boot/) app.
 
 Another blog post which is a good step-by-step reference is [this one by Micha Kops](https://semaphoreci.com/community/tutorials/testing-a-java-spring-boot-rest-api-with-karate) - especially if you use the 'default' maven folder structure instead of the [one recommended](https://github.com/intuit/karate#folder-structure) in the Karate documentation.
