@@ -1,1 +1,1 @@
-[Home](https://github.com/intuit/karate) | [Support](https://github.com/intuit/karate/wiki/Support) | [Community News](https://github.com/intuit/karate/wiki/Community-News) | [VS Code Plugin](https://github.com/intuit/karate/wiki/IDE-Support#vs-code-karate-plugin)
+[Karate Labs](https://github.com/karatelabs) | [Documentation](https://karatelabs.github.io/karate) | [IntelliJ Plugin](https://plugins.jetbrains.com/plugin/19232-karate)
