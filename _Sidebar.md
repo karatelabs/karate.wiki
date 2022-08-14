@@ -1,1 +1,1 @@
-<a href="https://github.com/karatelabs/karate"><img src="https://github.com/karatelabs/karate/blob/master/karate-core/src/main/java/karate-logo-round.svg" height="60" width="60"/></a>
+<a href="https://karatelabs.io"><img src="https://raw.githubusercontent.com/karatelabs/.github/main/profile/karate-labs-wide-black.png" height="80px"/></a>
