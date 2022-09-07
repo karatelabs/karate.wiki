@@ -86,9 +86,7 @@ And then open the `src/mock/cats.html` in a browser by double-clicking on it. Yo
 You can also get more insights about this demo here: [The World's Smallest Microservice](https://github.com/intuit/karate/tree/master/karate-netty#the-worlds-smallest-microservice-).
 
 # IDE Support
-The [Karate plugin for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) created by Kirk Slota gives you syntax coloring and a way to run tests from within the IDE. Here is a [video of what to expect](https://twitter.com/KarateDSL/status/1163492999906484224).
-
-And you can debug tests ! See [this video](https://twitter.com/KarateDSL/status/1167533484560142336).
+The official [Karate plugin for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) gives you syntax coloring and a way to run and even debug tests from within the IDE.
 
 For more details see the wiki on [IDE Support](https://github.com/intuit/karate/wiki/IDE-Support#visual-studio-code).
 
