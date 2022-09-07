@@ -1,6 +1,4 @@
 ## Visual Studio Code
-
-### VS Code Karate Plugin
 The official [Karate extension for VS Code](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) supports a step-through and debug experience.
 
 ## IntelliJ
