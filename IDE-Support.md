@@ -4,11 +4,7 @@
 The official [Karate Plugin](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) supports a step-through and debug experience.
 
 ## IntelliJ
-Karate has an official IntelliJ plugin: https://plugins.jetbrains.com/plugin/19232-karate
-
-This is the best option (auto-complete, syntax, run-configurations, embedded JSON / XML and debug), so choose this if possible.
-
-If you use IntelliJ IDEA, embedded JavaScript support will also be available.
+Karate has an official [IntelliJ plugin](https://plugins.jetbrains.com/plugin/19232-karate). If you use IntelliJ IDEA, embedded JavaScript support will also be available.
 
 ## Eclipse
 * install the free Cucumber-Eclipse plugin from https://cucumber.io/cucumber-eclipse/
