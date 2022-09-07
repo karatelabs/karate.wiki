@@ -1,6 +1,6 @@
-Karate has first-class debug support based on the [Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol/) (DAP) standard. As of now the [Karate Visual Studio Code Extension](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) (created by [Kirk Slota](https://twitter.com/kirk_slota)) has support for debugging Karate, but we expect support in other IDE-s to be a matter of time.
+Karate has first-class debug support based on the [Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol/) (DAP) standard. The [Karate Visual Studio Code Extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) has support for debugging Karate tests.
 
-The Karate Extension takes care of starting a debug session automatically and passing the details of feature files and break-points to the debug server. See [video](https://twitter.com/KarateDSL/status/1167533484560142336) - and there is more information [on the wiki](https://github.com/intuit/karate/wiki/IDE-Support#vs-code-karate-plugin).
+The Karate Extension takes care of starting a debug session automatically and passing the details of feature files and break-points to the debug server.
 
 The information below is for those who may want to start a debug-server manually and then you can point Visual Studio Code to it by using the following property in your [launch configuration](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) - once you have debug support for Karate `*.feature` files installed.
 
@@ -42,26 +42,6 @@ When using Karate as a Java library (typically via Maven or Gradle), you can dir
 ```
 mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.Main -Dexec.args=-d -Dexec.classpathScope=test
 ```
-
-### Windows
-
-If you are on Windows or run into some problems because of the command-line arguments not being parsed properly, try wrapping the critical command-line arguments within quotes. This may be needed especially if you are using "powershell". If you are stuck, you can also try to change the shell that VS Code uses by [changing the default terminal](https://stackoverflow.com/q/44435697/143475).
-
-For setting the [Classpath](#classpath) (note the single-quotes):
-
-```
-java -cp 'karate.jar;some-other.jar;.' com.intuit.karate.Main
-```
-
-And for [Maven](#maven):
-
-```
-mvn test-compile exec:java '-Dexec.mainClass=com.intuit.karate.Main' '-Dexec.args=-d' '-Dexec.classpathScope=test'
-```
-
-See the comments on [this Stack Overflow answer](https://stackoverflow.com/a/60326917/143475) for more.
-
-And also see the section on "Debug Mode" in the [Karate Robot Windows Install Guide](https://github.com/intuit/karate/wiki/Karate-Robot-Windows-Install-Guide#debug-mode).
 
 ## Gradle
 If using [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this:
