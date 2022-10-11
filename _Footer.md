@@ -1,1 +1,1 @@
-[Wiki Home](https://github.com/karatelabs/karate/wiki) | [Documentation](https://karatelabs.github.io/karate) | [IntelliJ Plugin](https://plugins.jetbrains.com/plugin/19232-karate)
+[Wiki Home](https://github.com/karatelabs/karate/wiki) | [Documentation](https://karatelabs.github.io/karate) | [IntelliJ Plugin](https://plugins.jetbrains.com/plugin/19232-karate) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate)
