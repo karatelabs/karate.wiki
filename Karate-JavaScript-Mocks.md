@@ -86,6 +86,13 @@ You can set all the headers in one-shot as a JSON object.
 
 To get a sense of all the useful things you can set on (or get out of) the `response`, refer to the source: [`Response`](https://github.com/karatelabs/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/http/Response.java).
 
+## `session`
+This looks like a JSON object and you can add or remove things from it. You can customize the life cycle extensively. By default, it uses an in-memory store shared by all API calls for convenience.
+
+The image at the start of this page shows example usage for a mock API. For an example in an HTML page, see [here](https://github.com/karatelabs/karate/blob/develop/karate-core/src/test/java/demo/index.html).
+
+You can easily plug in your own implementation that uses a database or anything else.
+
 ## `context`
 This contains a bunch of utility methods, including Karate style "match" operations. You can write some very complex API utilities and mix them into user-interfaces this way. You will probably use the `read()` function the most.
 
