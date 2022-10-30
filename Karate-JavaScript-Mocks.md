@@ -23,7 +23,7 @@ If you pass a JavaScript file (with a `.js` extension) as the single `-m` or `--
 Also note that [`-s` or `--ssl`](https://github.com/karatelabs/karate/tree/master/karate-netty#ssl) can be used if needed.
 
 ## Java API
-The API is designed to be flexible and support controlling all the aspects you will need, such as HTTP session management. The Karate UI (Web Browser) automation regression suite uses the new mock-engine to serve both dynamic HTML and JS where needed. Here is an [example](https://github.com/karatelabs/karate/blob/develop/karate-e2e-tests/src/test/java/driver/ServerStarter.java).
+The API is designed to be flexible and support controlling all the aspects you will need, such as HTTP session management. The Karate UI (Web Browser) automation regression suite uses the new mock-engine to serve both dynamic HTML and JS where needed. Here is an [example](https://github.com/karatelabs/karate/blob/develop/karate-e2e-tests/src/test/java/driver/ServerStarter.java). You use the [`HttpServer`](https://github.com/karatelabs/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/http/HttpServer.java) "builder" API to start a server using a config object.
 
 To get a sense of all the customizable options, refer to the [`ServerConfig`](https://github.com/karatelabs/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/http/ServerConfig.java) class.
 
