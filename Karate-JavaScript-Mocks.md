@@ -105,6 +105,15 @@ Helper to generate a UUID.
 ### `context.log()`
 Use this to log. Behaves just like the JS `console.log()` but ensures objects in the Karate JS engine are pretty printed.
 
+### `context.http()`
+This is where things get really interesting. You can make an HTTP call to any end-point, and decide what to do with the response.
+
+```js
+var res = context.http('https://jsonplaceholder.typicode.com/users').get().body;
+```
+
+To understand how to use the HTTP client "builder" returned by `context.http()`, refer to the source of [`HttpRequestBuilder`](https://github.com/karatelabs/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/http/HttpRequestBuilder.java).
+
 To get a sense of all the other utility methods in the `context` object, refer to the source: [`ServerContext`](https://github.com/karatelabs/karate/blob/develop/karate-core/src/main/java/com/intuit/karate/http/ServerContext.java).
 
 # Advanced Example - Open API Documentation
