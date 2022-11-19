@@ -105,6 +105,15 @@ Helper to generate a UUID.
 ### `context.log()`
 Use this to log. Behaves just like the JS `console.log()` but ensures objects in the Karate JS engine are pretty printed.
 
+### `context.match()`
+Brings the power of Karate's [`match`](https://github.com/karatelabs/karate#match) into this JS syntax. The result would be [as explained here](https://stackoverflow.com/a/50350442/143475).
+
+```js
+var result = context.match(actualJson, expectedJson);
+// if you want to specify the match type, you can use a string as the first argument
+result = context.match('contains', actualJson, expectedJson);
+```
+
 ### `context.http()`
 This is where things get really interesting. You can make an HTTP call to any end-point, and decide what to do with the response.
 
