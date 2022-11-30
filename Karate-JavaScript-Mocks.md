@@ -63,7 +63,7 @@ Also see the image at the start of this page for an example.
 See `request.pathMatches()` above.
 
 ### `request.header('<name>')`
-Get a single header. Will always return a single value, so if you are expecting multi-value headers in the request, use `request.headers['<name'>]`.
+Get a single header. Will always return a single value, so if you are expecting multi-value headers in the request, use `request.headerValues('<name>')`.
 
 ### `request.headers`
 Return all the headers as a multi-value map (JSON).
