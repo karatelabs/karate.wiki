@@ -42,7 +42,7 @@ Get the body, if valid JSON, this will be a JS object ready to use for convenien
 ### `request.param('<name>')`
 Gets the value of a query parameter by name and returns a string. This always returns a single (the first available) value, so if you are expecting multiple values with the same name in the request, use `request.params['<name']`.
 
-Helper variants exist such as `request.paramInt()`, `request.paramBool()`, `request.paramOr()` (that takes a second argument to return a default value) and `request.paramOrNull()`. For convenience, a param is considered "not present" not just when the name is missing from the request, but even if the value is an empty or blank string.
+Helper variants exist such as `request.paramInt()`, `request.paramBool()`, `request.paramOr()` (that takes a second argument to return a default value) and `request.paramOrNull()`. For HTML form-handling convenience, a param is considered "not present" not just when the name is missing from the request, but even if the value is an empty or blank string.
 
 ### `request.params`
 Returns all the request parameters as a multi-value map (JSON). So if you are expecting multiple values for a named param, you can do `request.param['<name>']` which returns an array of strings.
