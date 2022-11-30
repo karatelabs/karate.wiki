@@ -43,7 +43,7 @@ Get the body, if valid JSON, this will be a JS object ready to use for convenien
 Gets the value of a query parameter by name. This always returns a single (the first available) value, so if you are expecting multiple values with the same name in the request, use `request.params['<name']`.
 
 ### `request.params`
-Returns all the request parameters as a multi-value map (JSON).
+Returns all the request parameters as a multi-value map (JSON). So if you are expecting multiple values for a named param, you can do `request.param['<name>']`.
 
 ### `request.pathMatches('<pattern>')`
 Returns `true` if the request path matches the pattern, for example:
