@@ -2,7 +2,7 @@ With [GitHub Codespaces](https://github.com/features/codespaces), it takes just 
 
 <a href="https://youtu.be/aJ7WdHM1t94"><img height="400" src="https://user-images.githubusercontent.com/915480/214851998-9e75b4a6-5560-49c6-a764-5ca714f0469a.gif"></a>
 
-[Watch ](https://youtu.be/aJ7WdHM1t94)how you can run a Karate API test in less than a minute in GitHub Codespaces using the official Karate Visual Studio Code plugin. You can view Test Summary and Feature / Scenario reports without leaving your IDE.
+[Watch ](https://youtu.be/aJ7WdHM1t94)how you can run a Karate API test in less than a minute in GitHub Codespaces using the official [Karate Visual Studio Code plugin](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate). You can view Test Summary and Feature / Scenario reports without leaving your IDE.
 
 <a href="https://youtu.be/aJ7WdHM1t94"><img height="400" src="https://user-images.githubusercontent.com/915480/214324137-e522b43a-93fa-4688-878b-29272ec01715.gif"></a>
 
