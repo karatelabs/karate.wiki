@@ -1,3 +1,12 @@
+# ⚠️ Karate 1.4.0 does not include the ZIP Release any more
+## These instructions have yet to be updated
+
+If you want to evaluate Karate Robot, please ask a question on Stack Overflow for updated instructions on how to use it with the [official VS Code extension](https://github.com/karatelabs/karate/wiki/IDE-Support).
+
+Or if you are familiar with Java, embedding the Maven dependency is good enough.
+
+***
+
 To make this a comprehensive guide, this will take you through the process of installing [Karate Robot](https://github.com/intuit/karate/tree/develop/karate-robot) on a freshly provisioned Windows box from [AWS](https://aws.amazon.com/windows). You may be able to skip some of the steps (e.g. installing Java) depending on what already exists in your environment.
 
 The main pre-requisites are
