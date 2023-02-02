@@ -1,3 +1,5 @@
+> ⚠️ The ZIP Release will not be available in Karate 1.4.0 onwards. Use the [official IDE plugins](https://github.com/karatelabs/karate/wiki/IDE-Support) instead.
+
 Karate can be used as a [stand-alone executable](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar), ideal for teams that don't want to use a Java IDE. And you get all the features such as API [test-doubles](https://github.com/intuit/karate/tree/master/karate-netty) (or mocks) and [UI automation](https://github.com/intuit/karate/tree/master/karate-core) with [parallel-execution](https://github.com/intuit/karate/tree/master/karate-netty#parallel-execution).
 
 ## No Need to Compile Code
