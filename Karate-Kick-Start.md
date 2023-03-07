@@ -14,7 +14,8 @@ Open a new project and create a folder if required. This is where you can place 
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/915480/223573918-dbe3ac0e-fd6f-41ff-9bd2-3c04dfc0dec2.png">
 
-
+## Create First API Call
+<img width="826" alt="image" src="https://user-images.githubusercontent.com/915480/223574435-44c209f2-994c-4566-a342-c46d295f47f7.png">
 
 # IntelliJ
 
