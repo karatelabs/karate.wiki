@@ -12,10 +12,46 @@ Make sure you choose the one from Karate Labs. It will have a verified "blue tic
 ## Create Project Folder
 Open a new project and create a folder if required. This is where you can place your Karate tests. Tests are in files with a `*.feature` extension. Here below, we created a project folder called `karate-demo` and we are now creating a file called `httpbin.feature`.
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/915480/223573918-dbe3ac0e-fd6f-41ff-9bd2-3c04dfc0dec2.png">
+<img height="200" alt="image" src="https://user-images.githubusercontent.com/915480/223573918-dbe3ac0e-fd6f-41ff-9bd2-3c04dfc0dec2.png">
 
 ## Create First API Call
-<img width="826" alt="image" src="https://user-images.githubusercontent.com/915480/223574435-44c209f2-994c-4566-a342-c46d295f47f7.png">
+
+Cut and paste the following text into the new file you created. This is a simple HTTP `POST` call to a URL at `https://httpbin.org`.
+
+```cucumber
+Feature:
+
+Scenario:
+  * url 'https://httpbin.org/anything'
+  * request { myKey: 'myValue' }
+  * method post
+```
+<img height="250" alt="image" src="https://user-images.githubusercontent.com/915480/223574435-44c209f2-994c-4566-a342-c46d295f47f7.png">
+
+## Run Karate Script
+
+Now click on the `Run` "codelens" to run the test:
+
+<img height="250" alt="image" src="https://user-images.githubusercontent.com/915480/223574843-fad8b020-8e0c-4e96-94a6-37ddb9737cef.png">
+
+## View HTML Report
+
+The "Output" tab should be visible with the log of all the HTTP calls and test results. Click on the link as shown below to open the HTML report.
+
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/915480/223575089-58a0fff7-e3d5-4a49-b1eb-4d659d728edf.png">
+
+## Add an Assertion
+
+Add the following 2 lines to the test script, you can cut-and-paste from the text below. This is an easy to read check if the HTTP status code in the response is `200` and whether the JSON returned in the API response contains the data expected.
+
+```cucumber
+  * status 200
+  * match response.json == { myKey: 'myValue' }  
+```
+
+<img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/223575590-0698c9fb-9e61-47ab-a613-03a704c3eb2f.png">
+
+You can re-run the test and make sure the assertions pass. Change the `200` or the `myValue` to see what happens if an assertion fails. Refresh the HTML report in the browser to see what a failure looks like in the HTML report.
 
 # IntelliJ
 
