@@ -1,7 +1,7 @@
 # ⚠️ Karate 1.4.0 does not include the ZIP Release any more
 ## These instructions have yet to be updated
 
-If you want to evaluate Karate Robot, please ask a question on Stack Overflow for updated instructions on how to use it with the [official VS Code extension](https://github.com/karatelabs/karate/wiki/IDE-Support).
+If you want to evaluate Karate Robot, please ask a question on Stack Overflow for updated instructions on how to use it with the [official VS Code extension](https://github.com/karatelabs/karate/wiki/IDE-Support). And there is no need to install a Java runtime, the plugin has it built-in. You will need to add the `karate-robot.jar` manually to the classpath and this is easy to do in the extension settings.
 
 Or if you are familiar with Java, embedding the Maven dependency is good enough.
 
