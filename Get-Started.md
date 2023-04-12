@@ -4,9 +4,9 @@ Choose one of the links below.
 
 ## [Visual Studio Code](https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code)
 
-JetBrains IntelliJ
+## [JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
 
-Maven and Gradle
+## Maven and Gradle
 
 Other Runtime Options
 
