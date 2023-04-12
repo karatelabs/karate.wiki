@@ -27,3 +27,8 @@ Click on the `>>` icon in the code-editor (on the same line where `Feature:` app
 
 <img width="771" alt="image" src="https://user-images.githubusercontent.com/915480/231373427-ca6fc61c-93ed-4fba-b011-8d03e05431b1.png">
 
+## View Reports
+
+After running a test, you will see the test results window in your IDE. If you scroll all the way down on the console (button highlighted in red), you will see a link to open the HTML report.
+
+![image](https://user-images.githubusercontent.com/915480/231374763-542724cd-7cb3-40f3-8b44-da60bd1cbbc7.png)
