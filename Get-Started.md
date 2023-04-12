@@ -8,6 +8,8 @@ Choose one of the links below.
 
 ## [Maven and Gradle](https://github.com/karatelabs/karate/wiki/Get-Started:-Maven-and-Gradle)
 
+## [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces)
+
 ## [Other Runtime Options](https://github.com/karatelabs/karate/wiki/Get-Started:-Other-Runtime-Options)
 
 ## [Sample Projects on GitHub](https://github.com/karatelabs/karate/wiki/Get-Started:-Sample-Projects-on-GitHub)
