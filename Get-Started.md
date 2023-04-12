@@ -51,14 +51,4 @@
      If you are looking to get started with the Standalone JAR, JBang, NPM or Docker
    </td>
   </tr>
-  <tr> 
-    <th>
-      <h3>
-          <a href="https://github.com/karatelabs/karate/wiki/Get-Started:-Sample-Projects-on-GitHub">Sample Projects on GitHub</a>
-      </h3>
-   </th>
-   <td>
-     Example projects you can use as a starting point
-   </td>
-  </tr>
 </table>
