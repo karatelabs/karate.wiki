@@ -1,6 +1,6 @@
 Welcome to the Karate wiki !
 
-Most of the user-documentation is within the main [`README`](https://github.com/karatelabs/karate).
+Most of the user-documentation is within the main [README](https://karatelabs.github.io/karate).
 
 If you are looking for a quick-start guide, go here: [Get Started](https://github.com/karatelabs/karate/wiki/Get-Started).
 
