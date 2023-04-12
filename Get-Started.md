@@ -6,8 +6,8 @@ Choose one of the links below.
 
 ## [JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
 
-## Maven and Gradle
+## [Maven and Gradle](https://github.com/karatelabs/karate/wiki/Get-Started:-Maven-and-Gradle)
 
-Other Runtime Options
+## [Other Runtime Options]()
 
-Sample Projects on GitHub
+## [Sample Projects on GitHub]()
