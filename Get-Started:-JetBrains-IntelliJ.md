@@ -10,16 +10,31 @@ Click on the `Install` button. After the install you may be asked to restart Int
 
 ## Open a Project
 
-### Using the Maven Archetype
-If you are new to Karate, you can use the Karate Maven archetype to create a simple starter project. When you click `New Project` from within IntelliJ, you can choose `Maven Archetype` as the "Generator" on the left. 
+When you open IntelliJ you should see a dialog where you can create a `New Project` like this (when `Projects` is selected on the left).
 
-For "Catalog" choose `Maven Central`. You should see something like this below. Here we are using Karate version 1.4.0 - but you can use the [latest version](https://github.com/karatelabs/karate#quickstart) as per the documentation.
+![image](https://user-images.githubusercontent.com/915480/231375858-fd228b3d-b90e-4dc0-b02a-9b25d8ea6ece.png)
+
+### Using the Maven Archetype
+If you are new to Karate, you can use the Karate Maven archetype to create a simple starter project. 
+
+After you click `New Project` you can choose `Maven Archetype` as the "Generator" on the left. 
+
+For "Catalog" choose `Maven Central`. Then type `com.intuit.karate:karate-archetype` into the `Archetype` field.
+
+You should see something like this below. Here we are using Karate version 1.4.0 - but you can use the [latest version](https://github.com/karatelabs/karate#quickstart) as per the documentation.
 
 <img width="938" alt="image" src="https://user-images.githubusercontent.com/915480/231372378-7cdf9c5d-ae17-4e91-a1ee-d696ab615d1d.png">
 
 Now click the `Create` button and once done, you should have a valid Karate Maven / Java project ready. Here below, we have opened the sample `users.feature`.
 
 <img width="1025" alt="image" src="https://user-images.githubusercontent.com/915480/231373110-5b2c8310-79b3-40c2-aa50-894760e14378.png">
+
+### Other Ways to Create a Project
+* If you have Maven installed, you can follow [these instructions](https://github.com/karatelabs/karate#quickstart) and then open the project in IntelliJ.
+* If you have Git installed, you can clone [this project](https://github.com/ptrthomas/karate-test). You can even choose the `Get From VCS` option after you [open IntelliJ](#open-a-project) and type in the Git URL as shown below.
+
+<img width="762" alt="image" src="https://user-images.githubusercontent.com/915480/231377758-127c83dd-02ec-4860-97b9-cec09e0cfe0f.png">
+
 
 ## Run A Test
 
