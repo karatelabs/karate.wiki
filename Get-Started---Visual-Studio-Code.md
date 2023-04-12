@@ -1,11 +1,9 @@
-# Visual Studio Code
+First, you will need [Visual Studio Code](https://code.visualstudio.com/) installed.
 
 ## Install Extension
-This is the link to the official VS Code Extension from Karate Labs: [Karate](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate)
+The official VS Code Extension from Karate Labs can be found here: [Karate](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate). To easily install it from within VS Code, click on the "Plugins" icon in the activity-bar and search for "karate".
 
-To easily install from VS Code, click on the "Plugins" icon in the activity-bar and search for "karate".
-
-Make sure you choose the one from Karate Labs. It will have a verified "blue tick" and the logo is in the shape of a circle.
+Make sure you choose the one from Karate Labs as shown below. It will have a verified "blue tick" and the logo is in the shape of a circle.
 
 <img height="350" src="https://user-images.githubusercontent.com/915480/223573153-5de670a5-06bd-404a-8b38-4ba9869804c1.png"/>
 
@@ -52,8 +50,4 @@ Add the following 2 lines to the test script, you can cut-and-paste from the tex
 <img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/223575590-0698c9fb-9e61-47ab-a613-03a704c3eb2f.png">
 
 You can re-run the test and make sure the assertions pass. Change the `200` or the `myValue` to see what happens if an assertion fails. Refresh the HTML report in the browser to see what a failure looks like in the HTML report.
-
-# IntelliJ
-
-# Java Maven
 
