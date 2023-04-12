@@ -22,6 +22,8 @@ Refer to the screenshot below.
 
 ## Run Karate Test
 
+Yes, getting up and running with Karate ion GitHub Codespaces is just that simple and a matter of a few clicks in just your browser !
+
 Now you can open (or create) any Karate `*.feature` file and run it.
 
 <img width="801" alt="image" src="https://user-images.githubusercontent.com/915480/231462459-5de1a841-21aa-44c0-94b6-d1bff6ec500f.png">
