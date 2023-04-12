@@ -10,4 +10,4 @@ Choose one of the links below.
 
 ## [Other Runtime Options](https://github.com/karatelabs/karate/wiki/Get-Started:-Other-Runtime-Options)
 
-## [Sample Projects on GitHub]()
+## [Sample Projects on GitHub](https://github.com/karatelabs/karate/wiki/Get-Started:-Sample-Projects-on-GitHub)
