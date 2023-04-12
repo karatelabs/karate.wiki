@@ -1,4 +1,4 @@
-The official [Visual Studio Code extension for Karate](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) has excellent support for GitHub Codespaces.
+The official [Visual Studio Code extension for Karate](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) has excellent support for GitHub Codespaces. You don't need to install anything locally, everything works remotely withiin your browser.
 
 ## Video Demo
 
@@ -16,4 +16,13 @@ Click on the `Code` button to bring up the Codespaces dialog where you can creat
 
 Once the project has opened in your browser, switch to the `Extensions` explorer and type in `karate` in the search box. Make sure you select the official Karate extension from Karate Labs where the logo is in the shape of a circle.
 
-![image](https://user-images.githubusercontent.com/915480/231461508-0374d8fd-3ed4-4b01-ad03-218a6e968777.png)
+Refer to the screenshot below.
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/915480/231461508-0374d8fd-3ed4-4b01-ad03-218a6e968777.png">
+
+## Run Karate Test
+
+Now you can open (or create) any Karate `*.feature` file and run it.
+
+<img width="801" alt="image" src="https://user-images.githubusercontent.com/915480/231462459-5de1a841-21aa-44c0-94b6-d1bff6ec500f.png">
+
