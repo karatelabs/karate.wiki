@@ -8,11 +8,11 @@ You can use this as an example: [karate-test](https://github.com/ptrthomas/karat
 
 Click on the `Code` button to bring up the Codespaces dialog where you can create a new Codespace.
 
-![image](https://user-images.githubusercontent.com/915480/231460152-4d7f9b03-f0e2-4837-9271-1c9bdcdce365.png)
+<img width="900" alt="image" src="https://user-images.githubusercontent.com/915480/231460152-4d7f9b03-f0e2-4837-9271-1c9bdcdce365.png">
 
 Or you can choose a simpler "template" project which is this one: [karate-template](https://github.com/karatelabs/karate-template)
 
-![image](https://user-images.githubusercontent.com/915480/232016229-83725700-fe0a-4272-9456-1341008258eb.png)
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/915480/232016229-83725700-fe0a-4272-9456-1341008258eb.png">
 
 ## Install Official Karate Extension
 
@@ -20,7 +20,7 @@ Once the project has opened in your browser, switch to the `Extensions` explorer
 
 Refer to the screenshot below.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/915480/231461508-0374d8fd-3ed4-4b01-ad03-218a6e968777.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/915480/232120793-4e9147a7-393b-4584-9b2d-7990f869ee4a.png">
 
 ## Run Karate Test
 
@@ -28,5 +28,5 @@ Yes, getting up and running with Karate on GitHub Codespaces is that simple - wi
 
 Now you can open (or create) any Karate `*.feature` file and run it.
 
-<img width="801" alt="image" src="https://user-images.githubusercontent.com/915480/231462459-5de1a841-21aa-44c0-94b6-d1bff6ec500f.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/915480/231462459-5de1a841-21aa-44c0-94b6-d1bff6ec500f.png">
 
