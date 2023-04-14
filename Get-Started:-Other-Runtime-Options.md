@@ -1,10 +1,19 @@
 ## Standalone JAR
 
-Refer to the Karate documentation: [Standalone JAR](https://karatelabs.github.io/karate/karate-netty/#standalone-jar)
+*All* of Karate (core API testing, parallel-runner / HTML reports, the debugger-UI, mocks and web / UI automation) is available as a *single*, executable JAR file. This is ideal for handing off to UI / web-dev teams for example, who don't want to mess around with a Java IDE. The official [Visual Studio Code plugin](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) embeds the Karate JAR and runtime for your convenience.
 
-## JBang
+The only pre-requisite (if not using [jbang](#jbang)) is the [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Note that the "lighter" JRE is sufficient, not the full-blown JDK (Java Development Kit). At least Java 8 is required, and there's a good chance you already have it installed. You can confirm this by typing `java -version` on the command line.
 
-Refer to the Karate documentation: [JBang](https://karatelabs.github.io/karate/karate-netty/#jbang)
+> Tip: Rename the file to `karate.jar` to make the [commands](#usage) easier to type !
+
+Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". And look for the file with the name: `karate-<version>.jar`:
+
+You can view the command line help with the `-h` option:
+```
+java -jar karate.jar -h
+```
+
+For a complete description of all command line options, refer to: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage)
 
 ## Docker
 
@@ -15,3 +24,39 @@ There are some tips, tricks and recipes in this thread: [https://github.com/kara
 ## NPM
 
 There is official Karate support for NPM, this can make it easy to introduce Karate into some CI / CD pipelines: [karate-npm](https://github.com/karatelabs/karate-npm)
+
+
+## JBang
+Note that you can easily run Karate or even install applications based on Karate using [`jbang`](https://www.jbang.dev). It will take care of setting up a local Java runtime, which is really convenient. Note that jbang itself is [super-easy to install](https://www.jbang.dev/documentation/guide/latest/installation.html) and there is even a "[Zero Install](https://www.jbang.dev/documentation/guide/latest/installation.html#zero-install)" option.
+
+With jbang installed, you can do this (since a [`jbang-catalog.json`](https://www.jbang.dev/documentation/guide/latest/alias_catalogs.html) is present within the [karatelabs/jbang-catalog](https://github.com/karatelabs/jbang-catalog) GitHub repository :
+
+```
+jbang karate@karatelabs -h
+```
+
+What's *really* interesting is that you can install `karate` as a local command-line application !
+
+> please replace `RELEASE` with the exact / version of Karate you intend to use if applicable
+
+```
+ jbang app install --name karate com.intuit.karate:karate-core:RELEASE:all
+```
+
+And now the command `karate` will be available in your terminal (after opening a new one or having re-loaded environment settings).
+
+Which would make using Karate as easy as this !
+
+```
+karate -h
+```
+
+You can script complex automation, using the [Java API](https://github.com/karatelabs/karate#java-api) that Karate makes available. So if you have a file called `myscript.java` written as a jbang script, you can install it as a system-wide command called `myscript` like this:
+
+```
+ jbang app install --name myscript myscript.java
+```
+
+Refer to the [jbang documentation](https://github.com/jbangdev/jbang) for more options.
+
+Refer to the Karate documentation: [JBang](https://karatelabs.github.io/karate/karate-netty/#jbang)
