@@ -53,3 +53,6 @@ Add the following 2 lines to the test script, you can cut-and-paste from the tex
 
 You can re-run the test and make sure the assertions pass. Change the `200` or the `myValue` to see what happens if an assertion fails. Refresh the HTML report in the browser to see what a failure looks like in the HTML report.
 
+## Do More
+
+You can now refer to the [documentation](https://github.com/karatelabs/karate#setting-and-using-variables) and [examples](https://github.com/karatelabs/karate/tree/master/karate-demo) for more complex tests !
