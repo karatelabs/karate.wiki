@@ -29,7 +29,7 @@ If you want to create a `pom.xml` yourself (or add Karate as a dependency to an 
 The latest Karate version can always be found [here](https://github.com/karatelabs/karate/releases). 
 
 ### Run Maven Archetype
-Use the Karate Maven archetype to create a skeleton project with one command. Or if you want to clone a sample GitHub project, skip to the [GitHub Template](#github-template) below.
+Use the Karate Maven archetype to create a skeleton project with one command. Or if you want to clone a sample GitHub project, skip to the [GitHub Template](#github-template).
 
 > If you are behind a corporate proxy, or especially if your local Maven installation has been configured to point to a repository within your local network, the command below may not work. One workaround is to temporarily disable or rename your Maven [`settings.xml`](https://maven.apache.org/settings.html) file, and try again.
 
