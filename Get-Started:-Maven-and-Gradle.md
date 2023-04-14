@@ -29,7 +29,7 @@ mvn archetype:generate \
 This will create a folder called `myproject` (or whatever you set the name to).
 
 ### GitHub Template
-
+Clone this GitHub project and follow the instructions in the README: [karate-template](https://github.com/karatelabs/karate-template)
 
 ## Gradle
 
