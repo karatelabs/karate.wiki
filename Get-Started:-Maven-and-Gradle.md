@@ -45,6 +45,7 @@ Now you can run the example tests using `mvn test`. Go to the `/target/karate-re
 * Clone the [GitHub Template](#github-template) or download that project as a ZIP file and extract it
   * A more complicated GitHub project you could clone is [karate-test](https://github.com/ptrthomas/karate-test)
 * You can get a sample Gradle file from [this wiki page](https://github.com/karatelabs/karate/wiki/Gradle). Save it as `build.gradle` in the newly created project folder
+  * Optionally, you can also delete the `pom.xml` file which is only for Maven
 * Run this command: `gradle test`
   * You can add `--info` to see the log output and HTTP traffic on the console
 * Go to the `/build/karate-reports` folder to see the HTML reports.
