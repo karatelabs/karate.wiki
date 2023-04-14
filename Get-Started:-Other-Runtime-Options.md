@@ -1,3 +1,5 @@
+For all the options below, you can use the simple [Karate GitHub Template](https://github.com/karatelabs/karate/wiki/Get-Started:-Maven-and-Gradle#github-template) as a sample project.
+
 ## Standalone JAR
 
 *All* of Karate (core API testing, parallel-runner / HTML reports, the debugger-UI, mocks and web / UI automation) is available as a *single*, executable JAR file. This is ideal for handing off to UI / web-dev teams for example, who don't want to mess around with a Java IDE. The official [Visual Studio Code plugin](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) embeds the Karate JAR and runtime for your convenience.
