@@ -1,6 +1,6 @@
 ## Maven
 
-Note that if you use IntelliJ, it includes Maven and installing Java would be easier. You can follow these instructions: [Get Started: JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
+> IntelliJ includes Maven and installing Java would be easier. If you want to try that, go here: [Get Started: JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
 
 ### Install a JDK
 Maven requires a Java Development Kit to be installed. You can get one here: https://www.oracle.com/java/technologies/downloads/
