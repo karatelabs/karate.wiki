@@ -52,6 +52,8 @@ The "foolproof" way to build Karate using OpenJDK 11 and Docker goes like this. 
 
 Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "cache" (which saves time), but you can omit it if needed for a true "from scratch" experience. But you most likely should use it, because it makes sure the Java libraries (JAR files) are "installed" locally so that you can refer to them in your maven `pom.xml`.
 
+If you are on Windows, [refer to this](https://stackoverflow.com/a/41489151/143475) for equivalents of the `$(pwd)` etc.
+
 ```
 docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn clean install -P pre-release -pl -karate-robot
 ```
