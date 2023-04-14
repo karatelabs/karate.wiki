@@ -2,6 +2,8 @@ The official Karate plugins work for both IntelliJ IDEA and the Community Editio
 
 ## Install Plugin
 
+The Karate official plugin can be found on the JetBrains Market place here: [Karate](https://plugins.jetbrains.com/plugin/19232-karate). It will be easier to install from within the IDE, read on below.
+
 From within the IDE, go to the `Settings` dialog (typically accessible via `File -> Settings -> Plugins`) and select `Plugins` on the left. Type `karate` into the search field (for the `Marketplace`) as shown below.
 
 <img width="1171" alt="image" src="https://user-images.githubusercontent.com/915480/231367398-5e5a9c9f-4905-422c-887c-21778019fa94.png">
