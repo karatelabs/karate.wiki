@@ -10,6 +10,10 @@ Click on the `Code` button to bring up the Codespaces dialog where you can creat
 
 ![image](https://user-images.githubusercontent.com/915480/231460152-4d7f9b03-f0e2-4837-9271-1c9bdcdce365.png)
 
+Or you can choose a simpler "template" project which is this one: [karate-template](https://github.com/karatelabs/karate-template)
+
+![image](https://user-images.githubusercontent.com/915480/232016229-83725700-fe0a-4272-9456-1341008258eb.png)
+
 ## Install Official Karate Extension
 
 Once the project has opened in your browser, switch to the `Extensions` explorer and type in `karate` in the search box. Make sure you select the official Karate extension from Karate Labs where the logo is in the shape of a circle.
