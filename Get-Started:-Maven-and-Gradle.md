@@ -11,7 +11,7 @@ Note that [OpenJDK](https://openjdk.org/install/) also works.
 Maven can be downloaded from here: https://maven.apache.org/download.cgi - and then follow the [installation instructions](https://maven.apache.org/install.html).
 
 ### Maven Dependencies
-Karate Maven projects are recommended to have a particular directory structure and [`pom.xml`](https://github.com/karatelabs/karate-template/blob/main/pom.xml).
+Karate Maven projects are recommended to have a [particular directory structure](https://github.com/karatelabs/karate#naming-conventions) and [`pom.xml`](https://github.com/karatelabs/karate-template/blob/main/pom.xml). The options below give you a ready-to-use project with both in place.
 * Recommended: You can use the [Karate GitHub Template](#github-template) 
 * Or generate a fresh Maven project locally using the [Maven Archetype](#run-maven-archetype) below.
 
