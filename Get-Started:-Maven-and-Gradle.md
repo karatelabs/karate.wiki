@@ -33,7 +33,7 @@ Now you can run the example tests using `mvn test`. Go to the `/target/karate-re
 ### GitHub Template
 
 * Clone this GitHub project: [karate-template](https://github.com/karatelabs/karate-template).
-* If you have Maven installed, you can open a terminal, run `mvn test` and see the results.
+* If you have [Maven installed](#maven), you can open a terminal, run `mvn test` and see the results.
 * Or you can choose to open the project folder in Visual Studio Code and follow the instructions here to run `users.feature`: [Visual Studio Code](https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code#run-karate-script)
 * You can also open this project in IntelliJ with the Karate plugin installed: [JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
 * To use Gradle, read the section below.
