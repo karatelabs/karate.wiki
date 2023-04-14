@@ -23,7 +23,7 @@ Wrapping Karate into a Docker container is simple, most teams just base off a Ma
 
 There are some tips, tricks and recipes in this thread: [https://github.com/karatelabs/karate/issues/396](https://github.com/karatelabs/karate/issues/396)
 
-For example this is how you can run tests without installing Java or Maven, and all you need is Docker installed:
+For example this is how you can run tests without installing Java or Maven, and all you need is [Docker installed](https://docs.docker.com/engine/install/):
 
 ```bash
 docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn test
