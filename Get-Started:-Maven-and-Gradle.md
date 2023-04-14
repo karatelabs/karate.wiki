@@ -13,6 +13,19 @@ Maven can be downloaded from here: https://maven.apache.org/download.cgi - and t
 ### Maven Dependencies
 Karate Maven projects are recommended to have a particular directory structure and [`pom.xml`](https://github.com/karatelabs/karate-template/blob/main/pom.xml). You can use the [Karate GitHub Template](#github-template) or generate a fresh Maven project locally using the instructions below.
 
+If you want to create a `pom.xml` yourself (or add Karate as a dependency to an existing project) you can use the below snippet. But make sure you refer to the documentation on [naming conventions](https://github.com/karatelabs/karate#folder-structure) and [how to run tests](https://github.com/karatelabs/karate#parallel-execution).
+
+```xml
+    <dependency>
+        <groupId>com.intuit.karate</groupId>
+        <artifactId>karate-core</artifactId>
+        <version>${karate.version}</version>
+        <scope>test</scope>
+    </dependency>
+```
+
+The latest Karate version can always be found [here](https://github.com/karatelabs/karate/releases). 
+
 ### Run Maven Archetype
 Use the Karate Maven archetype to create a skeleton project with one command. Or if you want to clone a sample GitHub project, skip to the [GitHub Template](#github-template) below.
 
