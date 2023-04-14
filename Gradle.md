@@ -2,13 +2,15 @@ Here is a simple `build.gradle` for Karate and JUnit 5. Please also refer to the
 
 Also see other references such as [this one](https://software-that-matters.com/2020/11/25/the-definitive-karate-api-testing-framework-getting-started-guide/).
 
+Make sure you change the `karateVersion` from `X.X.X` to the version you need, the latest one will be visible [here](https://github.com/karatelabs/karate/releases). 
+
 ```gradle
 plugins {
     id 'java'
 }
 
 ext {
-    karateVersion = '1.0.0'
+    karateVersion = 'X.X.X'
 }
 
 dependencies {
