@@ -28,6 +28,8 @@ mvn archetype:generate \
 
 This will create a folder called `myproject` (or whatever you set the name to).
 
+Now you can run the example tests using `mvn test`. Go to the `/target/karate-reports` folder to see the HTML reports.
+
 ### GitHub Template
 
 * Clone this GitHub project: [karate-template](https://github.com/karatelabs/karate-template).
@@ -38,4 +40,10 @@ This will create a folder called `myproject` (or whatever you set the name to).
 
 ## Gradle
 
-Refer to this wiki: [Gradle](https://github.com/karatelabs/karate/wiki/Gradle)
+* Install Gradle from: 
+* Clone the [GitHub Template](#github-template) or download that project as a ZIP file and extract it
+* You can get a sample Gradle file from [this wiki page](https://github.com/karatelabs/karate/wiki/Gradle). Save it as `build.gradle` in the newly created project folder
+* Run this command: `gradle test`
+  * You can add `--info` to see the log output and HTTP traffic on the console
+* Go to the `/build/karate-reports` folder to see the HTML reports.
+* You can also open the Gradle project in [IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ) and use the official Karate plugin
