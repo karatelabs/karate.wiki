@@ -58,5 +58,3 @@ You can script complex automation, using the [Java API](https://github.com/karat
 ```
 
 Refer to the [jbang documentation](https://github.com/jbangdev/jbang) for more options.
-
-Refer to the Karate documentation: [JBang](https://karatelabs.github.io/karate/karate-netty/#jbang)
