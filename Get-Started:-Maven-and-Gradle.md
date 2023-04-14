@@ -11,7 +11,7 @@ Note that [OpenJDK](https://openjdk.org/install/) also works.
 Maven can be downloaded from here: https://maven.apache.org/download.cgi
 
 ### Run Maven Archetype
-Use the Karate Maven archetype to create a skeleton project with one command. Or if you want to clone a sample GitHub project, skip to the next section.
+Use the Karate Maven archetype to create a skeleton project with one command. Or if you want to clone a sample GitHub project, skip to the [GitHub Template](#github-template).
 
 > If you are behind a corporate proxy, or especially if your local Maven installation has been configured to point to a repository within your local network, the command below may not work. One workaround is to temporarily disable or rename your Maven [`settings.xml`](https://maven.apache.org/settings.html) file, and try again.
 
@@ -27,6 +27,9 @@ mvn archetype:generate \
 ```
 
 This will create a folder called `myproject` (or whatever you set the name to).
+
+### GitHub Template
+
 
 ## Gradle
 
