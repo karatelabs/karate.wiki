@@ -8,7 +8,7 @@ Maven requires a Java Development Kit to be installed. You can get one here: htt
 Note that [OpenJDK](https://openjdk.org/install/) also works.
 
 ### Install Maven
-Maven can be downloaded from here: https://maven.apache.org/download.cgi
+Maven can be downloaded from here: https://maven.apache.org/download.cgi - and then follow the [installation instructions](https://maven.apache.org/install.html).
 
 ### Run Maven Archetype
 Use the Karate Maven archetype to create a skeleton project with one command. Or if you want to clone a sample GitHub project, skip to the [GitHub Template](#github-template) below.
