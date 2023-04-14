@@ -53,6 +53,8 @@ Add the following 2 lines to the test script, you can cut-and-paste from the tex
 
 <img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/223575590-0698c9fb-9e61-47ab-a613-03a704c3eb2f.png">
 
+## Get an Assertion to Fail
+
 You can re-run the test and make sure the assertions pass. Change the `200` or the `myValue` to see what happens if an assertion fails. Refresh the HTML report in the browser to see what a failure looks like in the HTML report.
 
 ## Do More
