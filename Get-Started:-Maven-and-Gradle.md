@@ -34,8 +34,10 @@ Now you can run the example tests using `mvn test`. Go to the `/target/karate-re
 
 You will need [Git installed](https://github.com/git-guides/install-git) or an IDE that has Git support built-in.
 
-* Clone this GitHub project: [karate-template](https://github.com/karatelabs/karate-template).
-  * Note that a simpler way to get started is to use [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces) - and you don't need to install anything locally
+> Note that a simpler way to get started is to use [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces) - and you don't need to install anything locally
+
+* Clone this GitHub project: [karate-template](https://github.com/karatelabs/karate-template)
+  * `git clone https://github.com/karatelabs/karate-template.git`
 * If you have [Maven installed](#maven), you can open a terminal, run `mvn test` and see the results.
 * Or you can choose to open the project folder in Visual Studio Code and follow the instructions here to run `users.feature`: [Visual Studio Code](https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code#run-karate-script)
 * You can also open this project in IntelliJ with the Karate plugin installed: [JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
