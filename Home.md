@@ -1,11 +1,42 @@
-Welcome to the Karate wiki !
-
-Most of the user-documentation is within the main [README](https://karatelabs.github.io/karate).
-
-If you are looking for a quick-start guide, go here: [Get Started](https://github.com/karatelabs/karate/wiki/Get-Started).
-
-Here you can find a list of [articles and presentations on Karate](https://github.com/karatelabs/karate/wiki/Community-News).
-
-Also see [How to Submit an Issue](https://github.com/karatelabs/karate/wiki/How-to-Submit-an-Issue) and the [Developer Guide](https://github.com/karatelabs/karate/wiki/Developer-Guide).
-
-Use the navigation-links below to view the other wiki pages available.
+<table>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://github.com/karatelabs/karate/wiki/Get-Started">Get Started</a>
+      </h3>
+   </th>
+   <td>
+     Programming-language neutral options for beginners or Java power users
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://karatelabs.github.io/karate">Main README</a>
+      </h3>
+   </th>
+   <td>
+     All the documentation and syntax reference guide
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://github.com/karatelabs/karate/wiki/How-to-Submit-an-Issue">Submit An Issue</a>
+      </h3>
+   </th>
+   <td>
+     Before submitting an issue, make sure that you read these instructions
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://github.com/karatelabs/karate/wiki/Developer-Guide">Developer Guide</a>
+      </h3>
+   </th>
+   <td>
+     Instructions on how to contribute or build Karate locally
+   </td>
+  </tr>
+</table>
