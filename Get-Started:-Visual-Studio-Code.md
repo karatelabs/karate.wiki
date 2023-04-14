@@ -1,4 +1,4 @@
-> Note that there is an even easier way to run your first Karate test using [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces)
+> Note that there is an even easier way to run your first Karate test using [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces) !
 
 First, you will need [Visual Studio Code](https://code.visualstudio.com/) installed.
 
