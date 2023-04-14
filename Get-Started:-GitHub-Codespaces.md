@@ -4,7 +4,7 @@ You don't need to install anything locally, and everything works remotely, just 
 
 ## Open Existing GitHub project
 
-You can use this as an example: [karate-test](https://github.com/ptrthomas/karate-test)
+You can use this as an example: [karate-test](https://github.com/ptrthomas/karate-test) (or see below for a simpler template).
 
 Click on the `Code` button to bring up the Codespaces dialog where you can create a new Codespace.
 
