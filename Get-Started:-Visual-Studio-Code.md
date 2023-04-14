@@ -42,6 +42,8 @@ The "Output" tab should be visible with the log of all the HTTP calls and test r
 
 ## Add an Assertion
 
+Assertions are the *most* important part of any test and especially API tests ! Karate makes validating JSON payloads super easy.
+
 Add the following 2 lines to the test script, you can cut-and-paste from the text below. This is an easy to read check if the HTTP status code in the response is `200` and whether the JSON returned in the API response contains the data expected.
 
 ```cucumber
