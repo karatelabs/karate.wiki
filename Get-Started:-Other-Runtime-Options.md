@@ -21,10 +21,20 @@ Wrapping Karate into a Docker container is simple, most teams just base off a Ma
 
 There are some tips, tricks and recipes in this thread: [https://github.com/karatelabs/karate/issues/396](https://github.com/karatelabs/karate/issues/396)
 
+For example this is how you can run tests without installing Java or Maven, and all you need is Docker installed:
+
+```bash
+docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn test
+```
+
+For an explanation of the above command, refer: [Docker](https://github.com/karatelabs/karate/wiki/Developer-Guide#docker)
+
 ## NPM
 
-There is official Karate support for NPM, this can make it easy to introduce Karate into some CI / CD pipelines: [karate-npm](https://github.com/karatelabs/karate-npm)
+There is official Karate support for NPM, this can make it easy to introduce Karate into some CI / CD pipelines.
 
+* First install npm: https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
+* Then follow the instructions here: [karate-npm](https://github.com/karatelabs/karate-npm)
 
 ## JBang
 Note that you can easily run Karate or even install applications based on Karate using [`jbang`](https://www.jbang.dev). It will take care of setting up a local Java runtime, which is really convenient. Note that jbang itself is [super-easy to install](https://www.jbang.dev/documentation/guide/latest/installation.html) and there is even a "[Zero Install](https://www.jbang.dev/documentation/guide/latest/installation.html#zero-install)" option.
