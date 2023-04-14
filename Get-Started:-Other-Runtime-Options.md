@@ -49,7 +49,7 @@ jbang karate@karatelabs -h
 
 What's *really* interesting is that you can install `karate` as a local command-line application !
 
-> please replace `RELEASE` with the exact / version of Karate you intend to use if applicable
+> please replace `RELEASE` with the [exact / version of Karate](https://github.com/karatelabs/karate/releases) you intend to use if applicable
 
 ```
  jbang app install --name karate com.intuit.karate:karate-core:RELEASE:all
