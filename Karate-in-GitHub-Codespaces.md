@@ -17,3 +17,7 @@ You can also see all HTTP calls made during a test.
 
 No local installation is required.  Users can be running their first API test in minutes.
 
+## Get Started
+
+Refer to these step-by-step instructions to get started: [Get Started: Karate in GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces)
+
