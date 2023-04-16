@@ -1,3 +1,5 @@
+## Install IntelliJ
+
 The official Karate plugins work for both IntelliJ IDEA and the Community Edition. They can be downloaded from here: [https://www.jetbrains.com/idea/download](https://www.jetbrains.com/idea/download)
 
 ## Install Plugin
