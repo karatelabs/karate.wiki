@@ -1,3 +1,5 @@
+## Install Visual Studio Code
+
 First, you will need [Visual Studio Code](https://code.visualstudio.com/) installed.
 
 > Note that there is an even easier way to run your first Karate test using [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces), and you don't need to install anything.
