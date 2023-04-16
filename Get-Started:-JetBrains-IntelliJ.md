@@ -10,6 +10,8 @@ From within the IDE, go to the `Settings` dialog (typically accessible via `File
 
 <img width="1171" alt="image" src="https://user-images.githubusercontent.com/915480/231367398-5e5a9c9f-4905-422c-887c-21778019fa94.png">
 
+<div><br/></div>
+
 Click on the `Install` button. After the install you may be asked to restart IntelliJ.
 
 ## Open a Project
