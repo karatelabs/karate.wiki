@@ -1,6 +1,6 @@
-> Note that there is an even easier way to run your first Karate test using [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces) !
-
 First, you will need [Visual Studio Code](https://code.visualstudio.com/) installed.
+
+> Note that there is an even easier way to run your first Karate test using [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces), and you don't need to install anything.
 
 ## Install Extension
 The official VS Code Extension from Karate Labs can be found here: [Karate](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate). To easily install it from within VS Code, click on the "Plugins" icon in the activity-bar and search for "karate".
