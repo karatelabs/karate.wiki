@@ -1,6 +1,6 @@
 The official [Visual Studio Code extension for Karate](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) has excellent support for [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Karate-in-GitHub-Codespaces).
 
-You don't need to install anything locally, and everything works remotely, just within your browser.
+You don't need to install anything locally, and everything works remotely, just within your browser. You need a GitHub account and be logged in.
 
 ## Open Existing GitHub project
 
