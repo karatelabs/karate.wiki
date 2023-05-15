@@ -29,12 +29,11 @@ If you just want to build the binaries to test locally, and you have trouble ins
 * and finally, make sure that you update the version of the Karate dependencies (typically `karate-junit5`) in the `pom.xml` (or `build.gradle`) that you are testing to match what was just "built"
   * Gradle users will need to point to [`mavenLocal()`](https://docs.gradle.org/current/userguide/declaring_repositories.html#sub:maven_local)
 
-### Build Standalone JAR and ZIP
+### Build Standalone JAR
 > Note that this is optional if you only need the Maven (or Gradle) artifacts.
 * After you ran the above command, change to the `karate/karate-core` folder
 * `mvn install -P fatjar`
 * you will get the [JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) in `karate/karate-core/target/karate-<version>.jar`
-* you will also get the [ZIP](https://github.com/intuit/karate/wiki/ZIP-Release) in the same location as above, but ending with `.zip`
 
 ### Build Standalone Karate Robot JAR
 > Note that this is optional if you only need the Maven (or Gradle) artifacts.
