@@ -22,6 +22,16 @@
   <tr> 
     <th>
       <h3>
+          <a href="https://github.com/karatelabs/karate-examples/blob/main/README.md">Examples</a>
+      </h3>
+   </th>
+   <td>
+     Examples and demos of integrations with other frameworks
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
           <a href="https://github.com/karatelabs/karate/wiki/How-to-Submit-an-Issue">Submit An Issue</a>
       </h3>
    </th>
