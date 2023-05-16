@@ -22,7 +22,7 @@
   <tr> 
     <th>
       <h3>
-          <a href="">Sauce Labs</a>
+          <a href="https://github.com/karatelabs/karate-examples/tree/main/sauce-labs">Sauce Labs</a>
       </h3>
    </th>
    <td>
