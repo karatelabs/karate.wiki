@@ -7,6 +7,8 @@ Maven requires a Java Development Kit to be installed. You can get one here: htt
 
 Note that [OpenJDK](https://openjdk.org/install/) also works.
 
+Java version 11 or greater is required.
+
 ### Install Maven
 Maven can be downloaded from here: https://maven.apache.org/download.cgi - and then follow the [installation instructions](https://maven.apache.org/install.html).
 
