@@ -48,6 +48,8 @@ mvn archetype:generate \
 
 This will create a folder called `myproject` (or whatever you set the name to).
 
+### Run Tests
+
 Now you can run the example tests using `mvn test`. Go to the `/target/karate-reports` folder to see the HTML reports.
 
 ### GitHub Template
@@ -73,11 +75,19 @@ Note that [OpenJDK](https://openjdk.org/install/) also works.
 
 Java version 11 or greater is required for Karate.
 
-* Install Gradle by following the instructions here: https://gradle.org/install
-* Clone the [GitHub Template](#github-template) or download that project as a ZIP file and extract it
-  * A more complicated GitHub project you could clone is [karate-test](https://github.com/ptrthomas/karate-test)
-* You can get a sample Gradle file from [this wiki page](https://github.com/karatelabs/karate/wiki/Gradle). Save it as `build.gradle` in the newly created project folder
-  * Optionally, you can also delete the `pom.xml` file which is only for Maven
+### Install Gradle
+Follow the instructions here: https://gradle.org/install
+
+### Clone Project
+Clone the [GitHub Template](#github-template) or download that project as a ZIP file and extract it
+
+A more complicated GitHub project you could clone is [karate-test](https://github.com/ptrthomas/karate-test)
+
+### Gradle Dependencies 
+
+Karate Gradle projects are recommended to have a [particular directory structure](https://github.com/karatelabs/karate#naming-conventions). * You can get a sample Gradle file from [this wiki page](https://github.com/karatelabs/karate/wiki/Gradle). Save it as `build.gradle` in the newly created project folder. If a `pom.xml` file exists, you can delete it if you are not going to use Maven.
+
+### Run Tests
 * Run this command: `gradle test`
   * You can also do `gradle test --info` to see the log output and HTTP traffic on the console
 * Go to the `/build/karate-reports` folder to see the HTML reports.
