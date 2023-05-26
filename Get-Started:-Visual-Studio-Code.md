@@ -61,4 +61,4 @@ You can re-run the test and make sure the assertions pass. Change the `200` or t
 
 ## Do More
 
-You can now refer to the [documentation](https://github.com/karatelabs/karate#setting-and-using-variables) and [examples](https://github.com/karatelabs/karate/tree/master/karate-demo) for more complex tests !
+You can now refer to the [documentation](https://github.com/karatelabs/karate#setting-and-using-variables) and [examples](https://github.com/karatelabs/karate-examples/blob/main/README.md) for more complex tests !
