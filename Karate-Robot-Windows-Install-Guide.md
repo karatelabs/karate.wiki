@@ -25,86 +25,53 @@ Click on the extensions icon on the left, and then click on the "gear" icon for 
 
 Find the setting for "Classpath Prefix" and change it to `.,./karate-robot.jar`
 
-<img height="300" src="https://github.com/karatelabs/karate/assets/915480/a4e53645-2cb1-4d44-aaa5-9e556b76e6e3">
+<img height="250" src="https://github.com/karatelabs/karate/assets/915480/a4e53645-2cb1-4d44-aaa5-9e556b76e6e3">
 
-```
-karate src/demo/robot/calc.feature
-```
+Now you are ready to run Karate Robot tests.
 
-Or if it is the "old" version of the Windows Calculator, use this:
+Create a new feature file called `calc.feature` with the following contents:
 
-```
-karate src/demo/robot/calc-old.feature
-```
+```cucumber
+Feature: windows calculator
 
-Here's what the "old" calculator test in action looks like:
-
-<img width="800" src="https://user-images.githubusercontent.com/915480/83353046-689b6a80-a36d-11ea-9883-085a3591c073.png"/>
-
-So at this point you can create and run Karate tests for Windows applications ! But to really get productive, we recommend that you use the Visual Studio Code IDE support.
-
-
-
-### Install the Karate Runner
-
-After installing, open Visual Studio Code and go to "Extensions" (the bottom vertical tab on the left). You can type "karate" in the search-box to find the [Karate Runner](https://marketplace.visualstudio.com/items?itemName=kirkslota.karate-runner) extension.
-
-<img width="400" src="https://user-images.githubusercontent.com/915480/83353145-1d358c00-a36e-11ea-9b1d-22c9c8d268ba.png"/>
-
-### Change Command Line Settings
-
-Click on "Install". After that you should see the "gear" icon, click on it to edit some extra settings needed for Karate Robot. Choose the "Extension Settings" option from the menu.
-
-<img width="550" alt="image" src="https://user-images.githubusercontent.com/915480/83353369-cfba1e80-a36f-11ea-976f-dc6fdab9c040.png"/>
-
-Scroll down to find this setting called "Command Line Args"
-
-<img width="400" src="https://user-images.githubusercontent.com/915480/83353431-33444c00-a370-11ea-9472-2c53c877f8a3.png"/>
-
-Change it to add `karate-robot.jar`. The whole line would be:
-
-```
-java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main
+Scenario:
+* robot { window: 'Calculator', fork: 'calc', highlight: true, highlightDuration: 500 }
+* click('Clear')
+* click('1')
+* click('Add')
+* click('2')
+* click('Equals')
+* match locate('//text{3}').name == '3'
+* screenshot()
 ```
 
-<img width="400" src="https://user-images.githubusercontent.com/915480/83353491-8b7b4e00-a370-11ea-808a-d385c0f57df3.png"/>
+Click on the `Run >>` "CodeLens" to run the test. You should see something like this, and the Windows calculator application should appear and be tested.
 
-Now the IDE is ready to open Karate projects and files and run and even debug tests. Go to `File --> Open Folder` and browse to the Karate / project folder.
+<img width="700" src="https://github.com/karatelabs/karate/assets/915480/6fa463b4-8de0-46df-b91a-5ff519651d28">
 
-Here we have also opened the `calc.feature` (or `calc-old.feature`).
+Click on the link in the log to see the HTML report and it should contain a screenshot of the last step.
 
-<img width="800" src="https://user-images.githubusercontent.com/915480/83353542-f75db680-a370-11ea-9316-4fdca9765876.png"/>
+<img width="700" src="https://github.com/karatelabs/karate/assets/915480/47072db5-8a0f-43a4-ae32-86360eeee491">
 
-Note how you can click on `Karate Run` at the top of the file to run a test. You can try it now, but you will get this error.
+Depending on the version of Windows that you are on, the calculator behaves differently, so use this version of the `calc.feature` if needed:
 
-<img width="600" src="https://user-images.githubusercontent.com/915480/83353616-60ddc500-a371-11ea-9b08-b60df03cb0a2.png"/>
+```cucumber
+Feature: windows calculator
 
-### Change Default Shell
-
-This is because Visual Studio Code uses "powershell" by default instead of "cmd.exe" which is what we need. There is an easy way to set this. Click on the "Task" drop-down you see in the bottom "Terminal" tab and you should see an option to "Select Default Shell" like you see above.
-
-> If you really need to use PowerShell, you can try by modifying the [Command Line Settings](#change-command-line-settings) to have the `-cp` (classpath) argument within single-quotes: e.g. `java -cp 'karate.jar:karate-robot.jar;.' com.intuit.karate.Main`
-
-And now you can choose `cmd.exe`.
-
-<img width="600" src="https://user-images.githubusercontent.com/915480/83353667-c2059880-a371-11ea-8b84-a19df8b0b4d9.png"/>
-
-You can change this any time by going to File --> Preferences --> Settings and searching for "terminal windows". For more information on changing the default terminal on Windows, refer to [this thread on Stack Overflow](https://stackoverflow.com/q/42729130/143475).
-
-<img width="400" src="https://user-images.githubusercontent.com/915480/83353721-304a5b00-a372-11ea-9558-479110995fce.png"/>
-
-Now try clicking again on "Karate Run" in the `Feature:` and it should work. Note that you can see reports in the `target/surefire-reports` folder - which even includes screenshots if requested as part of the test-script.
-
-<img width="800" src="https://user-images.githubusercontent.com/915480/83353950-a4d1c980-a373-11ea-80de-07993522376e.png" width="700"/>
+Scenario:
+* robot { window: 'Calculator', fork: 'calc', highlight: true, highlightDuration: 500 }
+* click('Clear')
+* click('One')
+* click('Plus')
+* click('Two')
+* click('Equals')
+* match locate('#CalculatorResults').name == 'Display is 3'
+* screenshot()
+* click('Close Calculator')
+```
 
 ### Debug Mode
-This is a must for writing and maintaining tests and one of the best things about the IDE support. Try clicking on "Karate Debug". This one-time prompt to select a "Debug Configuration" will come up. You can choose `Karate (debug)`.
-
-<img width="400" src="https://user-images.githubusercontent.com/915480/83353992-fed28f00-a373-11ea-932d-c18fac97de45.png"/>
-
-You don't have to change the default "Launch Configuration" that will be created. You can close this `launch.json` tab now and get back to the feature file.
-
-<img width="800" src="https://user-images.githubusercontent.com/915480/83354043-448f5780-a374-11ea-957f-c4f9ecfdb8c0.png"/>
+This is a must for writing and maintaining tests and one of the best things about the IDE support. This requires you [purchase a paid subscription](https://github.com/karatelabs/karate-vscode-extension#pro-upgrade).
 
 Now try "Karate Debug" again, but this time before you do anything, set a break-point, see the red-dot on line 12 below.
 
@@ -125,22 +92,26 @@ Hit ENTER and you should see this. You can try other commands such as `highlight
 Note that you can even [step *back* and edit & hot-reload steps](https://twitter.com/KarateDSL/status/1252817691963830272). Also see [this video](https://twitter.com/ptrthomas/status/1265334089407541249).
 
 ### Pre-Step Hook
-This is needed when using Karate-Robot for desktop automation and when you use the Karate-Runner in debug mode. Most of the time, Karate-Robot expects a particular application-window to be "in focus" and visible, and on top of all other windows. But when you use the debug actions such as [step-forward], [continue] etc. after hitting a break-point - the Visual Studio Code window would be the one having "focus" instead.
+This is needed when using Karate-Robot for desktop automation and when you use the Karate extension in debug mode. Most of the time, Karate-Robot expects a particular application-window to be "in focus" and visible, and on top of all other windows. But when you use the debug actions such as [step-forward], [continue] etc. after hitting a break-point - the Visual Studio Code window would be the one having "focus" instead.
 
 So there needs to be a way to tell Karate to "flip" focus back to the AUT (Application Under Test). This can be easily done - as Karate has a way to execute any arbitrary script *before* resuming execution when in debug mode. And typically, the most effective way is to trigger an `ALT+TAB` [input](https://github.com/intuit/karate/tree/develop/karate-robot#input) sequence.
 
-The Visual Studio Code Launch Configuration (`.vscode/launch.json`) for the [Karate Debug Server](https://github.com/intuit/karate/wiki/Debug-Server) takes an optional `debugPreStep` parameter. For example, this is the configuration that can switch focus to the previously most recently focused window:
+The Visual Studio Code Launch Configuration (`.vscode/launch.json`) for the [Karate Debug Server](https://github.com/intuit/karate/wiki/Debug-Server) takes an optional `debugPreStep` parameter. You can create a launch configuration by clicking on the "Run and Debug" icon and selecting the option to create a `launch.json` file as shown below:
+
+<img height="400" src="https://github.com/karatelabs/karate/assets/915480/d46c108a-ccac-4186-8727-4245ad1b09f7"/>
+
+Select "Karate" as the debugger and you will get a `launch.json` file created. You will need to add the `debugPreStep` entry.
+
+For example, this is the configuration that can switch focus to the previously most recently focused window:
 
 ```json
-{
-  "type": "karate",
-  "name": "Karate (debug): Standalone",
-  "request": "launch",
-  "feature": "${command:karateRunner.getDebugFile}",
-  "karateOptions": "",
-  "karateCli": "${config:karateRunner.karateJar.commandLineArgs} -d",
-  "debugPreStep": "input(Key.ALT + Key.TAB)"
-}
+        {
+            "type": "karate",
+            "name": "default",
+            "request": "launch",
+            "feature": "${file}",
+            "debugPreStep": "input(Key.ALT + Key.TAB)"
+        }
 ```
 
 Note that the step-prefix (e.g. `*`, `Given`, `When` then etc. can be omitted). Only a single step can be configured, but the good thing is that you can [`call`](https://github.com/intuit/karate#call) any valid feature if you have a need to run a sequence of pre-step operations:
