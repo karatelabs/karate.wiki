@@ -6,14 +6,20 @@ For all the options below, you can use the simple [Karate GitHub Template](https
 
 The only pre-requisite (if not using [jbang](#jbang)) is the [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Note that the "lighter" JRE is sufficient, not the full-blown JDK (Java Development Kit). There is a good chance that you already have it installed. You can confirm this by typing `java -version` on the command line. Java version 11 or above is required.
 
-Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". And look for the file with the name: `karate-<version>.jar`:
-
-> Tip: Rename the file to `karate.jar` to make the [commands](#usage) easier to type !
+Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". And look for the file with the name: `karate-<version>.jar`. Rename the file to `karate.jar` to make commands easier to type.
 
 You can view the command line help with the `-h` option:
+
 ```
 java -jar karate.jar -h
 ```
+
+To run a feature:
+```
+java -jar karate.jar my-test.feature
+```
+
+You can have multiple features (separated by spaces) or even folder paths as the last part of the command. Karate will run all feature files found in sub-directories.
 
 For a complete description of all command line options, refer to: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage)
 
