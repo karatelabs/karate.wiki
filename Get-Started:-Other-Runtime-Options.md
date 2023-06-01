@@ -19,6 +19,12 @@ To run a feature:
 java -jar karate.jar my-test.feature
 ```
 
+You can run all tests within a directory if you provide a directory path:
+
+```
+java -jar karate.jar some/folder
+```
+
 You can have multiple features (separated by spaces) or even folder paths as the last part of the command. Karate will run all feature files found in sub-directories.
 
 For a complete description of all command line options, refer to: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage)
