@@ -13,6 +13,20 @@ The good thing about the official Karate extension for VS Code is that it includ
 ## Download Karate Robot
 Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". Look for the file with the name: `karate-robot-<version>.jar`. Download it to the root of your project folder, and rename the file to `karate-robot.jar`.
 
+Your project should look something like this:
+
+<img height="400" src="https://github.com/karatelabs/karate/assets/915480/550ff1c5-374d-4a63-ad68-738e561e1be5">
+
+## Edit Karate Extension Classpath
+
+Click on the extensions icon on the left, and then click on the "gear" icon for the Karate extension, and choose "Extension Settings" as shown below:
+
+<img height="600" src="https://github.com/karatelabs/karate/assets/915480/cda93c1a-2b26-4bf8-a0bb-bfabf5f88d0e">
+
+Find the setting for "Classpath Prefix" and change it to `.,./karate-robot.jar`
+
+<img height="300" src="https://github.com/karatelabs/karate/assets/915480/a4e53645-2cb1-4d44-aaa5-9e556b76e6e3">
+
 ```
 karate src/demo/robot/calc.feature
 ```
