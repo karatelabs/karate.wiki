@@ -1,7 +1,4 @@
-To make this a comprehensive guide, this will take you through the process of installing [Karate Robot](https://github.com/karatelabs/karate/tree/master/karate-robot) on a freshly provisioned Windows box from [AWS](https://aws.amazon.com/windows). You may be able to skip some of the steps (e.g. installing Java) depending on what already exists in your environment.
-
-## Acquire Windows Instance
-The AMI chosen is "Microsoft Windows Server 2022".
+You need a Windows machine to get started.
 
 ## Install Visual Studio Code and official Karate extension
 Download it from [https://code.visualstudio.com/](https://code.visualstudio.com).
