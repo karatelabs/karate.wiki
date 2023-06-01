@@ -1,25 +1,14 @@
-# ⚠️ Karate 1.4.0 does not include the ZIP Release any more
-## These instructions have yet to be updated
+To make this a comprehensive guide, this will take you through the process of installing [Karate Robot](https://github.com/karatelabs/karate/tree/master/karate-robot) on a freshly provisioned Windows box from [AWS](https://aws.amazon.com/windows). You may be able to skip some of the steps (e.g. installing Java) depending on what already exists in your environment.
 
-If you want to evaluate Karate Robot, please ask a question on Stack Overflow for updated instructions on how to use it with the [official VS Code extension](https://github.com/karatelabs/karate/wiki/IDE-Support). And there is no need to install a Java runtime, the plugin has it built-in. You will need to add the `karate-robot.jar` manually to the classpath and this is easy to do in the extension settings.
-
-Or if you are familiar with Java, embedding the Maven dependency is good enough.
-
-***
-
-To make this a comprehensive guide, this will take you through the process of installing [Karate Robot](https://github.com/intuit/karate/tree/develop/karate-robot) on a freshly provisioned Windows box from [AWS](https://aws.amazon.com/windows). You may be able to skip some of the steps (e.g. installing Java) depending on what already exists in your environment.
-
-The main pre-requisites are
-* a 64-bit Windows OS (32-bit may work, please let us know !)
-* a Java Runtime Environment (JRE, 32-bit will work !)
+The main pre-requisites and steps are
+* a 64-bit Windows OS
+* a Java Runtime Environment (11 or greater)
 * the Karate binaries (`karate.jar` and `karate-robot.jar`)
-* Visual Studio Code (with the Karate Runner plugin)
+* Visual Studio Code with the [official Karate extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate)
 * Tesseract Data Files (optional)
 
 ## Acquire Windows Instance
-It has to be 64-bit. After we created one on AWS, we installed [FireFox](https://www.mozilla.org/en-US/firefox/new/) because the stock Internet Explorer makes it hard to download files.
-
-<img width="700" src="https://user-images.githubusercontent.com/915480/83351731-2883ba00-a364-11ea-9800-54f87480bff2.png"/>
+The AMI chosen is "Microsoft Windows Server 2022".
 
 ## Install Java Runtime
 Before you do this, check if you already have Java installed by opening a `cmd` terminal and typing:
@@ -28,12 +17,11 @@ Before you do this, check if you already have Java installed by opening a `cmd` 
 java -version
 ```
 
-If it responds with a version that is 1.8 or greater (Java version 8) you are all set !
+If it responds with a version that is 11 or greater you are all set !
 
 Here, clearly Java is not present:
 
 <img width="600" src="https://user-images.githubusercontent.com/915480/83351826-ed35bb00-a364-11ea-8a76-c9c1d2ad6d71.png"/>
-
 
 So to get Java, go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this.
 
