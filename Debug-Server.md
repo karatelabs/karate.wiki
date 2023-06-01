@@ -73,10 +73,10 @@ What this means is you can debug parallel-execution if you want - which may be u
 ```json
         {
             "type": "karate",
-            "name": "Karate (debug)",
+            "name": "myname",
             "request": "launch",
-            "karateOptions": "-t ~@ignore -T 5 classpath:demo/cats",
-            "karateCli": "java -jar karate.jar -d"
+            "feature": "${file}",
+            "karateOptions": "-t ~@ignore -T 5"
         }
 ```
 
