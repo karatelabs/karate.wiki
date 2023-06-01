@@ -71,7 +71,7 @@ Scenario:
 ```
 
 ### Debug Mode
-This is a must for writing and maintaining tests and one of the best things about the IDE support. This requires you [purchase a paid subscription](https://github.com/karatelabs/karate-vscode-extension#pro-upgrade).
+This is a must for writing and maintaining tests and one of the best things about the IDE support. This requires you to [purchase a paid subscription](https://github.com/karatelabs/karate-vscode-extension#pro-upgrade).
 
 Now try "Karate Debug" again, but this time before you do anything, set a break-point, see the red-dot on line 12 below.
 
@@ -154,6 +154,9 @@ For convenience an additional Window will appear with details so that you can st
 
 ### Please Contribute !
 There may be some more work needed to make the OCR capabilities more accurate and robust, please do contribute if you can !
+
+## Command Line
+To run tests on the command-line, you have to install a Java runtime and the karate binaries manually, so follow [these instructions](https://karatelabs.github.io/karate/karate-netty/#standalone-jar).
 
 ## Karate Robot Documentation
 Note that when using an RC release, the latest documentation would be in the `develop` branch:
