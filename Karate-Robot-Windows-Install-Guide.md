@@ -1,66 +1,17 @@
 To make this a comprehensive guide, this will take you through the process of installing [Karate Robot](https://github.com/karatelabs/karate/tree/master/karate-robot) on a freshly provisioned Windows box from [AWS](https://aws.amazon.com/windows). You may be able to skip some of the steps (e.g. installing Java) depending on what already exists in your environment.
 
-The main pre-requisites and steps are
-* a 64-bit Windows OS
-* a Java Runtime Environment (11 or greater)
-* the Karate binaries (`karate.jar` and `karate-robot.jar`)
-* Visual Studio Code with the [official Karate extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate)
-* Tesseract Data Files (optional)
-
 ## Acquire Windows Instance
 The AMI chosen is "Microsoft Windows Server 2022".
 
-## Install Java Runtime
-Before you do this, check if you already have Java installed by opening a `cmd` terminal and typing:
+## Install Visual Studio Code and official Karate extension
+Download it from [https://code.visualstudio.com/](https://code.visualstudio.com).
 
-```
-java -version
-```
+Follow the [instructions here](https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code) to install the official Karate extension for VS Code and make sure you can run a simple API test.
 
-If it responds with a version that is 11 or greater you are all set !
-
-Here, clearly Java is not present:
-
-<img width="600" src="https://user-images.githubusercontent.com/915480/83351826-ed35bb00-a364-11ea-8a76-c9c1d2ad6d71.png"/>
-
-So to get Java, go to [https://www.java.com/download](https://www.java.com/download) in a browser and you should see something like this.
-
-Note that a Java Runtime Environment (JRE) is sufficient and you do not need a JDK (Java Development Kit). But if you already have one and [`java.exe` is in the `PATH`](https://www.java.com/en/download/help/path.xml), that should be enough.
-
-<img width="800" src="https://user-images.githubusercontent.com/915480/83351887-764cf200-a365-11ea-8257-e135d7c48349.png"/>
-
-Once the Java installer EXE is downloaded, run it and go through the install process.
-
-Once done, open a *fresh* `cmd` terminal Window and make sure that Java is installed.
-
-<img width="600" src="https://user-images.githubusercontent.com/915480/83351993-10ad3580-a366-11ea-994e-e3000a995945.png"/>
-
-
-## Download Karate
-Download the [Karate ZIP Release](https://github.com/intuit/karate/wiki/ZIP-Release#downloading) and extract it to a folder of your choice.
-
-To test that Karate is working fine you can type this command by opening a `cmd` terminal in the "root" of the Karate folder:
-
-```
-karate -h
-```
-
-<img width="800" src="https://user-images.githubusercontent.com/915480/83352546-cb8b0280-a369-11ea-91ae-5436d03007da.png"/>
-
-This means that Java and Karate are installed correctly.
+The good thing about the official Karate extension for VS Code is that it includes the Karate runtime. You will need to manually add `karate-robot.jar` to the runtime as we will see in the section below.
 
 ## Download Karate Robot
-Note that `karate.jar` is already present and it came along with the ZIP Release. For the Windows Desktop Automation we need one more binary. Download `karate-robot.jar` from the [locations provided here](https://github.com/intuit/karate/wiki/ZIP-Release#downloading). The file will be suffixed with the version number.
-
-After downloading the file, rename it to `karate-robot.jar` for convenience, and place it alongside `karate.jar`. There is one more thing we need to do which is edit `karate.bat` to "include" the new file we just added. Here below you can see what the folder and the edit should look like.
-
-```
-java -cp karate.jar;karate-robot.jar;. com.intuit.karate.Main %*
-```
-
-<img width="800" src="https://user-images.githubusercontent.com/915480/83352489-5b7c7c80-a369-11ea-8e37-022a7bbb0c82.png"/>
-
-After this, you should be able to run Karate tests that operate Windows desktop applications. You can try this command:
+Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". Look for the file with the name: `karate-robot-<version>.jar`. Download it to the root of your project folder, and rename the file to `karate-robot.jar`.
 
 ```
 karate src/demo/robot/calc.feature
@@ -78,8 +29,7 @@ Here's what the "old" calculator test in action looks like:
 
 So at this point you can create and run Karate tests for Windows applications ! But to really get productive, we recommend that you use the Visual Studio Code IDE support.
 
-## Install Visual Studio Code
-Download it from [https://code.visualstudio.com/](https://code.visualstudio.com/).
+
 
 ### Install the Karate Runner
 
