@@ -10,6 +10,8 @@ The good thing about the official Karate extension for VS Code is that it includ
 ## Download Karate Robot
 Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". Look for the file with the name: `karate-robot-<version>.jar`. Download it to the root of your project folder, and rename the file to `karate-robot.jar`.
 
+> If you want to use specific versions of Karate instead of the one "bundled" with the Visual Studio Code extension, refer: [Using Specific Versions of Karate](#using-specific-versions-of-karate).
+
 Your project should look something like this:
 
 <img height="400" src="https://github.com/karatelabs/karate/assets/915480/550ff1c5-374d-4a63-ad68-738e561e1be5">
