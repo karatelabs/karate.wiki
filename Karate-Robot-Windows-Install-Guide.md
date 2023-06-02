@@ -155,6 +155,12 @@ There may be some more work needed to make the OCR capabilities more accurate an
 ## Command Line
 To run tests on the command-line, you have to install a Java runtime and the karate binaries manually, so follow [these instructions](https://karatelabs.github.io/karate/karate-netty/#standalone-jar).
 
+## Using Specific Versions of Karate
+
+For convenience, the Karate VS Code extension, bundles and embeds the latest version of Karate. Teams maintaining large test-suites using advanced features may want to "lock-down" the version of Karate used, which is important when collaborating within a team and running tests in Continuous Integration.
+
+To use a specific version of Karate (and Karate Robot) with Visual Studio code, follow the [instructions here](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom).
+
 ## Karate Robot Documentation
 Note that when using an RC release, the latest documentation would be in the `develop` branch:
 
