@@ -22,6 +22,8 @@ Click on the extensions icon on the left, and then click on the "gear" icon for 
 
 <img height="600" src="https://github.com/karatelabs/karate/assets/915480/cda93c1a-2b26-4bf8-a0bb-bfabf5f88d0e">
 
+<p>&nbsp;</p>
+
 Find the setting for "Classpath Prefix" and change it to `.,./karate-robot.jar`
 
 <img height="250" src="https://github.com/karatelabs/karate/assets/915480/a4e53645-2cb1-4d44-aaa5-9e556b76e6e3">
