@@ -26,7 +26,7 @@ Click on the extensions icon on the left, and then click on the "gear" icon for 
 
 Find the setting for "Classpath Prefix" and change it to `.,karate-robot.jar` (just add a comma and then `karate-robot.jar`)
 
-<img height="250" src="https://github.com/karatelabs/karate/assets/915480/a4e53645-2cb1-4d44-aaa5-9e556b76e6e3">
+<img height="300" alt="image" src="https://github.com/karatelabs/karate/assets/915480/f9c4b7cd-a969-48ce-b053-d1a541ef08d1">
 
 Now you are ready to run Karate Robot tests.
 
