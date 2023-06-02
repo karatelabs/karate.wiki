@@ -1,4 +1,4 @@
-You need a Windows machine to get started.
+This is a guide for setting up [Karate Robot](https://karatelabs.github.io/karate/karate-robot) with Visual Studio Code on a Windows machine.
 
 ## Install Visual Studio Code and official Karate extension
 Download it from [https://code.visualstudio.com/](https://code.visualstudio.com).
