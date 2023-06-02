@@ -24,7 +24,7 @@ Click on the extensions icon on the left, and then click on the "gear" icon for 
 
 <p>&nbsp;</p>
 
-Find the setting for "Classpath Prefix" and change it to `.,./karate-robot.jar`
+Find the setting for "Classpath Prefix" and change it to `.,./karate-robot.jar` (or add `karate-robot.jar` after a comma)
 
 <img height="250" src="https://github.com/karatelabs/karate/assets/915480/a4e53645-2cb1-4d44-aaa5-9e556b76e6e3">
 
