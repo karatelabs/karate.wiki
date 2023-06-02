@@ -27,7 +27,7 @@ java -jar karate.jar some/folder
 
 You can have multiple features (separated by spaces) or even folder paths as the last part of the command. Karate will run all feature files found in sub-directories.
 
-For a complete description of all command line options, refer to: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage)
+For a complete description of all command line options, refer to: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage). You can also [customize or add more JAR files to the classpath](https://karatelabs.github.io/karate/karate-netty/#custom-classpath) or set up a [batch file for convenience](https://karatelabs.github.io/karate/karate-netty/#using-a-batch-file).
 
 ## Docker
 
