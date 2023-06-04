@@ -1,7 +1,5 @@
 ### :information_source: &nbsp;New to Karate or looking to get started ? You are at the right place ! 
 
-Choose one of the links below.
-
 <table>
   <tr> 
     <th>
