@@ -28,7 +28,7 @@ If you want to create a `pom.xml` yourself (or add Karate as a dependency to an 
     </dependency>
 ```
 
-The latest Karate version can always be found [here](https://github.com/karatelabs/karate/releases). 
+The latest Karate version will always be updated [here](https://github.com/karatelabs/karate#quickstart). 
 
 ### Run Maven Archetype
 Use the Karate Maven archetype to create a skeleton project with one command. Or if you want to clone a sample GitHub project, skip to the [GitHub Template](#github-template).
