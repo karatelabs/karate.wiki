@@ -66,3 +66,7 @@ You can re-run the test and make sure the assertions pass. Change the `200` or t
 ## Do More
 
 You can now refer to the [documentation](https://github.com/karatelabs/karate#setting-and-using-variables) and [examples](https://github.com/karatelabs/karate-examples/blob/main/README.md) for more complex tests !
+
+## Ask Questions
+
+The best place to ask questions on how to use Karate or if you get stuck is the [Karate "tag" on Stack Overflow](https://stackoverflow.com/questions/tagged/karate).
