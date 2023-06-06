@@ -1,6 +1,6 @@
 ## Video
 
-A video walk-through of installing Visual Studio Code, the official Karate extension, and running your first API test - can be viewed here: [Karate Kick Start - From Zero to First API Test in VS Code](https://youtu.be/1fjHqRQgQL8)
+A 4 minute video walk-through of installing Visual Studio Code, the official Karate extension, and running your first API test - can be viewed here: [Karate Kick Start - From Zero to First API Test in VS Code](https://youtu.be/1fjHqRQgQL8)
 
 ## Install Visual Studio Code
 
