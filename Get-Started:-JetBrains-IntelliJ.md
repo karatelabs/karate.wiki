@@ -53,3 +53,11 @@ Click on the `>>` icon in the code-editor (on the same line where `Feature:` app
 After running a test, you will see the test results window in your IDE. If you scroll all the way down on the console (button highlighted in red), you will see a link to open the HTML report.
 
 ![image](https://user-images.githubusercontent.com/915480/231374763-542724cd-7cb3-40f3-8b44-da60bd1cbbc7.png)
+
+## Do More
+
+You can now refer to the [documentation](https://github.com/karatelabs/karate#setting-and-using-variables) and [examples](https://github.com/karatelabs/karate-examples/blob/main/README.md) for more complex tests !
+
+## Ask Questions
+
+The best place to ask questions on how to use Karate or if you get stuck is the [Karate "tag" on Stack Overflow](https://stackoverflow.com/questions/tagged/karate).
