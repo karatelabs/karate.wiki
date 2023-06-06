@@ -64,7 +64,7 @@ You will need [Git installed](https://github.com/git-guides/install-git) or an I
   * Note that Karate requires a Java runtime version of 11 or greater
 * Or you can choose to open the project folder in Visual Studio Code and follow the instructions here to run `users.feature`: [Visual Studio Code](https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code#run-karate-script)
 * You can also open this project in IntelliJ with the Karate plugin installed: [JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
-* To use Gradle, read the section below.
+* To use Gradle, refer to the [section below](#gradle).
 
 ## Gradle
 
@@ -92,3 +92,11 @@ Karate Gradle projects are recommended to have a [particular directory structure
   * You can also do `gradle test --info` to see the log output and HTTP traffic on the console
 * Go to the `/build/karate-reports` folder to see the HTML reports.
 * You can also open the Gradle project in [IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ) and use the official Karate plugin
+
+## Do More
+
+You can now refer to the [documentation](https://github.com/karatelabs/karate#setting-and-using-variables) and [examples](https://github.com/karatelabs/karate-examples/blob/main/README.md) for more complex tests !
+
+## Ask Questions
+
+The best place to ask questions on how to use Karate or if you get stuck is the [Karate "tag" on Stack Overflow](https://stackoverflow.com/questions/tagged/karate).
