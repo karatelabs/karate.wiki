@@ -1,3 +1,6 @@
+## Video
+You can watch this video showing how to run a test from within the IDE: [Karate in GitHub Codespaces](https://youtu.be/aJ7WdHM1t94)
+
 The official [Visual Studio Code extension for Karate](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) has excellent support for [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Karate-in-GitHub-Codespaces).
 
 You don't need to install anything locally, and everything works remotely, just within your browser. You need a [GitHub account](https://github.com/login) and be logged in.
@@ -29,6 +32,3 @@ Yes, getting up and running with Karate on GitHub Codespaces is that simple - wi
 Now you can open (or create) any Karate `*.feature` file and run it by clicking on the `Run >>` "CodeLens" that appears at the top of the file.
 
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/915480/231462459-5de1a841-21aa-44c0-94b6-d1bff6ec500f.png">
-
-## Video Demo
-You can watch this video showing how to run a test from within the IDE: [Karate in GitHub Codespaces](https://youtu.be/aJ7WdHM1t94)
