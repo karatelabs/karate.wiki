@@ -1,3 +1,7 @@
+## Video
+
+An 8 minute video walk-through of these steps (installing IntelliJ, Git, the official Karate plugin, a JDK, and running your first API test) can be viewed here: [Karate Kick Start - From Zero to First API Test in IntelliJ IDEA](https://youtu.be/OwnIIoouWDo)
+
 ## Install IntelliJ
 
 The official Karate plugins work for both IntelliJ IDEA and the Community Edition. They can be downloaded from here: [https://www.jetbrains.com/idea/download](https://www.jetbrains.com/idea/download)
