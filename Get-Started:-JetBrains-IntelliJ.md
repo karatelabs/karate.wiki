@@ -25,7 +25,7 @@ When you open IntelliJ you should see a dialog where you can create a `New Proje
 ![image](https://user-images.githubusercontent.com/915480/231375858-fd228b3d-b90e-4dc0-b02a-9b25d8ea6ece.png)
 
 ### Using the Maven Archetype
-If you are new to Karate, you can use the Karate Maven archetype to create a simple starter project. 
+You can use the Karate Maven archetype to create a simple starter project. Or you can go to the next section which is a bit simpler: [Cloning the Karate Template](#cloning-the-karate-template)
 
 After you click `New Project` you can choose `Maven Archetype` as the "Generator" on the left. 
 
