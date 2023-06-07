@@ -42,7 +42,7 @@ Now click the `Create` button and once done, you should have a valid Karate Mave
 ### Other Ways to Create a Project
 * If you have Maven installed, you can follow [these instructions](https://github.com/karatelabs/karate/wiki/Get-Started:-Maven-and-Gradle) and then open the project in IntelliJ.
 * If you have Git installed, you can clone this [karate-template](https://github.com/karatelabs/karate-template) project or the sample [karate-test](https://github.com/ptrthomas/karate-test) project.
-* Or you can choose the `Get From VCS` option after you [open IntelliJ](#open-a-project) and type in the Git URL as shown below. Also refer to the [Kick Start YouTube video](https://youtu.be/OwnIIoouWDo) that shows this step for the IntelliJ Community Edition. IntelliJ will take care of installing Git, which can be very convenient.
+* Or you can choose the `Get From VCS` option after you [open IntelliJ](#open-a-project) and type in the Git URL as shown below. Also refer to the [Kick Start YouTube video](https://youtu.be/OwnIIoouWDo) that shows this step for the IntelliJ Community Edition. If Git is not installed, IntelliJ can do it for you, which is very convenient.
 
 <img width="762" alt="image" src="https://user-images.githubusercontent.com/915480/231377758-127c83dd-02ec-4860-97b9-cec09e0cfe0f.png">
 
