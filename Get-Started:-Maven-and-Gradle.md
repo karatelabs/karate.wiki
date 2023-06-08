@@ -55,10 +55,6 @@ This will create a folder called `myproject` (or whatever you set the name to).
 
 Now you can run the example tests using `mvn test`. Go to the `/target/karate-reports` folder to see the HTML reports.
 
-### Karate TODO
-
-A more meaty project is the [karate-todo](https://github.com/karatelabs/karate-todo). There is a YouTube video with step by step instructions to set it up. One nice thing about this demo sample is that you don't need to install Maven.
-
 ### GitHub Template
 
 > Refer to the first part of this video for how to install Git: [Karate Kick Start - The TODO Sample and Demo Project](https://youtu.be/gDZWgV3OubY)
@@ -74,6 +70,10 @@ You will need [Git installed](https://github.com/git-guides/install-git) or an I
 * Or you can choose to open the project folder in Visual Studio Code and follow the instructions here to run `users.feature`: [Visual Studio Code](https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code#run-karate-script)
 * You can also open this project in IntelliJ with the Karate plugin installed: [JetBrains IntelliJ](https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ)
 * To use Gradle, refer to the [section below](#gradle).
+
+### Karate TODO
+
+A more meaty project is the [karate-todo](https://github.com/karatelabs/karate-todo). There is a YouTube video with step by step instructions to set it up. One nice thing about this demo sample is that you don't need to install Maven.
 
 ## Gradle
 
