@@ -91,9 +91,12 @@ Java version 11 or greater is required for Karate.
 Follow the instructions here: https://gradle.org/install
 
 ### Clone Project
+
+> Refer to the first part of this video for how to install Git: [Karate Kick Start - The TODO Sample and Demo Project](https://youtu.be/gDZWgV3OubY)
+
 Clone the [GitHub Template](#github-template) or download that project as a ZIP file and extract it
 
-A more complicated GitHub project you could clone is [karate-test](https://github.com/ptrthomas/karate-test)
+A more complicated GitHub project you could clone is the [Karate TODO](#karate-todo).
 
 ### Gradle Dependencies 
 
