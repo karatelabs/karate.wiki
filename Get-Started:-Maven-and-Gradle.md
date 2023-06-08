@@ -4,7 +4,7 @@
 
 ### Install a JDK
 
-> Refer to this video for how to install Java: [Karate Kick Start - The TODO Sample and Demo Project](https://youtu.be/gDZWgV3OubY)
+> Refer to the first part of this video for how to install Java: [Karate Kick Start - The TODO Sample and Demo Project](https://youtu.be/gDZWgV3OubY)
 
 Maven requires a Java Development Kit to be installed. You can get one here: https://www.oracle.com/java/technologies/downloads/
 
@@ -72,6 +72,9 @@ You will need [Git installed](https://github.com/git-guides/install-git) or an I
 ## Gradle
 
 ### Install a JDK
+
+> Refer to the first part of this video for how to install Java: [Karate Kick Start - The TODO Sample and Demo Project](https://youtu.be/gDZWgV3OubY)
+
 Gradle requires a Java Development Kit to be installed. You can get one here: https://www.oracle.com/java/technologies/downloads/
 
 Note that [OpenJDK](https://openjdk.org/install/) also works.
