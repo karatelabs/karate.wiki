@@ -55,6 +55,10 @@ This will create a folder called `myproject` (or whatever you set the name to).
 
 Now you can run the example tests using `mvn test`. Go to the `/target/karate-reports` folder to see the HTML reports.
 
+### Karate TODO
+
+A more meaty project is the [karate-todo](https://github.com/karatelabs/karate-todo). There is a YouTube video with step by step instructions to set it up. One nice thing about this demo sample is that you don't need to install Maven.
+
 ### GitHub Template
 
 You will need [Git installed](https://github.com/git-guides/install-git) or an IDE that has Git support built-in.
