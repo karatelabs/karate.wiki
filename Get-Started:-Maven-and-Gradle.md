@@ -8,7 +8,7 @@
 
 Maven requires a Java Development Kit to be installed. You can get one here: https://www.oracle.com/java/technologies/downloads/
 
-Note that [OpenJDK](https://openjdk.org/install/) also works.
+Note that [OpenJDK](https://jdk.java.net) also works.
 
 Java version 11 or greater is required for Karate.
 
@@ -77,7 +77,7 @@ You will need [Git installed](https://github.com/git-guides/install-git) or an I
 
 Gradle requires a Java Development Kit to be installed. You can get one here: https://www.oracle.com/java/technologies/downloads/
 
-Note that [OpenJDK](https://openjdk.org/install/) also works.
+Note that [OpenJDK](https://jdk.java.net) also works.
 
 Java version 11 or greater is required for Karate.
 
