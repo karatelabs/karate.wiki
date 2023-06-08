@@ -61,6 +61,8 @@ A more meaty project is the [karate-todo](https://github.com/karatelabs/karate-t
 
 ### GitHub Template
 
+> Refer to the first part of this video for how to install Git: [Karate Kick Start - The TODO Sample and Demo Project](https://youtu.be/gDZWgV3OubY)
+
 You will need [Git installed](https://github.com/git-guides/install-git) or an IDE that has Git support built-in.
 
 > Note that a simpler way to get started is to use [GitHub Codespaces](https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces) - and you don't need to install anything locally
