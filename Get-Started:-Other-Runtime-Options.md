@@ -35,8 +35,6 @@ For a complete description of all command line options, refer to: [Usage](https:
 
 Wrapping Karate into a Docker container is simple, most teams just base off a Maven container.
 
-There are some tips, tricks and recipes in this thread: [https://github.com/karatelabs/karate/issues/396](https://github.com/karatelabs/karate/issues/396)
-
 If you already have a Maven project, this is how you can run tests without installing Java or Maven, and all you need is [Docker installed](https://docs.docker.com/engine/install/):
 
 ```bash
@@ -58,8 +56,6 @@ RUN  apt-get update \
   && apt-get install -y wget \
   && rm -rf /var/lib/apt/lists/*
 
-RUN mkdir -p /opt/karate
-
 RUN wget -O karate.jar https://github.com/karatelabs/karate/releases/download/v1.4.0/karate-1.4.0.jar
 ```
 
@@ -71,7 +67,16 @@ Now to run a set of Karate tests in a `src` folder within the current directory 
  docker run -it --rm -v "$(pwd)/src":/src -w /src karate-jre java -jar /karate.jar .
 ```
 
-All the command-line options are explained here: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage).
+The explanation of the above command is as follows:
+* `-it` runs in interactive mode, and `--rm` removes the temporary image after use
+* use `-v` to mount the `./src` folder as `/src`.
+* use `-w` to make `/src` the working directory
+* now the command `java -jar /karate.jar .` will run all feature files in the current folder (which is `.`)
+* note that test reports will appear in `./src/target`
+
+All the possible Karate command-line options are explained here: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage).
+
+There are some tips, tricks and recipes in this thread: [https://github.com/karatelabs/karate/issues/396](https://github.com/karatelabs/karate/issues/396)
 
 ## NPM
 
