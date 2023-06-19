@@ -37,13 +37,41 @@ Wrapping Karate into a Docker container is simple, most teams just base off a Ma
 
 There are some tips, tricks and recipes in this thread: [https://github.com/karatelabs/karate/issues/396](https://github.com/karatelabs/karate/issues/396)
 
-For example this is how you can run tests without installing Java or Maven, and all you need is [Docker installed](https://docs.docker.com/engine/install/):
+If you already have a Maven project, this is how you can run tests without installing Java or Maven, and all you need is [Docker installed](https://docs.docker.com/engine/install/):
 
 ```bash
 docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn test
 ```
 
 For an explanation of the above command, refer: [Docker](https://github.com/karatelabs/karate/wiki/Developer-Guide#docker)
+
+### Docker and the Standalone JAR
+
+This simple minimalistic `Dockerfile` is sufficient to package a Java Runtime Environment and the Karate [Standalone JAR](#standalone-jar).
+
+Here we are using an [`adoptopenjdk`](https://hub.docker.com/_/adoptopenjdk) Docker image as a base.
+
+```docker
+FROM adoptopenjdk:11-jre-hotspot
+
+RUN  apt-get update \
+  && apt-get install -y wget \
+  && rm -rf /var/lib/apt/lists/*
+
+RUN mkdir -p /opt/karate
+
+RUN wget -O karate.jar https://github.com/karatelabs/karate/releases/download/v1.4.0/karate-1.4.0.jar
+```
+
+The Docker recipe is very simple, just download `karate.jar` into the root of the docker image.
+
+Now to run a set of Karate tests in a `src` folder within the current directory (outside the docker image) you can do this:
+
+```bash
+ docker run -it --rm -v "$(pwd)/src":/src -w /src karate-jre java -jar /karate.jar .
+```
+
+All the command-line options are explained here: [Usage](https://karatelabs.github.io/karate/karate-netty/#usage).
 
 ## NPM
 
