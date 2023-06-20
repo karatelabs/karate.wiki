@@ -29,6 +29,7 @@ Feature:
 
 Scenario:
   * url 'https://jsonplaceholder.typicode.com'
+  * path 'users'
   * method get
 ```
 <img height="250" alt="image" src="https://user-images.githubusercontent.com/915480/223574435-44c209f2-994c-4566-a342-c46d295f47f7.png">
