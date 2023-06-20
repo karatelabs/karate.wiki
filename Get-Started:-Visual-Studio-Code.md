@@ -54,7 +54,7 @@ Add the following 2 lines to the test script, you can cut-and-paste from the tex
 
 ```cucumber
   * status 200
-  * match response[0] contains { id: 1, name: 'Leanne Graha', website: 'hildegard.org' }
+  * match response[0] contains { id: 1, name: 'Leanne Graham', website: 'hildegard.org' }
 ```
 
 <img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/223575590-0698c9fb-9e61-47ab-a613-03a704c3eb2f.png">
