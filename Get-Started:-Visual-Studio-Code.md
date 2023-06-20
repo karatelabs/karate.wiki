@@ -28,9 +28,8 @@ Cut and paste the following text into the new file you created. This is a simple
 Feature:
 
 Scenario:
-  * url 'https://httpbin.org/anything'
-  * request { myKey: 'myValue' }
-  * method post
+  * url 'https://jsonplaceholder.typicode.com'
+  * method get
 ```
 <img height="250" alt="image" src="https://user-images.githubusercontent.com/915480/223574435-44c209f2-994c-4566-a342-c46d295f47f7.png">
 
@@ -54,7 +53,7 @@ Add the following 2 lines to the test script, you can cut-and-paste from the tex
 
 ```cucumber
   * status 200
-  * match response.json == { myKey: 'myValue' }  
+  * match response[0] contains { id: 1, name: 'Leanne Graha', website: 'hildegard.org' }
 ```
 
 <img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/223575590-0698c9fb-9e61-47ab-a613-03a704c3eb2f.png">
