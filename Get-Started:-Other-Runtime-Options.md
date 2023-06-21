@@ -62,7 +62,7 @@ RUN wget -O karate.jar https://github.com/karatelabs/karate/releases/download/v1
 The Docker recipe is very simple, just download `karate.jar` into the root of the docker image. To build a docker image called `karate-jre` locally, you can do this: 
 
 ```bash
-docker build -t karate-jre .`
+docker build -t karate-jre .
 ```
 
 Now to run a set of Karate tests in a `src` folder within the current directory (outside the docker image) you can do this:
