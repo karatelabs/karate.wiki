@@ -54,6 +54,7 @@ Click on the link in the log to see the HTML report and it should contain a scre
 
 <img width="700" src="https://github.com/karatelabs/karate/assets/915480/47072db5-8a0f-43a4-ae32-86360eeee491">
 
+### Different Calculator Version
 Depending on the version of Windows that you are on, the calculator behaves differently, so use this version of the `calc.feature` if needed:
 
 ```cucumber
