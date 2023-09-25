@@ -10,10 +10,10 @@ Once your code is ready, just submit a Pull Request (in October) and reference t
 
 To summarize:
 
-A) choose an issue you want to work on
-B) add a comment that you are working on it
-C) within 5 days add more details to confirm that you are actively working on it, else the issue can be picked up by anyone else
-D) when your code is ready (or draft) submit a PR (against the `develop` branch) and refer the issue you chose originally
+1) choose an issue you want to work on
+2) add a comment that you are working on it
+3) within 5 days add more details to confirm that you are actively working on it, else the issue can be picked up by anyone else
+4) when your code is ready (or draft) submit a PR (against the `develop` branch) and refer the issue you chose originally
 
 Contributing to Karate is easy, especially for Java programmers. We have a detailed developer guide here: https://github.com/intuit/karate/wiki/Developer-Guide
 
