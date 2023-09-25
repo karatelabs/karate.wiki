@@ -1,4 +1,4 @@
-Thank you for your interest in contributing to Karate ! Here are the issues tagged as `#hacktoberfest`: https://github.com/karatelabs/karate/issues?q=is%3Aissue+is%3Aopen+label%3Ahacktoberfest
+Thank you for your interest in contributing to Karate ! Here are the issues tagged as [`#hacktoberfest`](https://hacktoberfest.com/): https://github.com/karatelabs/karate/issues?q=is%3Aissue+is%3Aopen+label%3Ahacktoberfest
 
 **IMPORTANT**: Most of the open items are non-trivial and expect you to have a working knowledge of Java. Please keep this in mind before calling "dibs" on any of the items !
 
