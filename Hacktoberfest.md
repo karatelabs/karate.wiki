@@ -4,7 +4,7 @@ Thank you for your interest in contributing to Karate ! Here are the issues tagg
 
 All you need to do is choose what you wish to work on, and add a comment to that issue so that others know that someone is working on it.
 
-⚠️ After your first comment, you need to demonstrate intent to work on the item within 5 days. Just add a brief comment saying that you are working on it. You can submit the final PR (Pull Request) against the issue. It would be great if you can also provide some details of how you are planning to implement the solution. If we don't hear from you within 5 days, the item can be picked up by anyone else
+⚠️ After your first comment, you need to demonstrate intent to work on the item within 5 days. Just add a brief comment saying that you are working on it. You can submit the final PR (Pull Request) against the original issue (number). It would be great if you can also provide some details of how you are planning to implement the solution. If we don't hear from you within 5 days, the item can be picked up by anyone else
 
 Once your code is ready, just submit a Pull Request (in October) and reference the issue you have worked on.
 
