@@ -17,15 +17,14 @@ All approaches documented here require this extra dependency on the classpath. H
         </dependency>
 ```
 
-## Maven
-When using Karate as a Java library (typically via Maven or Gradle), you can directly use the main class `com.intuit.karate.Main` via Maven like this:
+## IntelliJ
+With the above extra dependency in place for a Maven or Gradle project, you can debug a Karate test if you are on the Karate Labs Pro version of the [IntelliJ plugin](https://plugins.jetbrains.com/plugin/19232-karate).
 
-```
-mvn test-compile exec:java -Dexec.mainClass=com.intuit.karate.Main -Dexec.args=-d -Dexec.classpathScope=test
-```
+## VS Code
+If you are on the Karate Labs Pro version of the [VS Code extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) switching the "Run Mode" to Maven should be sufficient to be able to debug a Karate feature file from the `Debug` codelens.
 
-## Gradle
-If using [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this:
+## VS Code and Gradle
+If using VS Code and [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this:
 
 ```gradle
 task karateDebug(type: JavaExec) {
@@ -34,11 +33,7 @@ task karateDebug(type: JavaExec) {
 }
 ```
 
-And with that, on the command-line you can do this:
-
-```
-gradle karate --args="-d" 
-```
+And then you can use the ["Run Mode Custom"](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom) to hook up debugging from VS Code.
 
 ## Karate Options
 For a full list, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) or use the `-h` or `--help` option.
