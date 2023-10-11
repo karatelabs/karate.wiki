@@ -20,7 +20,13 @@ All approaches documented here require this extra dependency on the classpath. H
 ## IntelliJ
 With the above extra dependency in place for a Maven or Gradle project, you can debug a Karate test if you are on the Karate Labs Pro version of the [IntelliJ plugin](https://plugins.jetbrains.com/plugin/19232-karate).
 
-## VS Code
+## VS Code Bundled
+If using the [bundled](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate#run-mode) Karate runtime in the Pro version of the Karate Labs extension, debugging of feature files should work without any extra setup.
+
+## VS Code and Standalone JAR
+If you are using a version of Karate that is 1.4.1 or greater, you should add the [karate-debugserver](#karate-debugserver) JAR to the [custom classpath](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom).
+
+## VS Code and Maven
 If you are on the Karate Labs Pro version of the [VS Code extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) switching the "Run Mode" to Maven should be sufficient to be able to debug a Karate feature file from the `Debug` codelens.
 
 ## VS Code and Gradle
