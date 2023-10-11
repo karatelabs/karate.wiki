@@ -2,7 +2,7 @@ Karate has first-class debug support based on the [Debug Adapter Protocol](https
 
 ## karate-debugserver
 
-⚠️  This dependency is needed in Karate 1.4.1 onwards. Debugging is supported only in the Pro version of the Karate Labs IDE plugins for [IntelliJ](https://plugins.jetbrains.com/plugin/19232-karate) and [VS Code](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate).
+⚠️  This extra dependency is needed in Karate 1.4.1 onwards. Debugging is supported only in the Pro version of the Karate Labs IDE plugins for [IntelliJ](https://plugins.jetbrains.com/plugin/19232-karate) and [VS Code](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate).
 
 The [karate-debugserver](https://central.sonatype.com/artifact/io.karatelabs/karate-debugserver) artifact is available via Maven or Gradle.
 
@@ -13,6 +13,7 @@ All approaches documented here require this extra dependency on the classpath. H
             <groupId>io.karatelabs</groupId>
             <artifactId>karate-debugserver</artifactId>
             <version>{karate.debugserver.version}</version>
+            <scope>test</scope>
         </dependency>
 ```
 
