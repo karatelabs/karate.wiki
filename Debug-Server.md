@@ -6,7 +6,7 @@ Karate has first-class debug support based on the [Debug Adapter Protocol](https
 
 The [karate-debugserver](https://central.sonatype.com/artifact/io.karatelabs/karate-debugserver) artifact is available via Maven or Gradle.
 
-All runtime approaches documented below (except VS Code bundled) require this extra dependency on the classpath.
+All runtime approaches documented below (except "VS Code Bundled") require this extra dependency on the classpath.
 
 Here is the snippet you need for Maven:
 
@@ -23,7 +23,7 @@ Here is the snippet you need for Maven:
 With the above extra dependency in place for a Maven or Gradle project, you can debug a Karate test if you are on the Karate Labs Pro version of the [IntelliJ plugin](https://plugins.jetbrains.com/plugin/19232-karate).
 
 # VS Code
-Using the debug server in VS Code depends on how you are using Karate.
+Using the debug server in VS Code depends on how you are using Karate. Choose from the 4 options below.
 
 ## VS Code Bundled
 If using the [bundled](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate#run-mode) Karate runtime in the Pro version of the Karate Labs extension, debugging of feature files should work without any extra setup.
