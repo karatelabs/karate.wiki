@@ -6,7 +6,9 @@ Karate has first-class debug support based on the [Debug Adapter Protocol](https
 
 The [karate-debugserver](https://central.sonatype.com/artifact/io.karatelabs/karate-debugserver) artifact is available via Maven or Gradle.
 
-All approaches documented here require this extra dependency on the classpath. Here is the snippet you need for Maven:
+All runtime approaches documented below (except VS Code bundled) require this extra dependency on the classpath.
+
+Here is the snippet you need for Maven:
 
 ```xml
         <dependency>
