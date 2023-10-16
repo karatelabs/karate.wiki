@@ -32,10 +32,10 @@ If using the [bundled](https://marketplace.visualstudio.com/items?itemName=karat
 If you are using a version of Karate that is 1.4.1 or greater, you should add the [karate-debugserver](#karate-debugserver) JAR to the [custom classpath](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom). You can download the latest JAR from [here](https://central.sonatype.com/artifact/io.karatelabs/karate-debugserver/versions).
 
 ## VS Code and Maven
-If you are on the Karate Labs Pro version of the [VS Code extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) switching the "Run Mode" to Maven should be sufficient to be able to debug a Karate feature file from the `Debug` codelens.
+If you are on the Karate Labs Pro version of the [VS Code extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) switching the "Run Mode" to Maven should be sufficient to be able to debug a Karate feature file from the `Debug` codelens. You will need to add the [karate-debugserver](#karate-debugserver) dependency to your `pom.xml`.
 
 ## VS Code and Gradle
-If using VS Code and [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this:
+If using VS Code and [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this in your `build.gradle`:
 
 ```gradle
 task karateDebug(type: JavaExec) {
