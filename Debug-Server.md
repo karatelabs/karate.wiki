@@ -44,7 +44,7 @@ task karateDebug(type: JavaExec) {
 
 And then you can use the ["Run Mode Custom"](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom) to hook up debugging from VS Code.
 
-## Karate Options
+# Karate CLI Options
 For a full list, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) or use the `-h` or `--help` option.
 
 * `-t` tags
