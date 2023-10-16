@@ -43,24 +43,3 @@ task karateDebug(type: JavaExec) {
 ```
 
 And then you can use the ["Run Mode Custom"](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom) to hook up debugging from VS Code.
-
-# Karate CLI Options
-For a full list, refer to the [documentation](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) or use the `-h` or `--help` option.
-
-* `-t` tags
-* `-T` threads
-* `-n` `Scenario` name
-* feature-file or path (directory) as the last parameter
-* you can append a line-number (e.g: `:30`) to the feature-file above if you want to only execute that `Scenario` (or `Scenario Outline` row in an `Examples` table.
-
-What this means is you can debug parallel-execution if you want - which may be useful to troubleshoot problems in large test-suites. VS Code extension users can create an additional [launch configuration](https://github.com/karatelabs/karate-vscode-extension#launch-configurations) and instead of using the `feature` key, add a new one called `karateOptions` - where you can add the details of the tags, threads and feature / paths to execute as the `feature` property.
-
-```json
-        {
-            "type": "karate",
-            "name": "myname",
-            "request": "launch",
-            "feature": "${file}",
-            "karateOptions": "-t ~@ignore -T 5"
-        }
-```
