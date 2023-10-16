@@ -1,6 +1,6 @@
 Karate has first-class debug support based on the [Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol/) (DAP) standard. The Karate Labs Pro IDE plugins take care of starting a debug session automatically and passing the details of feature files and break-points to the debug server.
 
-## karate-debugserver
+# karate-debugserver
 
 ⚠️  This extra dependency is needed in Karate 1.4.1 onwards. Debugging is supported only in the Pro version of the Karate Labs IDE plugins for [IntelliJ](https://plugins.jetbrains.com/plugin/19232-karate) and [VS Code](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate).
 
@@ -17,8 +17,11 @@ All approaches documented here require this extra dependency on the classpath. H
         </dependency>
 ```
 
-## IntelliJ
+# IntelliJ
 With the above extra dependency in place for a Maven or Gradle project, you can debug a Karate test if you are on the Karate Labs Pro version of the [IntelliJ plugin](https://plugins.jetbrains.com/plugin/19232-karate).
+
+# VS Code
+Using the debug server in VS Code depends on how you are using Karate.
 
 ## VS Code Bundled
 If using the [bundled](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate#run-mode) Karate runtime in the Pro version of the Karate Labs extension, debugging of feature files should work without any extra setup.
