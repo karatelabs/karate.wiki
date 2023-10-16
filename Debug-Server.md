@@ -38,10 +38,10 @@ If you are on the Karate Labs Pro version of the [VS Code extension](https://mar
 If using VS Code and [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this in your `build.gradle`:
 
 ```gradle
-task karateDebug(type: JavaExec) {
+task karate(type: JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
     main = 'com.intuit.karate.Main'
 }
 ```
 
-And then you can use the ["Run Mode Custom"](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom) to hook up debugging from VS Code.
+This means you can run `gradle karate --args=-d` to start a debug session. In VS Code, use the ["Run Mode Custom"](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom) to start debugging from VS Code. 
