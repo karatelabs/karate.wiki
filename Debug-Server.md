@@ -44,4 +44,4 @@ task karate(type: JavaExec) {
 }
 ```
 
-This means you can run `gradle karate --args=-d` to start a debug session. In VS Code, use the ["Run Mode Custom"](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom) to start debugging from VS Code. 
+This sets up things so that `gradle karate --args=-d` on the command-line will start a debug session. In VS Code, use the ["Run Mode Custom"](https://github.com/karatelabs/karate-vscode-extension/wiki/Run-Mode:-Custom) to start debugging from VS Code. 
