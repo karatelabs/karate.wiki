@@ -4,41 +4,11 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code">Visual Studio Code</a>
-      </h3>
-   </th>
-   <td>
-     Easy to install, recommended if you don't have programming experience
-   </td>
-  </tr>
-  <tr> 
-    <th>
-      <h3>
-          <a href="https://github.com/karatelabs/karate/wiki/Get-Started:-JetBrains-IntelliJ">JetBrains IntelliJ</a>
-      </h3>
-   </th>
-   <td>
-     Recommended for teams using IntelliJ and working with Maven / Gradle
-   </td>
-  </tr>
-  <tr> 
-    <th>
-      <h3>
           <a href="https://github.com/karatelabs/karate/wiki/Get-Started:-Maven-and-Gradle">Maven and Gradle</a>
       </h3>
    </th>
    <td>
      Generic Maven and Gradle for Java teams, get started on the command-line
-   </td>
-  </tr>
-  <tr> 
-    <th>
-      <h3>
-          <a href="https://github.com/karatelabs/karate/wiki/Get-Started:-GitHub-Codespaces">GitHub Codespaces</a>
-      </h3>
-   </th>
-   <td>
-     Another simple way to get started, no local install needed, just a browser will do
    </td>
   </tr>
   <tr> 
