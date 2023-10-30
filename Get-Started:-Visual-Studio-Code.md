@@ -15,6 +15,12 @@ Make sure you choose the one from Karate Labs as shown below. It will have a ver
 
 <img height="350" src="https://user-images.githubusercontent.com/915480/223573153-5de670a5-06bd-404a-8b38-4ba9869804c1.png"/>
 
+## Sign In
+
+You will be able to view and edit files, but for running tests, you need at least a PLUS subscription.
+
+How to sign in and the differences between PLUS and PRO are explained here: [Sign In](https://github.com/karatelabs/karate-vscode-extension/tree/main#how-to-sign-in)
+
 ## Create Project Folder
 Open a new project and create a folder if required. This is where you can place your Karate tests. Tests are in files with a `*.feature` extension. Here below, we created a project folder called `karate-demo` and we are now creating a file called `httpbin.feature`.
 
