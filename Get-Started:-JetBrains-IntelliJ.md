@@ -18,6 +18,12 @@ From within the IDE, go to the `Settings` dialog (typically accessible via `File
 
 Click on the `Install` button. After the install you may be asked to restart IntelliJ.
 
+## Sign In
+
+You will be able to view and edit files, but for running tests, you need at least a PLUS subscription.
+
+How to sign in and the differences between PLUS and PRO are explained here: [Subscribe](https://github.com/karatelabs/karate-intellij-plugin/wiki/Subscribe)
+
 ## Open a Project
 
 When you open IntelliJ you should see a dialog where you can create a `New Project` like this (when `Projects` is selected on the left).
