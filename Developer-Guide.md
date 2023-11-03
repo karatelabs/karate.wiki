@@ -72,14 +72,12 @@ docker run -it --rm -v "$(pwd)":/src -w /src/karate-core -v "$HOME/.m2":/root/.m
 ```
 
 ## Docker Images
-The [`karate-chrome`](https://hub.docker.com/r/ptrthomas/karate-chrome) Docker container can be built locally by running the `build-docker.sh` in the project root folder. Of course you need Docker installed and running.
+The [`karate-chrome`](https://hub.docker.com/r/karatelabs/karate-chrome) Docker container can be built locally by running the `build-docker.sh` in the project root folder. Of course you need Docker installed and running.
 
-> If you are interested, the release process is documented here and can give you some insights into the structure: [`readme.txt`](https://github.com/intuit/karate/blob/develop/karate-core/src/test/resources/readme.txt)
-
-Once you build the container and if you have made changes, you can (optionally) "tag" it locally if you need to test any code or config that points to the `ptrthomas/karate-chrome` image:
+Once you build the container and if you have made changes, you can (optionally) "tag" it locally if you need to test any code or config that points to the `karatelabs/karate-chrome` image:
 
 ```
-docker tag karate-chrome ptrthomas/karate-chrome:latest
+docker tag karate-chrome karatelabs/karate-chrome:latest
 ```
 
 Refer to the [Docker wiki](https://github.com/intuit/karate/wiki/Docker) for more.
