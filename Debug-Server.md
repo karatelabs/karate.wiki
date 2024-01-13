@@ -35,7 +35,7 @@ If you are using a version of Karate that is 1.4.1 or greater, you should add th
 If you are on the Karate Labs Pro version of the [VS Code extension](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate) switching the "Run Mode" to Maven should be sufficient to be able to debug a Karate feature file from the `Debug` codelens. You will need to add the [karate-debugserver](#karate-debugserver) dependency to your `pom.xml`.
 
 ## VS Code and Gradle
-If using VS Code and [Gradle](https://github.com/intuit/karate/wiki/Gradle), you can define a task to do this in your `build.gradle`:
+If using VS Code and [Gradle](https://github.com/intuit/karate/wiki/Gradle), you will need to add the [karate-debugserver](#karate-debugserver) dependency to your `build.gradle`. Then, you can define a task to do this in your `build.gradle`:
 
 ```gradle
 task karate(type: JavaExec) {
