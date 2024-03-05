@@ -21,6 +21,8 @@ To run a feature (if you need a quick, short demo, use [`httpbin.feature`](https
 java -jar karate.jar httpbin.feature
 ```
 
+Reports can be found in `target/karate-reports/`, the main file is `karate-summary.html`.
+
 You can run all tests within a directory if you provide a directory path:
 
 ```
