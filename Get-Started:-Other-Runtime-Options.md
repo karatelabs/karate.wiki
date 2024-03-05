@@ -16,9 +16,9 @@ You can view the command line help with the `-h` option:
 java -jar karate.jar -h
 ```
 
-To run a feature (if you need a quick demo, use [`httpbin.feature`](https://github.com/karatelabs/karate-todo/blob/main/src/test/java/app/api/simple/httpbin.feature)):
+To run a feature (if you need a quick, short demo, use [`httpbin.feature`](https://github.com/karatelabs/karate-todo/blob/main/src/test/java/app/api/simple/httpbin.feature)):
 ```
-java -jar karate.jar my-test.feature
+java -jar karate.jar httpbin.feature
 ```
 
 You can run all tests within a directory if you provide a directory path:
