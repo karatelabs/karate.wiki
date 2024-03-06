@@ -1,6 +1,6 @@
 ### Prerequisites:
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-* [JDK 11 (or higher)](https://www.oracle.com/java/technologies/javase-downloads.html) (even [OpenJDK](https://openjdk.java.net/install/index.html) is fine)
+* [JDK 17 (or higher)](https://www.oracle.com/java/technologies/javase-downloads.html) (even [OpenJDK](https://openjdk.java.net/install/index.html) is fine)
 * [Eclipse](http://www.eclipse.org/downloads/) or any Java IDE that supports Maven
   * for example in [IntelliJ](https://www.jetbrains.com/idea/download) and [NetBeans](http://netbeans.apache.org), you can [directly "import" a folder](https://stackoverflow.com/a/36242422/143475) with a `pom.xml` file in it as a "project", and things will *just work*
   * if you are behind a proxy, [this article may be helpful](https://www.javahelps.com/2015/08/set-proxy-for-maven-in-eclipse.html)
@@ -32,7 +32,7 @@ If you just want to build the binaries to test locally, and you have trouble ins
 ### Build Standalone JAR
 > Note that this is optional if you only need the Maven (or Gradle) artifacts.
 * After you ran the above command, change to the `karate/karate-core` folder
-* `mvn install -P fatjar`
+* `mvn package -P fatjar`
 * you will get the [JAR](https://github.com/intuit/karate/tree/master/karate-netty#standalone-jar) in `karate/karate-core/target/karate-<version>.jar`
 
 ### Build Standalone Karate Robot JAR
@@ -54,7 +54,7 @@ Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "
 If you are on Windows, [refer to this](https://stackoverflow.com/a/41489151/143475) for equivalents of the `$(pwd)` etc.
 
 ```
-docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn clean install -P pre-release -pl -karate-robot
+docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-amazoncorretto-17 mvn clean install -P pre-release -pl -karate-robot,-karate-playwright
 ```
 
 Again, if unit-tests fail (they ideally should not, and if you see some that do, please help us fix those !) you can add `-DskipTests`. This command should work for all Java versions, for e.g. instead of [`maven:3-jdk-11`, use something else](https://hub.docker.com/_/maven)
@@ -62,13 +62,13 @@ Again, if unit-tests fail (they ideally should not, and if you see some that do,
 Here is an example if you only want to build `karate-junit5`:
 
 ```
-docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn clean install -P pre-release -pl karate-core,karate-junit5
+docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-amazoncorretto-17 mvn clean install -P pre-release -pl karate-core,karate-junit5
 ```
 
 To build the stand-alone JAR:
 
 ```
-docker run -it --rm -v "$(pwd)":/src -w /src/karate-core -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn install -P fatjar
+docker run -it --rm -v "$(pwd)":/src -w /src/karate-core -v "$HOME/.m2":/root/.m2 maven:3-amazoncorretto-17 mvn package -P fatjar
 ```
 
 ## Docker Images
