@@ -47,7 +47,7 @@ If you just want to build the binaries to test locally, and you have trouble ins
 To develop Karate you need to use Maven. If you are trying to build the `karate-demo` project and run into issues, please [read this](https://github.com/intuit/karate/issues/463#issuecomment-406348465).
 
 ## Docker
-The "foolproof" way to build Karate using OpenJDK 11 and Docker goes like this. The best part is you *only* need Docker to be installed !
+The "foolproof" way to build Karate using OpenJDK and Docker goes like this. The best part is you *only* need Docker to be installed !
 
 Note that the `-v "$HOME/.m2":/root/.m2` re-uses your local Maven JAR download "cache" (which saves time), but you can omit it if needed for a true "from scratch" experience. But you most likely should use it, because it makes sure the Java libraries (JAR files) are "installed" locally so that you can refer to them in your maven `pom.xml`.
 
