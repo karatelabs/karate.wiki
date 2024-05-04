@@ -123,3 +123,58 @@ You can script complex automation, using the [Java API](https://github.com/karat
 ```
 
 Refer to the [jbang documentation](https://github.com/jbangdev/jbang) for more options.
+
+## Custom Fat JAR
+
+Some teams need the convenience of the [Standalone JAR](#standalone-jar) but also need to customize the classpath by adding Java libraries or more commonly by adding custom Java code which has been compiled. The recommendation is that a Maven project should be used for preparing a single binary. When this Maven project is "built" - the resulting artifact can be distributed to teams that don't want to use Maven or compile Java. A typical use-case is a team that prefers to use [karate-npm](https://github.com/karatelabs/karate-npm) or a front-end team that works on JavaScript or Typescript but needs to run [Karate API mocks](https://github.com/karatelabs/karate/tree/master/karate-netty) to support development.
+
+A Maven project that emits a single "fat jar" that includes all custom code and transient dependencies is easy using the [Maven shade plugin](https://maven.apache.org/plugins/maven-shade-plugin/). Typically the "shade" setup is configured as a [Maven profile](https://maven.apache.org/guides/introduction/introduction-to-profiles.html). Here is a very simple example that fits within the root `<project>` tag of the `pom.xml`:
+
+```xml
+    <profiles>
+        <profile>
+            <id>fatjar</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-shade-plugin</artifactId>
+                        <version>3.5.0</version>
+                        <executions>
+                            <execution>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>shade</goal>
+                                </goals>
+                                <configuration>
+                                    <finalName>karate-fat</finalName>
+                                    <artifactSet>
+                                        <includes>
+                                            <include>*:*</include>
+                                        </includes>
+                                    </artifactSet>
+                                    <transformers>
+                                        <transformer
+                                                implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                                            <mainClass>com.intuit.karate.Main</mainClass>
+                                        </transformer>
+                                        <transformer
+                                                implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
+                                    </transformers>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+```
+
+To build the "fat jar" for the above example:
+
+```
+mvn package -P fatjar
+```
+
+This will result in `target/karate-fat.jar` being created. You can easily configure a different name. This JAR file requires only a JRE to run (not the full-blown JDK) and you can easily prepare a [Docker container](#docker-and-the-standalone-jar) embedding both - for ease of use.
