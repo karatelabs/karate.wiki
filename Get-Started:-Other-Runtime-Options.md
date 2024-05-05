@@ -122,7 +122,7 @@ You can script complex automation, using the [Java API](https://github.com/karat
  jbang app install --name myscript myscript.java
 ```
 
-Refer to the [jbang documentation](https://github.com/jbangdev/jbang) for more options.
+Refer to the [JBang example](https://github.com/karatelabs/karate-examples/blob/main/jbang/README.md) for how to add extra Java libraries to the classpath. Refer to the [jbang documentation](https://github.com/jbangdev/jbang) for more options.
 
 ## Custom Fat JAR
 
