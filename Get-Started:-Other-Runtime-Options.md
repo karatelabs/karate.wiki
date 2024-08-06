@@ -49,7 +49,7 @@ For an explanation of the above command, refer: [Docker](https://github.com/kara
 
 This simple minimalistic `Dockerfile` is sufficient to package a Java Runtime Environment and the Karate [Standalone JAR](#standalone-jar).
 
-Here we are using an [`adoptopenjdk`](https://hub.docker.com/_/adoptopenjdk) Docker image as a base.
+Here we are using an [`eclipsetemurin`](https://hub.docker.com/_/eclipse-temurin) Docker image as a base.
 
 ```docker
 FROM eclipse-temurin:17-jre
