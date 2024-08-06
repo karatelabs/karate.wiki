@@ -40,7 +40,7 @@ Wrapping Karate into a Docker container is simple, most teams just base off a Ma
 If you already have a Maven project, this is how you can run tests without installing Java or Maven, and all you need is [Docker installed](https://docs.docker.com/engine/install/):
 
 ```bash
-docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-jdk-11 mvn test
+docker run -it --rm -v "$(pwd)":/src -w /src -v "$HOME/.m2":/root/.m2 maven:3-amazoncorretto-17 mvn test
 ```
 
 For an explanation of the above command, refer: [Docker](https://github.com/karatelabs/karate/wiki/Developer-Guide#docker)
@@ -52,9 +52,9 @@ This simple minimalistic `Dockerfile` is sufficient to package a Java Runtime En
 Here we are using an [`adoptopenjdk`](https://hub.docker.com/_/adoptopenjdk) Docker image as a base.
 
 ```docker
-FROM adoptopenjdk:11-jre-hotspot
+FROM eclipse-temurin:17-jre
 
-RUN curl -L -o karate.jar https://github.com/karatelabs/karate/releases/download/v1.4.0/karate-1.4.0.jar
+RUN curl -L -o karate.jar https://github.com/karatelabs/karate/releases/download/v1.5.0/karate-1.5.0.jar
 ```
 
 The Docker recipe is very simple, just download `karate.jar` into the root of the docker image. To build a docker image called `karate-jre` locally, you can do this: 
@@ -105,7 +105,7 @@ What's *really* interesting is that you can install `karate` as a local command-
 > please replace `RELEASE` with the [exact / version of Karate](https://github.com/karatelabs/karate/releases) you intend to use if applicable
 
 ```
- jbang app install --name karate com.intuit.karate:karate-core:RELEASE:all
+ jbang app install --name karate io.karatelabs:karate-core:RELEASE:all
 ```
 
 And now the command `karate` will be available in your terminal (after opening a new one or having re-loaded environment settings).
