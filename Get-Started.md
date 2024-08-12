@@ -34,7 +34,7 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://www.youtube.com/playlist?list=PLnONaB4tNFOkxwM3dOvXLXJstSg_wMJSs">Kick Start Videos</a>
+          <a href="https://youtube.com/playlist?list=PLnONaB4tNFOnn0vzI-hUfxwNjny5PHwsS&si=yRfY8HViU7QD8Dzm">Kick Start Videos</a>
       </h3>
    </th>
    <td>
