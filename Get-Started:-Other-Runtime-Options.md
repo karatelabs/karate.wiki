@@ -4,7 +4,7 @@ For all the options below, you can use the simple [Karate GitHub Template](https
 
 *All* of Karate (core API testing, parallel-runner / HTML reports, mocks and web / UI automation) is available as a *single*, executable JAR file.
 
-The only pre-requisite (if not using [jbang](#jbang)) is the [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Note that the "lighter" JRE is sufficient, not the full-blown JDK (Java Development Kit). There is a good chance that you already have it installed. You can confirm this by typing `java -version` on the command line. Java version 11 or above is required.
+The only pre-requisite (if not using [jbang](#jbang)) is the [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Note that the "lighter" JRE is sufficient, not the full-blown JDK (Java Development Kit). There is a good chance that you already have it installed. You can confirm this by typing `java -version` on the command line. Java version 17 or above is required.
 
 > Refer to the first part of this video for how to install Java: [Karate Kick Start - The TODO Sample and Demo Project](https://youtu.be/gDZWgV3OubY)
 
