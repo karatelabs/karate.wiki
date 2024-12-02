@@ -39,4 +39,4 @@ repositories {
 # Gatling
 It is possible to use the [Karate Gatling integration](https://github.com/intuit/karate/tree/master/karate-gatling) with Karate by using a custom `JavaExec` task. Refer to the [documentation here](https://github.com/intuit/karate/tree/master/karate-gatling#gradle).
 
-Also the [karate-todo](https://github.com/karatelabs/karate-todo#gradle) example has a sample `build.gradle`.
+Also the [karate-todo](https://github.com/karatelabs/karate-todo) example has a sample `build.gradle` on the [wiki](https://github.com/karatelabs/karate-todo/wiki/Gradle).
