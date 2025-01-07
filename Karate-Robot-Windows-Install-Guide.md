@@ -82,7 +82,7 @@ Scenario:
 ```
 
 ### Debug Mode
-This is a must for writing and maintaining tests and one of the best things about the IDE support. This requires you to [purchase a paid subscription](https://github.com/karatelabs/karate-vscode-extension#pro-upgrade).
+This is a must for writing and maintaining tests and one of the best things about the IDE support. This requires you to [purchase a Pro subscription](https://github.com/karatelabs/karate-vscode-extension#pro-upgrade).
 
 Now try "Karate Debug" again, but this time before you do anything, set a break-point, see the red-dot on line 12 below.
 
