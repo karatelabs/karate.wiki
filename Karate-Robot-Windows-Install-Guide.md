@@ -3,20 +3,23 @@ This is a guide for setting up [Karate Robot](https://karatelabs.github.io/karat
 ## Install Visual Studio Code and official Karate extension
 Download it from [https://code.visualstudio.com/](https://code.visualstudio.com).
 
-Follow the [instructions here](https://github.com/karatelabs/karate/wiki/Get-Started:-Visual-Studio-Code) to install the official Karate extension for VS Code and make sure you can run a simple API test.
+Follow the [instructions here](https://github.com/karatelabs/vscode-extension) to install the official Karate extension for VS Code and make sure you can run a simple API test.
 
-The good thing about the official Karate extension for VS Code is that it includes the Karate runtime. You will need to manually add `karate-robot.jar` to the runtime as we will see in the section below.
+If you don't use Maven or Gradle, you will need to manually add the Karate libraries (`*.jar` files) to the runtime / classpath as we will see in the section below.
+
+## Download Karate Standalone JAR
+Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". Look for the file with the name: `karate-<version>.jar`. Download it to the root of your project folder. Renaming the file to `karate-robot.jar` is optional.
 
 ## Download Karate Robot
-Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". Look for the file with the name: `karate-robot-<version>.jar`. Download it to the root of your project folder, and rename the file to `karate-robot.jar`.
+Look for the [latest release](https://github.com/karatelabs/karate/releases) on GitHub and scroll down to find the "Assets". Look for the file with the name: `karate-robot-<version>.jar`. Download it to the root of your project folder. Renaming the file to `karate-robot.jar` is optional.
 
-> If you want to use specific versions of Karate instead of the one "bundled" with the Visual Studio Code extension, refer: [Using Specific Versions of Karate](#using-specific-versions-of-karate).
+> If you want to use specific versions of Karate, refer: [Using Specific Versions of Karate](#using-specific-versions-of-karate).
 
 Your project should look something like this:
 
-<img height="400" src="https://github.com/karatelabs/karate/assets/915480/550ff1c5-374d-4a63-ad68-738e561e1be5">
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/9054aed1-e292-4147-a809-f3d89c034b58" />
 
-## Edit Karate Extension Classpath
+## Edit Karate Extension Settings
 
 Click on the extensions icon on the left, and then click on the "gear" icon for the Karate extension, and choose "Extension Settings" as shown below:
 
@@ -24,9 +27,15 @@ Click on the extensions icon on the left, and then click on the "gear" icon for 
 
 <p>&nbsp;</p>
 
-Find the setting for "Classpath Prefix" and change it to `.,karate-robot.jar` (just add a comma and then `karate-robot.jar`)
+Find the settings for "Run: Mode" and change it to `standalone`.
 
-<img height="300" alt="image" src="https://github.com/karatelabs/karate/assets/915480/f9c4b7cd-a969-48ce-b053-d1a541ef08d1">
+<img height="180" alt="image" src="https://github.com/user-attachments/assets/4cad0ee8-b66d-468e-8c96-caa0ead30a4f" />
+
+<p>&nbsp;</p>
+
+Find the setting for "Run: Mode Jars" and change it to `.` (which means the project folder).
+
+<img height="180" alt="image" src="https://github.com/user-attachments/assets/76a45661-b5a1-4217-9f6f-3f31db64bafa">
 
 Now you are ready to run Karate Robot tests.
 
@@ -170,3 +179,19 @@ To use a specific version of Karate (and Karate Robot) with Visual Studio code, 
 Note that when using an RC release, the latest documentation would be in the `develop` branch:
 
 [https://github.com/intuit/karate/tree/develop/karate-robot](https://github.com/intuit/karate/tree/develop/karate-robot)
+
+## Mac Support
+Karate Robot can work even on a Mac or be used for general-purpose desktop automation. Try this script:
+
+```cucumber
+Feature: browser + robot test
+
+Scenario:
+# make sure chrome is running
+# * karate.exec('Chrome')
+# on windows you may need to change this to "New Tab"
+* robot { window: '^Chrome', highlight: true, highlightDuration: 500 }
+# on windows use Key.CONTROL
+* input(Key.META + 't')
+* input('karate dsl' + Key.ENTER)
+```
