@@ -24,7 +24,7 @@ If you want to create a `pom.xml` yourself (or add Karate as a dependency to an 
 
 ```xml
     <dependency>
-        <groupId>com.intuit.karate</groupId>
+        <groupId>io.karatelabs</groupId>
         <artifactId>karate-core</artifactId>
         <version>${karate.version}</version>
         <scope>test</scope>
@@ -42,7 +42,7 @@ You can replace the values of `com.mycompany` and `myproject` as per your needs.
 
 ```
 mvn archetype:generate \
--DarchetypeGroupId=com.intuit.karate \
+-DarchetypeGroupId=io.karatelabs \
 -DarchetypeArtifactId=karate-archetype \
 -DarchetypeVersion=X.X.X \
 -DgroupId=com.mycompany \
