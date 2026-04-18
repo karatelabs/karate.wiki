@@ -1,1 +1,1 @@
-[Get Started](https://github.com/karatelabs/karate/wiki/Get-Started) | [Documentation](https://docs.karatelabs.io) | [IntelliJ Plugin](https://github.com/karatelabs/intellij-plugin) | [VS Code Extension](https://github.com/karatelabs/vscode-extension)
+[Get Started](https://docs.karatelabs.io/getting-started/install-dependencies) | [Documentation](https://docs.karatelabs.io) | [IntelliJ Plugin](https://github.com/karatelabs/intellij-plugin) | [VS Code Extension](https://github.com/karatelabs/vscode-extension)
