@@ -2,7 +2,7 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://github.com/karatelabs/karate/wiki/Get-Started">Get Started</a>
+          <a href="https://docs.karatelabs.io/getting-started/install-dependencies">Get Started</a>
       </h3>
    </th>
    <td>
@@ -12,7 +12,7 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://karatelabs.github.io/karate">Main README</a>
+          <a href="https://docs.karatelabs.io">Documentation</a>
       </h3>
    </th>
    <td>
@@ -22,7 +22,7 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://github.com/karatelabs/karate-examples/blob/main/README.md">Examples</a>
+          <a href="https://docs.karatelabs.io/extensions/examples-and-demos">Examples</a>
       </h3>
    </th>
    <td>
@@ -42,7 +42,7 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://github.com/karatelabs/karate/wiki/Developer-Guide">Developer Guide</a>
+          <a href="https://github.com/karatelabs/karate/blob/main/CONTRIBUTING.md">Developer Guide</a>
       </h3>
    </th>
    <td>
