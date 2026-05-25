@@ -1,3 +1,8 @@
+> [!CAUTION]
+> <b>These instructions are valid only for [Karate 1.5.2](https://github.com/karatelabs/karate/tree/v1/karate-robot).</b>
+> The Windows desktop support is [not part of v2](https://github.com/karatelabs/karate/blob/main/docs/MIGRATION_GUIDE.md#desktop-automation-karate-robot).
+> <br/> Please [contact us](https://karatelabs.io/contact-us) if you have an enterprise or support requirement
+
 This is a guide for setting up [Karate Robot](https://karatelabs.github.io/karate/karate-robot) with Visual Studio Code on a Windows machine.
 
 ## Install Visual Studio Code and official Karate extension
