@@ -1,5 +1,22 @@
-#### [Ask a Question or Start a Discussion](https://github.com/karatelabs/karate/discussions/categories/general)
-
-### [Open an Issue](https://github.com/karatelabs/karate/issues).
-
-We encourage the use of AI to create descriptions that help us replicate the problem.
+<table>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://github.com/karatelabs/karate/discussions/categories/general">GitHub Discussions</a>
+      </h3>
+   </th>
+   <td>
+     Ask a question or start a discussion
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://github.com/karatelabs/karate/issues">GitHub Issues</a>
+      </h3>
+   </th>
+   <td>
+     Open an issue or request a feature
+   </td>
+  </tr> 
+</table>
