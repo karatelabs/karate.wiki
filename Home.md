@@ -22,7 +22,7 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://github.com/karatelabs/karate/issues">Support</a>
+          <a href="https://github.com/karatelabs/karate/wiki/Support">Support</a>
       </h3>
    </th>
    <td>
