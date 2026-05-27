@@ -1,9 +1,62 @@
-Ask a question or start a discussion using [GitHub Discussions](https://github.com/karatelabs/karate/discussions).
-
-If you have found a bug, please [open a ticket](https://github.com/intuit/karate/issues) on the project issue tracker.
-
-If you want to keep up to date, follow us on Twitter: [@getkarate](https://twitter.com/getkarate) - or follow [Karate Labs](https://www.linkedin.com/company/karatelabs) on LinkedIn.
-
-There is also a [Karate Test Automation](https://www.linkedin.com/groups/10448828) group on LinkedIn.
-
-### For enquiries, training or enterprise support, see [karatelabs.io](https://karatelabs.io)
+<table>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://github.com/karatelabs/karate/discussions">GitHub Discussions</a>
+      </h3>
+   </th>
+   <td>
+     Ask a question or start a discussion
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://github.com/intuit/karate/issues">GitHub Issues</a>
+      </h3>
+   </th>
+   <td>
+     File a bug or request a feature
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://x.com/getkarate">Follow us on X</a>
+      </h3>
+   </th>
+   <td>
+     Connect with us on social media.
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://www.linkedin.com/company/karatelabs">LinkedIn</a>
+      </h3>
+   </th>
+   <td>
+     Follow Karate Labs on LinkedIn
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://www.linkedin.com/groups/10448828">User Group</a>
+      </h3>
+   </th>
+   <td>
+     LinkedIn group for Karate Test Automation users
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
+          <a href="https://karatelabs.io">karatelabs.io</a>
+      </h3>
+   </th>
+   <td>
+     Karate Labs home page
+   </td>
+  </tr>
+</table>
