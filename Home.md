@@ -22,31 +22,11 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://docs.karatelabs.io/extensions/examples-and-demos">Examples</a>
+          <a href="https://github.com/karatelabs/karate/issues">Support</a>
       </h3>
    </th>
    <td>
-     Examples and demos of integrations with other frameworks
-   </td>
-  </tr>
-  <tr> 
-    <th>
-      <h3>
-          <a href="https://github.com/karatelabs/karate/issues">Submit An Issue</a>
-      </h3>
-   </th>
-   <td>
-     Issue tracker on GitHub
-   </td>
-  </tr>
-  <tr> 
-    <th>
-      <h3>
-          <a href="https://github.com/karatelabs/karate/blob/main/CONTRIBUTING.md">Developer Guide</a>
-      </h3>
-   </th>
-   <td>
-     Instructions on how to contribute or build Karate locally
+     How to get help, ask a question or file an issue.
    </td>
   </tr>
 </table>
