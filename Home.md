@@ -32,11 +32,11 @@
   <tr> 
     <th>
       <h3>
-          <a href="https://github.com/karatelabs/karate/wiki/How-to-Submit-an-Issue">Submit An Issue</a>
+          <a href="https://github.com/karatelabs/karate/issues">Submit An Issue</a>
       </h3>
    </th>
    <td>
-     Before submitting an issue, make sure that you read these instructions
+     Issue tracker on GitHub
    </td>
   </tr>
   <tr> 
