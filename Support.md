@@ -2,6 +2,16 @@
   <tr> 
     <th>
       <h3>
+          <a href="https://docs.karatelabs.io/">Documentation</a>
+      </h3>
+   </th>
+   <td>
+     Searchable technical docs site
+   </td>
+  </tr>
+  <tr> 
+    <th>
+      <h3>
           <a href="https://github.com/karatelabs/karate/discussions">GitHub Discussions</a>
       </h3>
    </th>
